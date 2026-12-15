@@ -1,0 +1,66 @@
+name: Gemini voices
+
+# Turns episodes/<date>/script.txt into audio/<date>.mp3 and episodes/<date>/episode.json.
+# Needs a repository secret named GEMINI_API_KEY.
+on:
+  push:
+    branches: [main]
+    paths: ["episodes/*/script.txt"]
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Episode date (YYYY-MM-DD)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gemini-voices
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Pick the episode
+        id: ep
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+        run: |
+          d="$INPUT_DATE"
+          if [ -z "$d" ]; then
+            d=$(git diff --name-only HEAD~1 HEAD -- 'episodes/*/script.txt' | sed -n 's#^episodes/\([0-9-]*\)/script.txt$#\1#p' | sort | tail -n 1)
+          fi
+          if ! [[ "$d" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || [ ! -f "episodes/$d/script.txt" ]; then
+            echo "No episode script found for '$d'"; exit 1
+          fi
+          echo "date=$d" >> "$GITHUB_OUTPUT"
+
+      - name: Install ffmpeg
+        run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+
+      - name: Render with Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          D: ${{ steps.ep.outputs.date }}
+        run: python3 -I tools/gemini_tts.py "episodes/$D/script.txt" "audio/$D.mp3" "episodes/$D/episode.json"
+
+      - name: Commit the audio
+        env:
+          D: ${{ steps.ep.outputs.date }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "audio/$D.mp3" "episodes/$D/episode.json"
+          git commit -m "Gemini audio for $D"
+          for i in 1 2 3 4; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1

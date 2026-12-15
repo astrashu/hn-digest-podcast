@@ -1,0 +1,93 @@
+# HN Digest podcast, Monday, Dec 14, 2026. Stories posted Sunday, Dec 13.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm, upbeat): Hey, welcome back to the HN Digest. It's Monday, December fourteenth, and I'm Maya.
+SAM: And I'm Sam. So, same deal as always: we grabbed the five biggest Hacker News stories from yesterday, read the posts, read way too many comments...
+MAYA: <laugh> Way too many.
+SAM: ...and we're going to tell you what actually matters.
+MAYA: And today kind of has a theme? It's open source, but on the move. Linux showing up on brand new Macs, a server checklist that turned into this huge tip swap, and a guy leaving Canonical to go bring open source to Namibia.
+SAM: Plus a survey about young people getting tired of AI-made shows, and... health care CEO pay. Which, yeah. The comments on that one were something.
+@chapter Gravity Linux on M4 Macs
+MAYA: Okay, number one. Six hundred forty points. Gravity Linux on M4 Macs.
+SAM: Right, so if you haven't heard of it, Gravity Linux is a Fedora remix built specifically for Apple Silicon. And this release gets it to alpha on every M4-class Mac, and the MacBook Neo too.
+MAYA: And the part everyone was talking about was graphics.
+SAM: Yeah, because their GPU driver now does Vulkan one point four, AND Direct3D twelve. And the author says Elden Ring runs at about forty to forty-five frames a second, at ten eighty p, on an M4 Mac mini.
+MAYA (genuinely surprised): Wait. Elden Ring. On Linux. On a Mac mini.
+SAM: <laugh> On a Mac mini.
+MAYA: That's kind of absurd, in a good way.
+SAM: It really is. But, to be fair to them, they're very upfront about what doesn't work yet. No fingerprint reader. The six gigahertz Wi-Fi is flaky on the Neo. HDR is hit or miss. And it uses a little more power than macOS does.
+MAYA: Mm-hmm. And M5?
+SAM: So the author says the M5 work is basically done, they're just stuck waiting on M5 Pro and Max hardware to test on.
+MAYA: Okay, so the comments. Because I noticed the phrase "vibe coded" showing up a lot.
+SAM: <sigh> Oh, it showed up. So the mood was, I'd say, impressed but wary. About half the top comments were really positive, some people saying, okay, I'd actually switch. But there's this split, because Gravity is a fork that competes with Asahi Linux, and it leans pretty heavily on AI-written code.
+MAYA: And the defenders basically said, that's just how open source works.
+SAM: Exactly. One person put it as, slop or no slop, forking things is a foundational pillar of free software.
+MAYA: Which, honestly, fair.
+SAM: And then my favorite little side fight was about audio. One reader actually went and read the code, and said Gravity's audio path is dramatically better than Asahi's. And someone else jumped in like, wait, what does it even mean for a driver to "sound incredible"?
+MAYA: <laugh> It's a reasonable question!
+SAM: It is! And the practical question nobody could really answer: is anyone daily driving this on an M4 yet? No confident yes.
+MAYA: So the takeaway is, super exciting, but alpha means alpha.
+SAM: Yeah. One reader even said the post should've led with "this is alpha" instead of "M4 support."
+@chapter First steps on a new server
+MAYA: Number two. Six hundred nine points. "First steps on a new server."
+SAM: So this is a checklist for setting up a fresh Linux box. Debian, preferably. You point DNS at it, update everything, make a sudo user, switch to SSH keys and turn off password login, then timezone, locale, hostname.
+MAYA: The boring-but-important stuff.
+SAM: Right. And then the security layer: a ufw firewall, automatic security upgrades, fail2ban, and nginx with Let's Encrypt certificates through Certbot.
+MAYA: Which all sounds pretty reasonable. And yet...
+SAM: <laugh> And yet. Only about fourteen percent of comments said, nice list, thanks. Over half were, great, but here's what I'd change.
+MAYA: Classic Hacker News.
+SAM: Classic. But honestly? That made the thread better than the post. So, tip one: once password login is off, fail2ban barely adds anything for SSH. And one person goes further: they only expose SSH on a WireGuard interface, so the port isn't even on the public internet.
+MAYA: Oh, I like that. Just... not there.
+SAM: Just not there. Tip two: stop doing this by hand. People said use Ansible, so you run one playbook and the server's ready. Or cloud-init, which handles maybe half these steps on its own. And a bunch of people said just use Caddy instead of nginx plus Certbot, because Caddy does the HTTPS part for you.
+MAYA: And there was a warning in there too, right?
+SAM: Yeah. Don't trust unattended upgrades on Ubuntu too much. An automatic update can restart a service in the middle of the night and leave it broken.
+MAYA: The classic three a.m. surprise.
+SAM: Exactly. And one last correction people kept making: fail2ban is a rate limiter. It is not intrusion detection.
+@chapter Leaving Canonical for Namibia
+MAYA (softer, warm): Okay, number three. Five hundred eighty-four points, and this one's genuinely nice. "I'm leaving Canonical, and planning to support open source software in Namibia."
+SAM: So Daniele Procida has run documentation at Canonical for five and a half years. He grew that team from four people to about forty.
+MAYA: Wow. Ten times.
+SAM: Ten times. He leaves on December thirty-first, and his plan for twenty twenty-seven is to help schools, universities, businesses, and the government in Namibia actually use open source software.
+MAYA: And he says he hopes to come back to Canonical afterward, which I love.
+SAM: Yeah, and that's what people responded to. The mood was warm, a lot of people saying how refreshing it is to read a resignation post that's not, you know, bitter.
+MAYA: One commenter said it was refreshing to see someone leave, quote, not out of spite.
+SAM: <laugh> Low bar, but yes. And here's the context worth knowing: he created Diátaxis. If you write docs, it's that framework that splits documentation into tutorials, how-to guides, reference, and explanation.
+MAYA: Oh, right, I've seen that everywhere.
+SAM: It's everywhere. And a few people said documentation is still one of the most neglected parts of building software.
+MAYA: There were a couple of skeptics though?
+SAM: A few. Some people who've spent time in Namibia were doubtful about how much outside help can really change. But overall? People were rooting for him.
+@chapter Young viewers and AI-made content
+MAYA: Number four. Five hundred fifty-seven points, and seven hundred thirty-five comments. "Young viewers are losing interest in AI-made content."
+SAM: So this is a Luminate survey of two thousand people in the US, thirteen and up. It found Gen Alpha and Gen Z cooling on movies and shows written by AI. Net interest went from minus six percent in May of twenty twenty-five, to minus thirteen percent by November.
+MAYA: And music?
+SAM: Music dropped even more. Minus six to minus sixteen.
+MAYA: Okay, but I'm guessing the comments found the catch pretty fast.
+SAM: <laugh> In about five minutes. The dates. The article is from May of this year, and the data is older than that. So it's about a year old, and it's from before some big jumps in AI video quality.
+MAYA: One person said, whenever they see a story about what people think of AI, the first thing they check is when the research was done.
+SAM: Which is just a good habit, honestly.
+MAYA: Totally.
+SAM: The other big point was, what people say in a survey isn't always what they watch. One commenter admitted some AI stuff is genuinely good, and a lot of their friends are hooked on it.
+MAYA: And then a few people said the headline should really say low-quality AI content.
+SAM: But my favorite comment was a parent who said their nine-year-old, who loves to draw, has her own word for AI-made art.
+MAYA (amused): Kids notice. So the vibe overall: people kind of agree with the finding, they just don't trust the data.
+@chapter Health care CEO pay
+SAM: Okay, number five. Four hundred ninety-eight points, and more than seven hundred comments. "As medical bills crush Americans, health care CEOs take home four point three billion dollars."
+MAYA: So this is from STAT's yearly look at the biggest public health care companies. Total CEO pay hit a record four point three billion dollars in twenty twenty-five, and average pay was up nineteen percent.
+SAM: That counts stock gains they actually cashed in, and six CEOs took home more than a hundred million dollars each.
+MAYA: Quick note: we couldn't open the Ars Technica article itself, so these numbers come from STAT's analysis.
+SAM: And the comments started out angry, and then got really, really wonky.
+MAYA: <laugh> Of course they did.
+SAM: About two thirds blamed profit seeking and rising premiums. One person shared a real example: a Bronze plan for a couple who are both sixty-four, about fifty thousand dollars a year, and that's before the deductible.
+MAYA: That's... a lot of money.
+SAM: It's a lot. But then the counterpoint got a ton of attention. Someone worked out that at UnitedHealthcare, CEO pay is about zero point zero four percent of yearly revenue. So you could cut it to zero, and costs would barely move.
+MAYA: So it's less about the paycheck, and more about how the whole system is set up.
+SAM: That's pretty much where a lot of the thread landed.
+@chapter Also big today
+MAYA: Okay, before we go, three other big stories from today.
+SAM: First, Azure had a big outage on Sunday, across thirty-seven regions. Microsoft says it was memory corruption in software behind Azure Storage, not an attack. And IndiGo had to cancel more than two hundred fifty flights.
+MAYA: Second, HashiCorp's hosted Terraform service has been offline since December ninth, after someone got unauthorized access. And since Terraform state files can hold passwords and keys, the advice is: rotate your secrets and check your logs.
+SAM: If you use it, that's your homework today.
+MAYA: And third, DeepSeek released a new Flash model built for agent work, like using a computer and running long tasks, at the same prices as before.
+SAM: And that's the show. The full digest, with links to every thread, is on today's page.
+MAYA (warm): Thanks for hanging out. See you tomorrow.
