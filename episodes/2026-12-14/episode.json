@@ -1,0 +1,40 @@
+{
+  "duration_sec": 578.4,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "Gravity Linux on M4 Macs",
+      "start": 43.1
+    },
+    {
+      "title": "First steps on a new server",
+      "start": 177.8
+    },
+    {
+      "title": "Leaving Canonical for Namibia",
+      "start": 286.2
+    },
+    {
+      "title": "Young viewers and AI-made content",
+      "start": 371.6
+    },
+    {
+      "title": "Health care CEO pay",
+      "start": 453.7
+    },
+    {
+      "title": "Also big today",
+      "start": 530.0
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4628105
+}
