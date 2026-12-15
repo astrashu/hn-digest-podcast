@@ -24,9 +24,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 2
+      # This repo uses SHA-256 commit ids, which actions/checkout can't fetch, so clone with plain git.
+      - name: Clone the repo
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git clone -q --depth 2 --branch main "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
 
       - name: Pick the episode
         id: ep
