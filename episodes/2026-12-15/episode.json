@@ -1,0 +1,40 @@
+{
+  "duration_sec": 567.0,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "DeepSeek V4.1 Flash",
+      "start": 37.0
+    },
+    {
+      "title": "GitHub Sponsors payouts",
+      "start": 174.7
+    },
+    {
+      "title": "OpenAI Skydive",
+      "start": 266.4
+    },
+    {
+      "title": "Arm reference site",
+      "start": 368.0
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "start": 441.6
+    },
+    {
+      "title": "Also big today",
+      "start": 528.2
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4536780
+}
