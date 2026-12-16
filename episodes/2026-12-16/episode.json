@@ -1,0 +1,40 @@
+{
+  "duration_sec": 541.8,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "iOS zero-day goes public",
+      "start": 37.0
+    },
+    {
+      "title": "RTINGS and the TV firmware",
+      "start": 153.7
+    },
+    {
+      "title": "Principles of loop engineering",
+      "start": 248.0
+    },
+    {
+      "title": "Open-weight AI and Congress",
+      "start": 327.9
+    },
+    {
+      "title": "How do I stop getting dumber",
+      "start": 422.6
+    },
+    {
+      "title": "Also big today",
+      "start": 491.8
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4334906
+}
