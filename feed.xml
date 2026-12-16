@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 16: Who checks the checkers?</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-16.mp3" length="4340708" type="audio/mpeg"/>
+      <itunes:duration>542</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>An iOS zero-day goes public after Apple&#x27;s report stalls, RTINGS finds TV firmware that seems to spot its tests, plus loop engineering for AI agents, a fight over open-weight AI in Congress, and how to keep learning while agents write the code.</p><ol><li><a href="https://github.com/lostfnm/hotd0g">Researcher releases iOS zero-day after no response from Apple</a> (<a href="https://news.ycombinator.com/item?id=50906571">HN discussion</a>)</li><li><a href="https://www.youtube.com/watch?v=1Lka-hNXP74">Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</a> (<a href="https://news.ycombinator.com/item?id=50912948">HN discussion</a>)</li><li><a href="https://jonathannen.com/principles-of-loop-engineering/">Principles of Loop Engineering</a> (<a href="https://news.ycombinator.com/item?id=50903585">HN discussion</a>)</li><li><a href="https://openintelligence.foundation/protect-open-models/">We call upon Congress to protect open source and open-weight A.I.</a> (<a href="https://news.ycombinator.com/item?id=50913048">HN discussion</a>)</li><li><a href="https://news.ycombinator.com/item?id=50906074">Ask HN: How do I stop getting dumber</a> (<a href="https://news.ycombinator.com/item?id=50906074">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/">Nvidia reportedly pauses export-legal AI chip shipments to China</a></li><li><a href="https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/">AI-driven hacking wave hits NASA, Energy and the Patent Office</a></li></ul><p>Chapters: 0:01 Intro · 0:37 iOS zero-day goes public · 2:34 RTINGS and the TV firmware · 4:08 Principles of loop engineering · 5:28 Open-weight AI and Congress · 7:03 How do I stop getting dumber · 8:12 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 15: Faster, cheaper AI agents take the controls</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-15</guid>
       <pubDate>Tue, 15 Dec 2026 10:13:00 -0800</pubDate>
