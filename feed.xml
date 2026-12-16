@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 15: Faster, cheaper AI agents take the controls</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-15.mp3" length="4542582" type="audio/mpeg"/>
+      <itunes:duration>567</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>DeepSeek ships a cheap agent model, OpenAI&#x27;s Skydive drives your Mac by voice, GPT-6.3 Astra writes code to make video and 3D, GitHub Sponsors payouts are still stuck, and Arm lets a community reference site stay up.</p><ol><li><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek-V4.1-Flash-1214</a> (<a href="https://news.ycombinator.com/item?id=50889013">HN discussion</a>)</li><li><a href="https://tadhglewis.dev/github-sponsors-not-paid/">GitHub Sponsors is still not paying thousands of dollars to open source devs</a> (<a href="https://news.ycombinator.com/item?id=50888574">HN discussion</a>)</li><li><a href="https://openai.com/index/meet-skydive/">Skydive</a> (<a href="https://news.ycombinator.com/item?id=50895017">HN discussion</a>)</li><li><a href="https://arm.jonpalmisc.com/?date=20261214">Permission received from Arm to keep running this site</a> (<a href="https://news.ycombinator.com/item?id=50894458">HN discussion</a>)</li><li><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">GPT-6.3 Astra is a beast at video creation and 3D modeling</a> (<a href="https://news.ycombinator.com/item?id=50899404">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://gemini.google/overview/agent/">Google rolls out Gemini Agent</a></li><li><a href="https://status.hashicorp.com">HashiCorp&#x27;s HCP Terraform back after a long outage</a></li></ul><p>Chapters: 0:01 Intro · 0:37 DeepSeek V4.1 Flash · 2:55 GitHub Sponsors payouts · 4:26 OpenAI Skydive · 6:08 Arm reference site · 7:22 GPT-6.3 Astra · 8:48 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 14: Open source on the move</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 10:13:00 -0800</pubDate>
