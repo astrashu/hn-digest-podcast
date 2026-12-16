@@ -1,0 +1,101 @@
+# HN Digest podcast, Wednesday, Dec 16, 2026. Stories posted Tuesday, Dec 15.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm, upbeat): Hey, welcome to the HN Digest. It's Wednesday, December sixteenth, and I'm Maya.
+SAM: And I'm Sam. Five biggest Hacker News stories from yesterday, and what people had to say about them.
+MAYA: And today's theme is kind of a question. Who checks the checkers?
+SAM: Right. An iPhone security bug that went public after Apple let the report stall, and a TV review site that caught firmware that seems to notice when it's being tested.
+MAYA: Then three about AI and us: running agents in loops, a fight in Congress over open AI models, and a junior developer asking, very honestly, how do I stop getting dumber.
+SAM: <laugh> Which, relatable.
+@chapter iOS zero-day goes public
+MAYA: Okay. Number one, fourteen hundred thirty-two points. "Researcher releases iOS zero-day after no response from Apple."
+SAM: So a researcher published something they call "hot dog." It's an iOS sandbox escape, a bug in the Siri Shortcuts service, chained with a path bug in the Photos file provider.
+MAYA: And what can it do?
+SAM: They say it affects iOS fifteen all the way through twenty-seven point three. And it lets a malicious app read and write a lot of your data. Messages, notes. But not the Keychain, and not live Health data.
+MAYA: And this was reported to Apple?
+SAM: On July twenty-fourth. The researcher says the report just stalled, a promised fix date disappeared, so they gave up the bug bounty and went public.
+MAYA: Wow. So the crowd was mad at... the researcher?
+SAM: Mostly at Apple, actually. The label was "frustrated with Apple." About half blamed Apple's slow triage. Only a few were worried by the release itself.
+MAYA: And the other half?
+SAM: Mixed, or asking questions. Some people weren't sure how serious the bug really is, or how new it is. Which is fair, it's early.
+MAYA: Because they waited a long time.
+SAM: Right, one person just said, "he waited five months." And the researcher said they knew they'd lose the payout by publishing.
+MAYA: There was a bigger point in there too, about bounties.
+SAM: Yeah. Some people think the bug bounty system is breaking down, because AI is flooding vendors with reports. One person said even a company like Apple can't notice a real one among all the automated ones.
+MAYA: Huh. That's kind of a scary side effect.
+SAM: And here's the risk people pointed out. If an app can read your texts, it can read codes sent by text. So two-factor codes sent by SMS are exposed too.
+MAYA: So what should people do?
+SAM: The tip in the thread was simple: until Apple patches it, be choosy about what apps you install. App Store review is basically the main barrier right now.
+MAYA: So, fewer random new apps this week.
+SAM: <laugh> Yeah. Maybe hold off on that free flashlight app.
+@chapter RTINGS and the TV firmware
+MAYA: Number two. Six hundred forty-three points. RTINGS discovers TV firmware that mentions their name.
+SAM: So RTINGS, the TV review site, found code in LG TV firmware that literally names RTINGS. And it seems to change picture behavior, like how it handles judder, when it detects their test patterns.
+MAYA (incredulous): Wait. It recognizes the test?
+SAM: That's what it looks like. RTINGS says it'll retest the affected TVs and update its reviews. And LG has put out a statement and a firmware update.
+MAYA: And judder, for anyone wondering, is that stuttery look you get when a TV shows movie frame rates on a screen that refreshes at a different rate.
+SAM: Right, so it's exactly the kind of thing a review score depends on.
+MAYA: One caveat: the video itself wouldn't load for us, so this summary comes from the discussion.
+SAM: Right. And the crowd mood label was great. "Dieselgate déjà vu."
+MAYA: <laugh> Of course. Volkswagen.
+SAM: Exactly. And one comment sums up the worry: once you know you're being tested, it's a couple of if-else statements to work around it. And then someone said, now I have to wonder how many metrics have been secretly gamed.
+MAYA: But it wasn't all outrage.
+SAM: No, actually most people were in the middle. They said the Hacker News title overstates it, and that the code might just be leftovers. And a few went further and said RTINGS' tests reward odd behavior in the first place.
+MAYA: So the tip?
+SAM: The title is editorialized. So before you repeat the claim, check RTINGS' own write-up.
+MAYA: Good advice in general, honestly.
+SAM: And kind of fitting, for a story about checking the checkers.
+@chapter Principles of loop engineering
+MAYA: Number three. Five hundred sixty-eight points. "Principles of Loop Engineering."
+SAM: So this essay is about building systems where AI agents work, check their own results, and correct course on their own. In a loop.
+MAYA: And the goal is stability, not perfection.
+SAM: Right. There are nine principles. Things like capping how many pull requests are open at once, giving each loop one measurable goal, keeping the harness in the codebase, fast feedback, and a manual kill switch.
+MAYA: I like that the kill switch made the list.
+SAM: <laugh> Always have a kill switch.
+MAYA: And the comments split pretty evenly.
+SAM: Yeah, "split on harnesses." One camp says frontier models barely need this scaffolding anymore. Someone literally said none of this is necessary. And someone else replied, I find it hard to believe you made a good app with a paragraph.
+MAYA: Ha.
+SAM: But my favorite insight: your job isn't programmer anymore, it's quality gate engineer. Tests, linting, staged human review.
+MAYA: And there was a practical tip.
+SAM: Yes. Don't let agents commit directly. Push everything they write through a review tool, in small chunks.
+MAYA: And the middle ground?
+SAM: Models are "jagged." Great at implementing, weaker at architecture. So both camps can be right, as long as you have a well-defined goal, and humans still understand the code. And many agreed scope decides it. Narrow apps can be one-shot. Evolving systems can't.
+@chapter Open-weight AI and Congress
+MAYA: Number four. Five hundred ten points. "We call upon Congress to protect open source and open-weight AI."
+SAM: So this is an open letter and petition from the Open Intelligence Foundation, a nonprofit in San Francisco. It asks Congress to reject the TRACE Act.
+MAYA: Which does what?
+SAM: It would make platforms collect identifying details from people who upload or download certain foreign-origin AI models. The letter also objects to several other AI bills and export rules, and asks Congress to protect open-weight models and avoid regulatory capture.
+MAYA: And the crowd was mostly for open models.
+SAM: About half agreed. Supporters see open weights as a check on concentrated power. One compared it to imagining that seventy years ago, making computer software and hardware had been restricted.
+MAYA: And the critics?
+SAM: They raised misuse, like biological and cyber risks from unrestricted models. And one well-known commenter called the letter itself AI slop that attracted a bunch of name-brand signatures.
+MAYA: Ouch.
+SAM: Yeah. Thirty percent disagreed overall, and twenty percent were mixed.
+MAYA: And people worried about where this goes politically?
+SAM: One commenter said they can't see the new bipartisan panic over China and open models not leading to severe restrictions. That's the fear: rules that end up shielding the big labs.
+SAM: And a funny practical note: five more comments just said the petition form was broken. It froze, or rejected emails.
+MAYA: So if you signed it...
+SAM: ...your signature may not have gone through. Worth checking.
+@chapter How do I stop getting dumber
+MAYA: Last one, number five. Four hundred seventy-one points. "Ask HN: How do I stop getting dumber."
+SAM: So a junior developer says AI tools made them way more productive, but they feel like they've become a proxy for their agents. Skimming the output, not really retaining it.
+MAYA: Which I think a lot of people feel.
+SAM: Totally. And the thread was really kind. "Generous and practical." About two thirds gave concrete advice.
+MAYA: Give me the best tips.
+SAM: First, use AI to learn, not just to produce. Simon Willison said AI can actually speed up how fast you learn new topics. Have it explain things, and quiz you.
+MAYA: I love that.
+SAM: Second, build a rigorous review of the agent's work into your workflow. Someone put it simply: don't cut yourself out of the loop.
+MAYA: Same theme as the loop engineering story.
+SAM: Exactly. Third, do personal projects without AI. One person said, it's actually really simple.
+MAYA: And the last one?
+SAM: Keep the big picture in your own head, not the model's. And expect some struggle. As one person put it, no growth without pain.
+MAYA (thoughtful): Mm. And the pushback?
+SAM: Some questioned the premise, and some warned that managers might not reward slower, deeper learning.
+@chapter Also big today
+MAYA: Two quick ones before we go. TechCrunch, citing Reuters, reports that Nvidia has paused shipments to China of AI chips that US rules still allow, and canceled December shipments of a new one. It seems tied to investigations into Jensen Huang over alleged chip diversion.
+SAM: And Reuters reported a wave of AI-driven hacking that broke into about eighty federal, state and local agencies, including Oak Ridge National Laboratory, through a newly disclosed flaw in Microsoft's IIS web server.
+MAYA: Eighty agencies. Including NASA, the Energy Department and the Patent Office.
+SAM: And security firms estimate that two hackers alone reached more than three hundred possible victims. So if you run IIS anywhere, that's one to look at today.
+MAYA: That's the show. Links to everything are on today's digest page. Thanks for listening.
+SAM: See you tomorrow.
