@@ -1,0 +1,99 @@
+# HN Digest podcast, Tuesday, Dec 15, 2026. Stories posted Monday, Dec 14.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm, upbeat): Hey, welcome to the HN Digest. It's Tuesday, December fifteenth, and I'm Maya.
+SAM: And I'm Sam. Five biggest Hacker News stories from yesterday, plus what people said about them.
+MAYA: And today has a really clear theme. AI agents are getting faster and cheaper, and they're starting to take the controls. Like, literally the controls of your computer.
+SAM: Yeah. A cheap new DeepSeek model, OpenAI's Skydive driving your Mac by voice, and GPT six point three Astra writing code to make videos.
+MAYA: Plus GitHub Sponsors still not paying people, and a nice happy ending for a little Arm reference site.
+@chapter DeepSeek V4.1 Flash
+MAYA: So, number one. Twenty-three hundred points. DeepSeek V four point one Flash, the twelve fourteen update.
+SAM: Right. So DeepSeek updated its Flash model across the web, the app, and the API. And a fun detail: it was trained on both NVIDIA GPUs and Huawei's Ascend chips.
+MAYA: Huh. Both.
+SAM: Both. And the pitch is agents. They claim it's much better at long-running agent work and at using a computer. Sixty-one point one on Terminal Bench, eighty-three point three on a subset of OSWorld. It makes tool calls in parallel, so tasks finish faster.
+MAYA: And the price?
+SAM: Unchanged. Which is the whole point.
+MAYA: And there was a second thread about people trying it early through OpenRouter, which got folded in here.
+SAM: Right, so lots of hands-on reports.
+MAYA: One caveat I should say up front: the release notes are in Chinese, and the thread was huge, so the crowd mood here comes from just six top-level comments.
+SAM: Yeah, small sample. But the mood was basically "impressed and testing." Half supportive, half mixed, nobody really critical.
+MAYA: And people actually ran their own tests.
+SAM: They did. One person tried the same prompt on GPT six point three Astra and on this, and said DeepSeek was about twice as fast and, quote, thirty-two times cheaper. Similar output.
+MAYA (amused): Thirty-two times.
+SAM: <laugh> That's what they said. And then my favorite one: a chemist gave it and Gemini four Neon the same medicinal chemistry tasks. Pulling data out of patents, structure-activity analysis.
+MAYA: And?
+SAM: Both did the analysis well. But Neon made better figures, and it was bolder with new compound designs. DeepSeek played it safer.
+MAYA: Okay, and there was a real tip in there too, right? About Claude Code.
+SAM: Yes. So if you run this model inside Claude Code, you might be wasting money. Claude Code places its cache breakpoints one way, and DeepSeek caches by prefix, and they don't match. People said harnesses like Pi, or DeepSeek's own tool, get much higher cache hit rates.
+MAYA: That's a really useful one. And someone made the bigger point that benchmarks keep chasing quality, and just ignore cost and speed.
+SAM: Which is exactly where these flash models win.
+MAYA: So the mixed camp's verdict was roughly: it matches the pricier models on a lot of tasks, it just plays it a bit safe.
+SAM: Yeah. Cheap, fast, careful. For a lot of agent work, that's honestly what you want.
+@chapter GitHub Sponsors payouts
+MAYA: Number two. Seventeen hundred forty-two points. "GitHub Sponsors is still not paying thousands of dollars to open source devs."
+SAM: <sigh> Yeah. So the author says there's a bug that silently flips Sponsors accounts into manual payout mode. And then the money just... sits there. Until people complain.
+MAYA: How long did he wait?
+SAM: His first payout came after a hundred thirty-one days. GitHub's own terms say sixty. And just from public complaints, he counts at least fifty-five hundred Australian dollars owed or paid late, across thirteen developers.
+MAYA: And that's only the people who complained publicly.
+SAM: Right. So he's asking GitHub to pay everyone, fix the root cause, publish a postmortem, and explain why the dashboard sometimes says ninety days instead of sixty.
+MAYA: The crowd was not happy.
+SAM: No. About three quarters critical. "Angry, moving away" was the label. A GitHub staff member did reply in the thread, saying they know timely payouts matter.
+MAYA: But some people doubted their early claim that only a few were affected.
+SAM: Yeah, one person called that number "a bit suspiciously quick." And then people started voting with their wallets. One said they just cancelled their sponsorship for Servo and moved it to Open Collective. And a maintainer said they've got almost a thousand dollars locked up right now.
+MAYA: Oof. And there was a tax angle I hadn't thought about.
+SAM: Right, if back pay lands all at once, it can push someone into a bigger tax bill for that year. So late money isn't just late. It can cost you more.
+@chapter OpenAI Skydive
+MAYA: Number three. Sixteen hundred twenty-two points, and almost fourteen hundred comments. Skydive, from OpenAI.
+SAM: So Skydive lets the ChatGPT app on macOS see your screen and actually operate the computer. By text or by voice. And instead of taking screenshots, it streams live video.
+MAYA: And it's fast.
+SAM: Very. OpenAI says it responds seventeen to twenty-six times faster than its earlier computer use. On OSWorld tasks, about two minutes instead of eleven.
+MAYA: Who can get it?
+SAM: Pro users outside the EU area, the UK and Switzerland, plus Business Premium users. And it uses up your normal usage limits.
+MAYA: So the comments. The label was "wowed, wary of privacy."
+SAM: Yeah, and the line that summed up the wow side was: this is what Siri promised to be, but never achieved.
+MAYA (laughing): Oh, poor Siri.
+SAM: <laugh> And someone else said the demo looks like how people use computers in the movie Her.
+MAYA: But then privacy.
+SAM: Right. People saying, I'll be a late adopter because of privacy. Or the bigger worry that companies are getting access to, and operating, our computers for us.
+MAYA: And there was a clever insight about the speed.
+SAM: Yeah. Speed might actually backfire. Bot detection on websites looks at the timing between your clicks. So an agent that's too fast could look like a bot and get blocked.
+MAYA: Ha. Too good at its job.
+SAM: <laugh> Right. And that ties into the mixed camp's other question, which is how websites are going to treat these agents at all.
+SAM: And a few people asked what's actually new here. One commenter says it runs on a modified GPT six point one Terra under the hood.
+@chapter Arm reference site
+MAYA: Okay, number four, and this one's a feel-good story. Nine hundred fourteen points. "Permission received from Arm to keep running this site."
+SAM: So there's a community-run site, a searchable reference for Arm v eight and Arm v nine instructions and system registers. It got a takedown notice. Then there was a lot of community support, and the author talked with Arm, and got permission to keep it running.
+MAYA: And the author explained what happened in the thread.
+SAM: Yeah, someone from Arm reached out, they had some calls, and Arm's legal team worked out the details.
+MAYA: The mood was "relieved, a bit wry."
+SAM: About forty-five percent relieved, and the rest either joking that public pressure did the trick, asking what Arm actually owns here, or saying Arm was heavy-handed to start with.
+MAYA: Mostly glad, though. Lots of thank yous to Arm.
+SAM: Yeah. But my favorite insight was this one: hopefully someone at Arm also asked why so many people use this site instead of the official docs.
+MAYA: <laugh> Ouch, but fair.
+SAM: And a couple of people noticed the fix turned out to be small. Basically, a footer with some legal text was enough.
+MAYA: And someone said Hacker News front-page embarrassment has become the unofficial escalation queue.
+SAM: Which, honestly, kind of true.
+@chapter GPT-6.3 Astra
+MAYA: Number five. Eight hundred thirty-eight points. Simon Willison: "GPT six point three Astra is a beast at video creation and 3D modeling."
+SAM: So Simon tested it two days after launch. And with Sora retired, here's how it made a thirty-second animated video: it generated images, and then wrote about sixteen hundred lines of C plus plus to animate them.
+MAYA: Wait, it wrote code to make the video?
+SAM: Code to make the video. And it also built Blender scenes and upgraded some games.
+MAYA: But he flagged flaws.
+SAM: He did. There's a bird whose face moves out of sync, and he says the results so far are mostly anecdotal.
+MAYA: And the crowd was split. "Impressed but split."
+SAM: Yeah. The big insight: code is now cheap and disposable, so code is becoming the solution to every problem. Even making images and video.
+MAYA: Huh. That's a strange thought.
+SAM: And people shared demos. One said Astra did their game demo in about fifteen minutes. Another pointed to a whole game made in three hours, assets and everything.
+MAYA: And the critics?
+SAM: Some called the output slop. Two flagged comments weren't even counted. <short pause> And one practical tip: someone who makes 3D-printed parts said its modeling was really disappointing for that.
+MAYA: Good to know before you try.
+SAM: And a funny one: someone said Astra is the first model they've used that actually seems keen to write C plus plus.
+MAYA (amused): Finally, someone who likes C plus plus.
+@chapter Also big today
+MAYA: Two quick ones before we go. Google is rolling out Gemini Agent. It's a proactive assistant that runs tasks in the background, briefs you from Gmail and Calendar, and drafts replies. And it asks before it sends, books or pays anything.
+SAM: Free for adults in the US, Canada, Australia and South Korea. And HashiCorp's HCP Terraform is back after a long outage. They rotated credentials and keys and rebuilt the hosting, and say there's no sign that signing keys or releases were compromised.
+MAYA: But customers have to turn auto-apply back on themselves.
+SAM: So check that, if you use it.
+MAYA: That's the show. Links to everything are on today's digest page. Thanks for listening.
+SAM: See you tomorrow.
