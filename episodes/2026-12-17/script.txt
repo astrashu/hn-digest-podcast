@@ -1,0 +1,100 @@
+# HN Digest podcast, Thursday, Dec 17, 2026. Stories posted Wednesday, Dec 16.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm): Hey, welcome to the HN Digest. It's Thursday, December seventeenth, and I'm Maya.
+SAM: And I'm Sam. Five biggest Hacker News stories from yesterday, and what the comments made of them.
+MAYA: And honestly, today is a bit of a heavy one. The headline on the digest is "a rough day for the open internet."
+SAM: Yeah. Anna's Archive went dark, and Canada passed a surveillance law that's already pushing a VPN company out of the country.
+MAYA: Then some lighter stuff. A revolt against people pasting AI output at their coworkers, a push for an EU right to unlock your own phone, and an xkcd that made a lot of people a little emotional.
+SAM: <laugh> Including me, kind of.
+@chapter The end of Anna's Archive
+MAYA: Okay, number one. Thirty-seven hundred forty-two points, almost a thousand comments. "The end of Anna's Archive."
+SAM: So Anna's Archive is a shadow library, a huge collection of books and papers. And it says it's been locked out of its servers and most of its donation systems, by what appears to be an enforcement action.
+MAYA: And they think this is it?
+SAM: They say it will likely be the end of the project. Volunteers and a small number of companies hold backups of most of the data, and the team plans to spend its remaining savings on long-term preservation.
+MAYA: There was also a warning in there, right?
+SAM: Yes, and it's an important one. Anyone claiming to be Anna's Archive without a message signed by its published PGP key is a fraudster. And they asked anyone re-hosting the data not to use the name.
+MAYA: So expect some copycats.
+SAM: Probably. So if you see a new site using the name, be careful, especially if it asks for donations.
+MAYA: Good point.
+SAM: Now, the crowd. The label was "grieving and practical." And notably, nobody cheered the shutdown.
+MAYA: Huh.
+SAM: About half were mourning a resource that researchers and the public used, and some angrily blamed AI labs. The other half got practical, trading notes on backups and other libraries.
+MAYA: Do we know who acted?
+SAM: The site doesn't say. But several commenters suspect its scrape of the Spotify catalog drew a lot more fire than the books ever did. One person pointed out the music industry seems far more litigious.
+MAYA: Interesting. And the backups?
+SAM: A lot of the collection was put out publicly as torrents. But people worried that not many are actually keeping them alive. And one reader said they'd already spent about eleven thousand euros on a home server to mirror part of it.
+MAYA (surprised): Eleven thousand euros. That's dedication.
+@chapter Canada's Bill C-22
+MAYA: Number two. Twenty-three hundred thirty-three points. "Canada just passed privacy-destroying Bill C twenty-two, companies are leaving."
+SAM: So this is Canada's lawful-access bill, and it became law on December sixteenth. According to the civil liberties group the post cites, it lets the government order apps, phones and other digital services to build in surveillance capability.
+MAYA: And keep data?
+SAM: Yes, users' location and usage metadata, for up to six months. Without a judge, and in secret.
+MAYA: And that's according to the civil liberties group, not the government's own description.
+SAM: Right, that's how the post describes it.
+MAYA: Wow.
+SAM: And the same day, the VPN provider Windscribe said it's moving its headquarters out of Canada rather than keep logs. That announcement had its own thread, with seven hundred seventy-five points.
+MAYA: And the crowd? I'm guessing not happy.
+SAM: The label was just "alarmed." Nobody defended the bill. Small sample though, five top-level comments. People stressed that opposition crosses party lines, and compared it with earlier laws in Australia and the UK.
+MAYA: There was a Tailscale question.
+SAM: Right. Someone asked, does this mean Tailscale too? And the poster said yes, and linked Tailscale's own post on the bill. Another commenter said, huh, didn't realize they were based there.
+MAYA: And the comparison to Australia?
+SAM: Several said all this kind of legislation was passed in Australia first. And one person listed Iceland, Switzerland and Panama as countries they think are safer bases for privacy.
+MAYA: And the neutral comments?
+SAM: Mostly questions about which services are actually caught by it. Which, for a law this broad, is the big unknown.
+MAYA: Any tip?
+SAM: For Canadians listening: commenters suggest writing to your MP. One said, I've emailed mine, please do the same.
+@chapter I don't want your Claude output
+MAYA: Okay, number three. Seventeen hundred twenty-nine points. And I love this title. "I don't want your goddamn Claude output."
+SAM: <laugh> So it's a text post venting about colleagues who answer questions with long, unedited walls of AI-generated text.
+MAYA: Oh, we've all seen that.
+SAM: Right. The author's point is that prompting a model doesn't make you an expert. And they object to being asked to verify pages of output that nobody actually reviewed.
+MAYA: And the crowd was "mostly fed up."
+SAM: Yeah, about half agreed, and called it disrespectful. And the core complaint was effort asymmetry. Generating text is cheap, reading and checking it is not. One commenter just said, asymmetry of effort is a real killer.
+MAYA: And another one I liked: everyone imagines using it on other people.
+SAM: <laugh> Right, never on themselves.
+MAYA: So what do you do about it?
+SAM: Two tips. First, when someone sends you a wall of AI text, ask them to hop on a call and talk it through for five minutes instead.
+MAYA: Ooh, that's a good filter.
+SAM: And second, if you do share model output, label it clearly. Be upfront that it's AI.
+MAYA: And the other side?
+SAM: The pushback was mostly sarcasm, or advice to just ignore it, or to point your own agent back at them and move on. Not really a defense of pasting unedited AI text.
+MAYA (amused): So the answer to AI spam is... more AI.
+SAM: <laugh> For some people, apparently. About a third disagreed with the post, but almost nobody said, yes, please send me more walls of text.
+@chapter Own Your Phone
+MAYA: Number four. Sixteen hundred twelve points. "Own Your Phone."
+SAM: So this is a campaign preparing a European Citizens' Initiative, which is a formal way to ask for new EU law, in this case about owning your phone.
+MAYA: What are they asking for?
+SAM: Three things. One, you should be able to unlock and relock your phone's bootloader with your own keys, without losing your warranty. Two, a ban on hardware attestation, like Google's Play Integrity, that shuts out alternative operating systems. And three, software repairability that doesn't depend on the vendor.
+MAYA: And who's behind it?
+SAM: Murena, the e Foundation, KDE Eco and Repair Cafe. The formal EU petition comes later.
+MAYA: The mood was "mostly supportive."
+SAM: Yeah. Half supportive, and people swapped stories about apps that refuse to work on unlocked phones. One person said, it's wild how many things I'm locked out of because of an unlocked bootloader.
+MAYA: Even though unlocking just means you can install your own software.
+SAM: Exactly. And there was a useful reality check about custom ROMs. Some carrier firmware is closed, so on LineageOS you can lose features like calling over LTE or Wi-Fi.
+MAYA: Good to know before you switch.
+SAM: And a tip: even without a custom ROM, some changes are possible on stock Android without root.
+MAYA: And someone said their Android devices are already Google-free.
+SAM: Yeah, so it's doable today, with some trade-offs.
+MAYA: And the critics?
+SAM: Mostly people reporting sign-up errors on the site, or doubting the initiative can win.
+@chapter xkcd: Internet Friends
+MAYA: Number five, and this one's softer. Seven hundred forty-six points. xkcd number thirty-three thirty-eight, "Internet Friends."
+SAM: So the comic traces one person's life online, from AOL chatrooms and IRC, to today's centralized, AI-filled web. And it ends by proposing in-person vouching for identity, kind of like the old PGP key-signing parties.
+MAYA: One caveat: the comic image wouldn't load for us, so this description comes from the discussion.
+SAM: And the mood was "nostalgic and moved." About two thirds said it hit home, and shared their own early-web stories.
+MAYA: There's a sharp observation someone made.
+SAM: Yeah. In the comic, the AI has a face, while every actual human is faceless. Someone called that a hard-hitting juxtaposition.
+MAYA (quietly): Oof. That's good.
+SAM: And a lot of people said they want a working web of trust, but every time someone builds one, it fails. A few older readers remembered FOAF, an old friend-of-a-friend scheme.
+MAYA: And the cynics?
+SAM: A minority doubt the old web can come back, since society and the platforms have changed.
+@chapter Also big today
+MAYA: Three quick ones. First, a Linux bug called "Dirty Wrap." A flaw in the kernel's TLS module lets any local user become root, on kernels going back to four point twenty. There's a public exploit that works on default installs of six major distros.
+SAM: Fixed kernels shipped on December fourteenth. So update. And until you can, the advisory says to block and unload the TLS module.
+MAYA: Second, Redis confirmed a breach of its build and test systems. An attacker used stolen tokens and took backups from twenty-six entry-level customer databases.
+SAM: Redis found no tampered packages so far, but it replaced its package signing keys. So if you install Redis with APT or RPM, you need to install the new key.
+MAYA: And third, Google unveiled Gemini Titanium, a security model for finding and patching vulnerabilities. Only for vetted partners for now. Google says it found a hundred forty previously unknown Chrome bugs in testing.
+SAM: That's the show. Links to everything are on today's digest page.
+MAYA: Thanks for listening. See you tomorrow.
