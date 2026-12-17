@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 17: A rough day for the open internet</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-17.mp3" length="4274880" type="audio/mpeg"/>
+      <itunes:duration>534</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>Anna&#x27;s Archive goes dark after an apparent enforcement action, Canada passes a surveillance law that pushes Windscribe out, a revolt against pasted AI output, a push for an EU right to unlock your phone, and an xkcd about the friends we made online.</p><ol><li><a href="https://annas-archive.gl/">The end of Anna&#x27;s Archive</a> (<a href="https://news.ycombinator.com/item?id=50924202">HN discussion</a>)</li><li><a href="https://news.ycombinator.com/item?id=50927980">Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</a> (<a href="https://news.ycombinator.com/item?id=50927980">HN discussion</a>)</li><li><a href="https://news.ycombinator.com/item?id=50927814">I don&#x27;t want your goddamn Claude output</a> (<a href="https://news.ycombinator.com/item?id=50927814">HN discussion</a>)</li><li><a href="https://www.ownyourphone.org/">Own Your Phone</a> (<a href="https://news.ycombinator.com/item?id=50925154">HN discussion</a>)</li><li><a href="https://xkcd.com/3338/">Internet Friends (xkcd 3338)</a> (<a href="https://news.ycombinator.com/item?id=50924121">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://seclists.org/oss-sec/2026/q4/1214">Linux “Dirty Wrap” bug gives root on kernels since 4.20</a></li><li><a href="https://redis.io/blog/security-incident-redis-development-systems-122026/">Redis confirms a breach of its build and test systems</a></li><li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Google unveils Gemini Titanium for cyber defense</a></li></ul><p>Chapters: 0:01 Intro · 0:38 The end of Anna&#x27;s Archive · 2:24 Canada&#x27;s Bill C-22 · 4:09 I don&#x27;t want your Claude output · 5:27 Own Your Phone · 6:51 xkcd: Internet Friends · 7:56 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 16: Who checks the checkers?</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 10:13:00 -0800</pubDate>
