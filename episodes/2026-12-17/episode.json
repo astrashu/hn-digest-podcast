@@ -1,0 +1,40 @@
+{
+  "duration_sec": 533.6,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "The end of Anna's Archive",
+      "start": 37.5
+    },
+    {
+      "title": "Canada's Bill C-22",
+      "start": 144.4
+    },
+    {
+      "title": "I don't want your Claude output",
+      "start": 248.6
+    },
+    {
+      "title": "Own Your Phone",
+      "start": 327.2
+    },
+    {
+      "title": "xkcd: Internet Friends",
+      "start": 410.6
+    },
+    {
+      "title": "Also big today",
+      "start": 475.8
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4269078
+}
