@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 18: Canada&#x27;s surveillance law lands as AI trust frays</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-18.mp3" length="4247503" type="audio/mpeg"/>
+      <itunes:duration>530</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>Fallout from Canada&#x27;s Bill C-22, OpenCode leaves Electron for Rune, Mistral 5 Nano and Flash, frustration with Claude&#x27;s safeguards, and a founder locked out of the Google account that runs their company&#x27;s billing.</p><ol><li><a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake">Bill C-22&#x27;s passage is a generational mistake</a> (<a href="https://news.ycombinator.com/item?id=50936183">HN discussion</a>)</li><li><a href="https://opencode.ai/changelog/v2.6.0">Goodbye Electron: Native desktop and web on Rune</a> (<a href="https://news.ycombinator.com/item?id=50936753">HN discussion</a>)</li><li><a href="https://mistral.ai/news/mistral-5/">Mistral 5 Nano and Flash</a> (<a href="https://news.ycombinator.com/item?id=50940325">HN discussion</a>)</li><li><a href="https://news.ycombinator.com/item?id=50933107">Tell HN: Claude&#x27;s newest Opus model safeguards trigger when asking about Huawei GPU, local models</a> (<a href="https://news.ycombinator.com/item?id=50933107">HN discussion</a>)</li><li><a href="https://news.ycombinator.com/item?id=50936177">Ask HN: Google disabled my company&#x27;s billing mail out of the blue</a> (<a href="https://news.ycombinator.com/item?id=50936177">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html">Critical Node.js 26 flaw in JSON parsing</a></li><li><a href="https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/">Google expected pushback on Gemini for students, report says</a></li></ul><p>Chapters: 0:01 Intro · 0:32 Bill C-22, the follow-up · 2:18 OpenCode leaves Electron · 3:56 Mistral 5 Nano and Flash · 5:27 Claude safeguards · 6:50 Locked out of Google · 8:08 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 17: A rough day for the open internet</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-17</guid>
       <pubDate>Thu, 17 Dec 2026 10:13:00 -0800</pubDate>
