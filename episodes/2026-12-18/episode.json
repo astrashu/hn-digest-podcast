@@ -1,0 +1,40 @@
+{
+  "duration_sec": 530.1,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "Bill C-22, the follow-up",
+      "start": 31.8
+    },
+    {
+      "title": "OpenCode leaves Electron",
+      "start": 137.7
+    },
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "start": 236.3
+    },
+    {
+      "title": "Claude safeguards",
+      "start": 327.0
+    },
+    {
+      "title": "Locked out of Google",
+      "start": 409.6
+    },
+    {
+      "title": "Also big today",
+      "start": 487.7
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4241701
+}
