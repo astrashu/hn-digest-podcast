@@ -1,0 +1,104 @@
+# HN Digest podcast, Friday, Dec 18, 2026. Stories posted Thursday, Dec 17.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm, upbeat): Hey, welcome to the HN Digest. It's Friday, December eighteenth, and I'm Maya.
+SAM: And I'm Sam. Five biggest Hacker News stories from yesterday, plus the best of the comments.
+MAYA: So Canada's surveillance law is back on top today, and around it there's a whole cluster of AI stories.
+SAM: Yeah. Mistral's new open models, people frustrated with Claude's safeguards, and the coding tool OpenCode ditching Electron.
+MAYA: And a founder locked out of the one Google account that runs their company's billing. Which is, honestly, a nightmare.
+SAM: <sigh> Every founder's nightmare.
+@chapter Bill C-22, the follow-up
+MAYA: Okay, number one. Twelve hundred points. "Bill C twenty-two's passage is a generational mistake."
+SAM: So this is from OpenMedia, a Canadian digital rights group. They say the House of Commons passed the Lawful Access Act on December ninth, after rejecting most of the Senate's privacy safeguards.
+MAYA: Including?
+SAM: Including a ban on orders that weaken encryption. So, as OpenMedia describes it, the government can make providers keep every user's metadata for up to six months, and issue secret, renewable orders to build surveillance capabilities. With no public registry of those orders.
+MAYA: Now, one thing I want to flag. Yesterday's thread said the bill became law on December sixteenth. OpenMedia's account says the Senate is expected to accept the House version, with royal assent likely before the end of the year.
+SAM: Right. So the exact last step depends on who you read. Either way, OpenMedia expects a court challenge under Canada's Charter of Rights.
+MAYA: And the crowd?
+SAM: "Angry, then organizing." Three quarters agreed with the article. And the mixed camp doubted that most Canadians care enough about privacy for this to change much.
+MAYA: But some people were hopeful.
+SAM: Yeah. Several pointed out that past surveillance laws were later rolled back. One commenter just said, mistake, but reversible.
+MAYA: And there was a really concrete tip.
+SAM: There was. A quieter bill, C thirty-four, is still open for input. Written briefs to the committee are due Monday, January eleventh.
+MAYA: What's in that one?
+SAM: One commenter's read is that its definition of a chatbot service is broad enough that AI models offered through an API would likely be covered.
+MAYA: Huh. So that one matters to a lot of developers.
+SAM: Right. And the builders in the thread said the long-term answer is more encrypted, decentralized apps, outside the big walled gardens.
+MAYA: And this is a follow-up to what we talked about yesterday, with Windscribe moving its headquarters out of Canada.
+SAM: Right. Yesterday was the shock. Today is people figuring out what to do next.
+@chapter OpenCode leaves Electron
+MAYA: Number two. Nine hundred ninety-nine points. So close to a thousand. "Goodbye Electron: native desktop and web on Rune."
+SAM: <laugh> One point short. So OpenCode, the AI coding tool, moved its desktop app and web UI onto Rune. It's a new runtime that replaces Electron, and it starts with no Chromium at all.
+MAYA: And the numbers they claim?
+SAM: Up to a hundred times faster. As little as forty megabytes of CPU memory and ninety of GPU memory on Windows. Installers up to forty percent smaller, and small, verified updates.
+MAYA: And if you need a browser inside the app?
+SAM: There's an optional browser feature, and that one downloads an engine of about a hundred thirty to a hundred ninety megabytes in the background. So you only pay for it if you use it.
+MAYA: Okay, a hundred times faster sounds like a lot.
+SAM: And that's exactly what the crowd poked at. The mood was "pleased, wants proof." People love leaving Electron, but one reader went looking for the evidence and found more like fifteen times faster on first paint, not a hundred.
+MAYA: Still good!
+SAM: Still very good. And a reply guessed that waiting on the background service eats some of the time.
+MAYA: Any tips in there?
+SAM: Yes, a fun one. Rune has a headless mode that can take screenshots of the UI, which is really handy for automated UI tests in CI.
+MAYA: Oh, nice.
+SAM: And a warning: lighter webview-based apps aren't a free win. On Linux, the GTK WebKit build performs poorly, and someone asked whether the memory numbers were measured properly.
+MAYA: And there was a funny economic angle.
+SAM: Right. Memory prices are up because of the AI boom, and that's actually pushing developers toward lighter apps.
+MAYA: <laugh> The AI boom making apps leaner. I'll take it.
+@chapter Mistral 5 Nano and Flash
+MAYA: Number three. Eight hundred forty-eight points. Mistral five, Nano and Flash.
+SAM: So Mistral previewed two open-weight models, trained with NVIDIA. Nano is ninety-five billion parameters with seven billion active, and it fits on one Hopper GPU. Flash is four hundred twenty-two billion, with twenty-four billion active.
+MAYA: And how good are they?
+SAM: On the Artificial Analysis Intelligence Index, Flash scores forty point four and Nano thirty-five point six. And API prices start at about ten and a half cents per million input tokens for Nano, and twenty-one cents for Flash.
+MAYA: That's cheap.
+SAM: Very. Weights are on Hugging Face, under a modified MIT license.
+MAYA: Mood?
+SAM: "Impressed, testing claims." About half positive. Lots of people plan to swap it in for Qwen as their local model, and they liked the cybersecurity scores.
+MAYA: And the skeptics?
+SAM: One person noticed it's a jump from twenty-six to forty on that index, compared with Mistral's previous large model. Which is huge. But another said their last four Mistral downloads didn't live up to the benchmarks.
+MAYA: Ah. Trust, but verify.
+SAM: Exactly. And a practical tip: most of the weights ship natively in four-bit format, so Nano should run unquantized with about sixty-four gigabytes of memory. Flash is four hundred seventy-six gigabytes on disk, though.
+MAYA: So, Nano for your home setup.
+SAM: <laugh> Nano for the home setup. Also, sharp-eyed readers noticed the charts compare against two different DeepSeek releases. Probably because the newer one came out only three days earlier.
+MAYA: Right, the one we covered on Tuesday.
+SAM: And a few people just found the custom license annoying.
+@chapter Claude safeguards
+MAYA: Number four. Seven hundred thirty-nine points. And this one's about Claude, Anthropic's AI.
+SAM: Right. The poster says Claude's newest Opus model triggered its safeguards when they asked about Huawei GPUs and local models.
+MAYA: What were they asking, exactly?
+SAM: They wanted research on running two Huawei Atlas cards for local models. Linux drivers, hardware needs, speeds. And the request was flagged under Anthropic's frontier AI safeguards, and handed to an older model.
+MAYA: And one caveat: it's a self-post, so this all comes from the post and the discussion.
+SAM: Right. And a lot of commenters reported similar refusals on ordinary security and coding work. The mood was "frustrated, eyeing exits."
+MAYA: Eyeing exits, meaning...
+SAM: Meaning people talked about dropping annual plans, or moving to pay-as-you-go and open models. One said they cancelled their yearly subscription after a basic request was rejected.
+MAYA: Hm. And the practical advice?
+SAM: Several said, don't pay a year ahead while policies are still shifting. And one praised DeepSeek for being completely pay as you go.
+MAYA: Was anyone on Anthropic's side?
+SAM: About a third defended the policy. One said, I use different tools for different tasks. And another said, if you pay a year upfront, you have to own that risk.
+MAYA: So the practical upshot from the thread?
+SAM: Mostly: keep your options open. Pay monthly or as you go, and have more than one tool you can turn to.
+@chapter Locked out of Google
+MAYA: Last one, number five. Six hundred eight points. "Google disabled my company's billing mail out of the blue."
+SAM: So a founder's Google account, the one used for all of the company's subscriptions and bills, was disabled without warning. And a broken text-message verification loop blocks the appeal.
+MAYA: Oh no.
+SAM: So they can't stop an expensive recurring charge, and they can't get into the services they signed into with that account. Calls, and even a Better Business Bureau complaint, only got canned replies pointing back to the recovery tool.
+MAYA: And the crowd was completely on their side.
+SAM: All four top comments faulted Google. Small sample, but very clear.
+MAYA: Calling a lockout with no human to appeal to unacceptable.
+SAM: Right. And the replies were all about limiting the damage next time.
+MAYA: So what's the lesson?
+SAM: Keep critical things off a single Google account. One person even said, make a Gmail account just for your phone, and use it for nothing else.
+MAYA: Because?
+SAM: Because Google can link accounts through shared phones or SIM cards, so one ban can spread to your other accounts.
+MAYA: Yikes. Any way to escalate?
+SAM: For Californians, commenters suggested the state Attorney General. And one pointed out that starting January first, large businesses in California have to offer live human customer service by phone.
+MAYA: Oh, that's useful.
+SAM: And in the EU, data-access rights can at least force Google to hand over the account's data.
+@chapter Also big today
+MAYA: Two quick ones before we go. A critical flaw in Node.js twenty-six, in JSON parsing. Deeply nested JSON can crash servers without logging in.
+SAM: Node twenty-six point fifteen point one fixes it, and versions twenty-two and twenty-four aren't affected. So if you're on twenty-six, update.
+MAYA: And it's rated nine point eight out of ten for severity. Researchers even showed code execution in one constrained test.
+SAM: Which is why it's worth doing today, not next week.
+MAYA: And the New York Times, citing documents from an FTC complaint, reports that Google heard parents' worries about AI and critical thinking back in twenty twenty-three, and still pushed Gemini into schools. Google disputes that account.
+SAM: That's the show. Links to everything are on today's digest page.
+MAYA: Thanks for listening, and have a good weekend.
