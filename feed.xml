@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 19: Mourning a library, doubting the scoreboards</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-19.mp3" length="4424300" type="audio/mpeg"/>
+      <itunes:duration>552</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>A testy debate over Anna&#x27;s Archive, a log of tech services getting worse, Google&#x27;s Gemini Helium, Anthropic&#x27;s verified Rattle language, and an audit showing how often AI benchmarks mislead.</p><ol><li><a href="https://murugappan.com/long-live-annas-archive/">Long Live Anna&#x27;s Archive</a> (<a href="https://news.ycombinator.com/item?id=50951237">HN discussion</a>)</li><li><a href="https://enshittification.peng.ly/">Everything Is Shit Now</a> (<a href="https://news.ycombinator.com/item?id=50950460">HN discussion</a>)</li><li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium</a> (<a href="https://news.ycombinator.com/item?id=50953587">HN discussion</a>)</li><li><a href="https://github.com/anthropics/rattle">Anthropic&#x27;s Rattle Language</a> (<a href="https://news.ycombinator.com/item?id=50953345">HN discussion</a>)</li><li><a href="https://hamel.dev/blog/posts/benchmarks/">Lies, damned lies, and AI benchmarks</a> (<a href="https://news.ycombinator.com/item?id=50948647">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://therecord.media/british-tax-agency-hacked-and-never-told-victims">HMRC was hacked and never told 8.5 million people</a></li><li><a href="https://qz.com/micron-25-billion-advanced-chip-packaging-new-york-121826">Micron plans a $25 billion chip packaging plant in New York</a></li></ul><p>Chapters: 0:01 Intro · 0:34 Long live Anna&#x27;s Archive · 2:23 Everything is worse now · 3:59 Gemini Helium · 5:34 Anthropic&#x27;s Rattle language · 7:08 Lies, damned lies, and AI benchmarks · 8:28 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 18: Canada&#x27;s surveillance law lands as AI trust frays</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-18</guid>
       <pubDate>Fri, 18 Dec 2026 10:13:00 -0800</pubDate>
