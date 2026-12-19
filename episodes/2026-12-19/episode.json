@@ -1,0 +1,40 @@
+{
+  "duration_sec": 552.2,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "Long live Anna's Archive",
+      "start": 34.2
+    },
+    {
+      "title": "Everything is worse now",
+      "start": 143.2
+    },
+    {
+      "title": "Gemini Helium",
+      "start": 239.3
+    },
+    {
+      "title": "Anthropic's Rattle language",
+      "start": 333.9
+    },
+    {
+      "title": "Lies, damned lies, and AI benchmarks",
+      "start": 427.6
+    },
+    {
+      "title": "Also big today",
+      "start": 508.4
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4418498
+}
