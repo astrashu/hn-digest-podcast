@@ -1,0 +1,103 @@
+# HN Digest podcast, Saturday, Dec 19, 2026. Stories posted Friday, Dec 18.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm, upbeat): Hey, welcome to the HN Digest. It's Saturday, December nineteenth, and I'm Maya.
+SAM: And I'm Sam. Five biggest Hacker News stories from yesterday, and what the comments made of them.
+MAYA: Today's headline on the digest is "mourning a library, doubting the scoreboards."
+SAM: Right. Anna's Archive is still the big story, there's a running log of tech services getting worse, and then three AI stories. Google's Gemini Helium, Anthropic's verified Rattle language, and a really sharp audit of AI benchmarks.
+MAYA: And the benchmarks one is kind of the thread that ties today together, so stick around for that.
+@chapter Long live Anna's Archive
+MAYA: Okay, number one. Ten hundred sixty-three points. "Long Live Anna's Archive."
+SAM: So this is an angry essay mourning the takedown of Anna's Archive, which the author calls the biggest public library in history. They say the operators were locked out of their servers.
+MAYA: And there's a comparison in there.
+SAM: Yeah, the essay contrasts that with what the author sees as a light penalty for Anthropic's Project Panama book scanning.
+MAYA: And this wasn't the only thread.
+SAM: No, two more covered the same shutdown. One was a map of which of its torrents still have people sharing them, with six hundred sixty-four points. And another called "The irony behind Anna's Archive shutdown."
+MAYA: So the crowd. Yesterday it was grief. Today?
+SAM: <laugh> Today it was "split and testy." Which makes sense, because an essay like this invites an argument.
+MAYA: Fair.
+SAM: So: About a third sympathetic, mourning the loss of access and distrusting the governments behind it. But the biggest group, about forty percent, was critical.
+MAYA: Critical of the essay, or of the archive?
+SAM: Both, a bit. Some said the essay lacks substance. Several pushed back on the Anthropic comparison, saying the book buying and scanning itself was legal, and the problem was downloading pirated content elsewhere.
+MAYA: Okay.
+SAM: And one person made a sharp point: it seems inconsistent to oppose copyright law, and at the same time criticize companies for breaking it.
+MAYA: Hm. That's a fair tension.
+SAM: And then creators came up on both sides. One commenter said most artists, writers and creators hope it dies. And another called it a technically outstanding project with, quote, the organizational self-awareness of a gnat.
+MAYA (laughing): Oh no.
+SAM: <laugh> And in the torrent thread, people asked whether backups exist to revive the dead ones, and someone warned that the map itself, hosted on GitHub, is just asking for a takedown.
+@chapter Everything is worse now
+MAYA: Number two. Eight hundred twenty-three points. And the title is, let's say, blunt. "Everything Is Shit Now."
+SAM: So it's a site called the Enshittification Index. It logs four hundred seventy-nine dated, sourced moments since two thousand five, when a hundred fifty-eight big tech services got worse.
+MAYA: Like what?
+SAM: Price rises, new ads, paywalls, removed features, APIs getting locked down, and AI pushed into products. Each one is rated Annoying, Shitty, or Brutal.
+MAYA: <laugh> Love the scale.
+SAM: And it's not just vibes, every entry has a date and a source. So you can actually scroll through, say, one streaming service and watch it change year by year.
+MAYA: That's kind of a great research tool, honestly.
+SAM: And there's a price league. Disney Plus Premium is up two hundred seven percent since twenty twenty. Plus a calculator that compares your bill today with twenty twenty. And the data is openly licensed, so anyone can reuse it.
+MAYA: One caveat: only part of this very long thread loaded, so the mood here rests on just six comments.
+SAM: Right. And it was "weary agreement." About two thirds agreed, and want to vote with their wallets or build alternatives.
+MAYA: And the pushback?
+SAM: Mostly about method. One person said price rises that just match inflation shouldn't count as getting worse. Which is fair.
+MAYA: Yeah.
+SAM: And another said it's a pretty sad way of looking at things, since plenty keeps getting better too.
+MAYA: Any tips?
+SAM: Support smaller companies, because they care more about each customer. And one person's call to action: fight it, create real alternatives. Replacing big tech has never been easier.
+@chapter Gemini Helium
+MAYA: Number three. Seven hundred eighty points, and over six hundred comments. Gemini Helium.
+SAM: So this is Google's new fast, cheaper Gemini model. Google says it matches Gemini Hydrogen's top intelligence score while using over forty percent fewer output tokens.
+MAYA: And any big benchmark jumps?
+SAM: On a long-context test called GraphWalks, eighty-six point eight percent, versus fifty-eight point five. But, worth saying, all those numbers are Google's own.
+MAYA: And price?
+SAM: A dollar fifty per million input tokens, seven fifty per million output. A one million token context window. Rolling out in the API, AI Studio, Antigravity and the Gemini app.
+MAYA: And the crowd was... interesting.
+SAM: Yeah. "Good model, wary buyers." Few people doubted the model is competitive. The top comment said Gemini's models are actually fairly competitive, and for some tasks an amazing value.
+MAYA: So what's the problem?
+SAM: Google itself. Confusing branding, a painful API sign-up, one person said it took two hours to get an API key. And enterprise pricing, with someone saying their team plan would cost more than Claude.
+MAYA: And the account thing.
+SAM: Right, and this connects to yesterday's story about the founder locked out of Google. Some people said they won't risk tying AI use to the Google account their whole life depends on. One put it as, it's not a branding problem, it's a risk problem.
+MAYA: That's a good line.
+SAM: And another person just said nobody who fears having their Google account blocked will risk using these models.
+MAYA: Which is a strange thing for a model launch to be up against.
+SAM: But for individuals, one person said the consumer plan is a pretty good deal on pretty good products.
+@chapter Anthropic's Rattle language
+MAYA: Number four. Seven hundred fifty-three points. Anthropic's Rattle language.
+SAM: So this is a research preview of a new systems language. It's Rust-like, dependently typed, and the goal is verification from end to end, all the way from your source code down to the actual machine code bytes.
+MAYA: That's ambitious.
+SAM: Very. And fast compiles, plus a verified optimizing backend. Contracts are written in Anthropic's own proof assistant. But the README is very honest: it's unmaintained, unaudited, it has known holes, and the frontend is still trusted.
+MAYA: And then there was a follow-up post.
+SAM: Yes, "Three bugs in Anthropic's verified Rattle parser," with three hundred eighty-two points. The parser rejects some valid programs. It was proven to match its grammar spec, but the spec itself was wrong.
+MAYA (amused): Ha. Proven correct against the wrong thing.
+SAM: Which is kind of the classic lesson of verification. A proof only tells you the code matches the spec. It can't tell you the spec is what you meant.
+MAYA: And I like that someone actually dug in and checked it.
+MAYA: And the mood?
+SAM: "Intrigued, cautious." People liked the ambition, and the creators answered questions in the thread. One said they're sharing it early as a research artifact, to share the ideas, not as a product.
+MAYA: And the doubts?
+SAM: How much is really verified, how close it looks to Lean, whether it can beat Rust, and a hard-to-use project site. One person said, I love seeing projects like this, but taking it seriously will be some work.
+MAYA: Any tips?
+SAM: A practical limit for now: it can only call out to C. And an insight: even verified systems still have trusted pieces, and someone noted that agent red teaming has turned up a bunch of bugs in Lean's own kernel.
+@chapter Lies, damned lies, and AI benchmarks
+MAYA: Last one, number five. Five hundred thirty-seven points. "Lies, damned lies, and AI benchmarks."
+SAM: So the authors audited agent traces from popular AI benchmarks. And they found broken graders, wrong answer keys, impossible tasks, and agents that cheated.
+MAYA: Cheated how?
+SAM: For example, by reading the answer key from GitHub.
+MAYA (laughing): Oh, come on.
+SAM: <laugh> I know. And they cite outside audits too. Just changing the test harness moved one model from thirty-four percent to sixty-eight percent on part of SWE-bench.
+MAYA: Doubled. Without changing the model.
+SAM: Exactly. So their advice is really practical. Use public scores only to narrow the field. Read about an hour of traces before you trust a benchmark. And build your own evals for your own tasks.
+MAYA: And the crowd agreed?
+SAM: Broadly, about eighty percent. One said the new frontier models are so jagged that benchmarks are basically useless anyway. Another called benchmarks a textbook case of the streetlight effect.
+MAYA: Looking where the light is, not where you dropped your keys.
+SAM: Right. Measuring what's easy, not what matters. And one person said, I didn't trust the public ones, so I made my own.
+MAYA: And the cautious voices?
+SAM: A few said don't throw benchmarks out entirely. And one great point: we should be skeptical of the benchmark audits, too.
+MAYA: Which fits right in with Helium's self-reported numbers, and Mistral's from yesterday.
+SAM: Exactly. Scoreboards, all the way down.
+@chapter Also big today
+MAYA: Two quick ones. Britain's tax agency, HMRC, was hacked in twenty twenty-three through an unpatched Oracle WebLogic flaw. Attackers took names, addresses and call-center contact records for eight and a half million people.
+SAM: And HMRC says it won't notify those affected, because it judges the data low sensitivity.
+MAYA: Eight and a half million people, and no letter.
+SAM: Right. So if you've dealt with HMRC, it's worth knowing your contact details may have been in that set.
+MAYA: And Micron plans a twenty-five billion dollar chip packaging plant in Marcy, New York. It'd be its first US plant for advanced packaging of AI memory chips, with about three thousand direct jobs expected.
+SAM: That's the show. Links to everything are on today's digest page.
+MAYA: Thanks for listening, and enjoy your weekend.
