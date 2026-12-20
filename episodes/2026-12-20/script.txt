@@ -1,0 +1,99 @@
+# HN Digest podcast, Sunday, Dec 20, 2026. Stories posted Saturday, Dec 19.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm): Hey, welcome to the HN Digest. It's Sunday, December twentieth, and I'm Maya.
+SAM: And I'm Sam. Five biggest Hacker News stories from yesterday, and what people said about them.
+MAYA: And one story really dominated. The headline on the digest is "backlash over Anthropic's new research limits."
+SAM: Yeah, it filled several of the top threads. And then there's Wix claiming someone's domain, a cost argument against Claude's API, LinkedIn's Premium upsell, and a lovely piece about how a blind programmer hears code.
+MAYA: That last one is my favorite today, so we'll end on a high note.
+@chapter Anthropic's research limits
+MAYA: Okay, number one. Twenty-seven hundred fifty-three points, almost nine hundred comments. The post title is "Anthropic is becoming one of the greatest threats to scientific freedom."
+SAM: Strong words. So here's what set it off. On December eighteenth, Anthropic announced that its next Opus model will visibly block help with certain kinds of AI research.
+MAYA: Which kinds?
+SAM: Things like pretraining data for large language models, tokenizers, model architectures, optimizers, and scaling. And Anthropic says models since Claude Fable five point two are already trained to limit gains in pretraining methods, architectures and kernels.
+MAYA: And its own internal research models?
+SAM: Keep no such limits.
+MAYA: So the limits apply to customers, but not to Anthropic's own researchers.
+SAM: That's how the announcement lays it out, and that asymmetry is a big part of why people got so angry.
+MAYA: And their reasoning?
+SAM: Anthropic's stated reasons are that algorithmic advances are hard to contain once they're shared, that they could let dangerous models spread or outpace human control, and that they could help China catch up.
+MAYA: One caveat. The post itself, on X, wouldn't load for us, so this comes from Anthropic's announcement and the discussions.
+SAM: Right. And the backlash spread to other big threads. One was an "MIT plus no Claude" license, with over two thousand points. It's an MIT-style license that grants rights to everyone except Anthropic.
+MAYA: <laugh> Pointed.
+SAM: Very. And another, with seventeen hundred points, from a biomedical postdoc who says Opus five point five now refuses their blood-cell analysis code.
+MAYA: So what was the mood?
+SAM: "Angry, shopping around." Across the three threads, no top-level comment that we read defended the policy. About two thirds were against Anthropic. They called it gatekeeping, compared it to past attempts to control printing, and said they're moving to Gemini or open models.
+MAYA: And the researchers?
+SAM: People in biology and chemistry said the refusals go well beyond the new AI research blocks. Someone who supports researchers at a big university said Claude has been unusable for their bio and chem folks.
+MAYA: Huh.
+SAM: And the bigger insight: many said this makes switching to open-weight or rival models a practical choice now, not just a principled one.
+MAYA: And the mixed camp?
+SAM: Mostly debating tactics. Like, the no-Claude license isn't open source by the official definition, and it may not hold up legally. Some prefer the AGPL instead.
+MAYA: And someone asked about volunteer computing, right?
+SAM: Yes, like Folding at Home, to train open models. And the answer was, it's hard, because training steps depend on each other and need really fast connections between machines.
+MAYA: So you can't just split it across a million home computers.
+SAM: Right. Each step needs the last one finished, so the machines have to sit right next to each other, basically.
+MAYA: And the announcement's own thread was posted on the eighteenth, so this has been building for a couple of days.
+SAM: Yeah. On Friday's episode it was refusals around Huawei GPUs. Now it's the policy itself.
+@chapter Wix and the domain
+MAYA: Number two. Eleven hundred sixty points. "Wix refunded my dot com domain transfer, locked my account, and now claims ownership."
+SAM: <sigh> Okay, so. A user moved a domain they'd held for a long time over to Wix. Wix then refunded the transfer, locked the account, and asked for photos of their ID and bank card. Over plain email.
+MAYA (incredulous): Over email?
+SAM: Over email. And even after the details matched, Wix refused to release the code needed to transfer the domain out. And now Wix's risk team says that because of the refund, the domain is no longer theirs.
+MAYA: That's wild.
+SAM: There's a complaint in with ICANN, the body that oversees domain names, but it's moving slowly. And later, Wix said on Trustpilot that it would reach out.
+MAYA: So the crowd?
+SAM: "Alarmed, trading advice." Nobody doubted the story. People shared similar lockouts at other providers, including one registrar that handed out the wrong transfer codes.
+MAYA: And the advice?
+SAM: Really clear. Only use a domain registrar that's actually a domain registrar. And keep your registrar separate from your web host and your DNS. Commenters named Cloudflare and Hover as ones they trust.
+MAYA: Don't put all your eggs in one basket.
+SAM: Exactly what one person said.
+MAYA: And did the author quote Wix directly?
+SAM: Yes. Wix wrote that since the money spent on the domain was refunded, they're no longer the listed owner. Which is exactly what upset people.
+@chapter Don't pay Claude API rates
+MAYA: Number three. Nine hundred twenty-three points. "Don't pay Claude API rates."
+SAM: So the author plotted a well-known intelligence index against cost per task. And only Claude Fable five point two lands on the best cost-versus-score line, and only because it scores highest.
+MAYA: So it's the best, but pricey?
+SAM: Sort of. Per-token prices match OpenAI's, but Claude uses many more tokens per task. So for budgets from a quarter to twenty-five dollars per task, the author says OpenAI models give you more for the money.
+MAYA: Any fairness caveats?
+SAM: Yes, the author notes other indexes, like Vals, rank Claude better.
+MAYA: And the crowd?
+SAM: "Agree, with caveats." About half agreed and named Gemini, OpenAI or local models. But a big insight: a benchmark "task" is one question. So cost per task may not match long, real coding sessions.
+MAYA: Which ties right back to yesterday's benchmarks audit.
+SAM: It really does. And several people said flat monthly subscriptions cost far less than the same usage billed per token. One said the gap between the plans and the usage pricing is insane.
+MAYA: How big a gap?
+SAM: One commenter claimed an individual subscription works out to about ten percent of the public API price. That's their estimate, not an official number.
+MAYA: And the tip?
+SAM: One commenter asked, don't people have their own test suites to compare models for their own apps? Which is the same advice as yesterday: build your own evals.
+@chapter LinkedIn Premium
+MAYA: Number four. Seven hundred seventy-nine points. "LinkedIn is resorting to fraud to sell Premium."
+SAM: So LinkedIn moved the list of service requests on a profile behind Premium, while the notifications still teased the names of the people asking. The author paid for Premium minutes after getting some requests, and found the list empty.
+MAYA: Oh no.
+SAM: Support wouldn't connect to a human, and the refund page errored. So the author filed a chargeback with their card, and after that, LinkedIn offered a refund.
+MAYA: The mood?
+SAM: "Fed up." Most people saw it as one more sign of LinkedIn squeezing users, alongside scam ads and a worse job search. One person said they keep reporting fake trading ads that use famous people's faces.
+MAYA: Any pushback?
+SAM: One commenter said those service requests are generic leads sent to many providers, not personal messages. And someone else wished there were a shared place to collect reports like this.
+MAYA: Which, funny enough, sounds a lot like yesterday's Enshittification Index.
+SAM: <laugh> It does.
+@chapter What code looks like when you're blind
+MAYA: And our last one, number five. Four hundred sixty-six points. "What code looks like when you're blind."
+SAM: So Quin, a blind programmer, writes code in Notepad two, and listens with a screen reader called NVDA, using a voice called Eloquence. At about nine hundred ten words per minute.
+MAYA (amazed): Nine hundred ten. We're speaking at maybe a fifth of that.
+SAM: <laugh> Easily. And here's the clever part. A tone plays with each line of code, and its pitch tracks how deeply the line is indented.
+MAYA: Oh, that's beautiful.
+SAM: And in Quin's mind, code takes the form of braille codes, not visible text.
+MAYA: And the crowd loved it.
+SAM: "Awed and curious." People were stunned by the speech rate, and the indentation pitch trick was the detail people loved most. Many shared stories about blind colleagues, or asked how AI agents have changed the work.
+MAYA: Any tips for the rest of us?
+SAM: One: fast listening is trained. Raise the speech rate in steps, and expect a few days to adjust each time. One person said they stayed at one speed for months before going faster.
+MAYA: I might try that with podcasts.
+SAM: <laugh> Not this one, I hope. And a blind AI researcher chimed in to say their own setup is almost the same. And for anyone making games accessible, one commenter suggested searching for "a eleven y gamedev," which is short for accessibility in game development.
+@chapter Also big today
+MAYA: Two quick ones. Meta's Muse AI has a new "Interests" feature that shares what you're into with Facebook and Instagram. It's on by default for new Muse users who have other Meta profiles. Existing users have to opt in.
+SAM: And Meta says it won't use that data for ads before March thirty-first. Also, the US Commerce Department blacklisted forty-seven companies over AI chip diversion, including an Indonesian unit of Megaspeed. Most of them are outside China.
+MAYA: Across twelve destinations, right?
+SAM: Twelve destinations. And it came a day after senators pressed for faster action on smuggled AI chips.
+MAYA: That's the show. Links to everything are on today's digest page.
+SAM: Thanks for listening, and have a great rest of your Sunday.
