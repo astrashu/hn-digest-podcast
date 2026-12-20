@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 20: Backlash over Anthropic&#x27;s new research limits</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-20.mp3" length="5226992" type="audio/mpeg"/>
+      <itunes:duration>653</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>Anthropic&#x27;s plan to block AI-research help draws a big backlash, Wix claims a user&#x27;s domain, a cost case against Claude&#x27;s API, LinkedIn&#x27;s Premium upsell, and how a blind programmer hears code.</p><ol><li><a href="https://twitter.com/mark_k/status/2134189805395120497">Anthropic is becoming one of the greatest threats to scientific freedom</a> (<a href="https://news.ycombinator.com/item?id=50965083">HN discussion</a>)</li><li><a href="https://news.ycombinator.com/item?id=50962809">Wix refunded my com domain transfer, locked my account, and now claims ownership</a> (<a href="https://news.ycombinator.com/item?id=50962809">HN discussion</a>)</li><li><a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">Don&#x27;t pay Claude API rates</a> (<a href="https://news.ycombinator.com/item?id=50971112">HN discussion</a>)</li><li><a href="https://news.ycombinator.com/item?id=50968901">Tell HN: LinkedIn is resorting to fraud to sell premium</a> (<a href="https://news.ycombinator.com/item?id=50968901">HN discussion</a>)</li><li><a href="https://quin.fyi/posts/what-code-looks-like.html">What code looks like when you&#x27;re blind</a> (<a href="https://news.ycombinator.com/item?id=50965110">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy">Meta&#x27;s Muse AI will share your interests with Facebook and Instagram</a></li><li><a href="https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities">US blacklists Megaspeed&#x27;s Indonesian unit and 46 other firms over chip diversion</a></li></ul><p>Chapters: 0:01 Intro · 0:40 Anthropic&#x27;s research limits · 4:07 Wix and the domain · 5:42 Don&#x27;t pay Claude API rates · 7:22 LinkedIn Premium · 8:31 What code looks like when you&#x27;re blind · 10:02 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 19: Mourning a library, doubting the scoreboards</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-19</guid>
       <pubDate>Sat, 19 Dec 2026 10:13:00 -0800</pubDate>
