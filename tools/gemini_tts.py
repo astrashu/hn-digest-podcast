@@ -21,7 +21,8 @@ MODELS = [m.strip() for m in os.environ.get(
     "GEMINI_TTS_MODELS", "gemini-3.8-flash-tts,gemini-3.1-flash-tts-preview").split(",") if m.strip()]
 TAGS_OK = ("gemini-3.8",)          # models documented to understand <laugh>-style tags
 VOICES = {"MAYA": os.environ.get("VOICE_MAYA", "Aoede"), "SAM": os.environ.get("VOICE_SAM", "Puck")}
-MAX_CHARS = 3500                   # split long chapters into requests of about this size
+MAX_CHARS = 4200                   # text per request; whole chapters are packed together to save requests
+# The free tier allows only 10 speech requests per day, so an episode is sent in about 3 requests, not one per chapter.
 LINE = re.compile(r"^(MAYA|SAM)\s*(?:\(([^)]*)\))?\s*:\s*(.+)$")
 TAG = re.compile(r"<[a-z ]{2,24}>")
 
@@ -46,12 +47,18 @@ def parse(path):
     return [c for c in chapters if c["turns"]]
 
 
-def chunks(turns):
+def pack(chapters):
+    """Pack turns into requests of up to MAX_CHARS, keeping chapters whole where they fit.
+    Each request is a list of (chapter_index, turn); a chapter longer than MAX_CHARS is split."""
     out, buf, n = [], [], 0
-    for t in turns:
-        if buf and n + len(t["text"]) > MAX_CHARS:
+    for ci, ch in enumerate(chapters):
+        size = sum(len(t["text"]) for t in ch["turns"])
+        if buf and n + size > MAX_CHARS:
             out.append(buf); buf, n = [], 0
-        buf.append(t); n += len(t["text"])
+        for t in ch["turns"]:
+            if buf and n + len(t["text"]) > MAX_CHARS:
+                out.append(buf); buf, n = [], 0
+            buf.append((ci, t)); n += len(t["text"])
     if buf:
         out.append(buf)
     return out
@@ -84,7 +91,7 @@ def find_audio(resp):
     return wav_to_pcm(base64.b64decode(found))
 
 
-def request(model, turns, key):
+def request(model, turns, key, plain=False):
     tags = model.startswith(TAGS_OK)
     content = []
     for t in turns:
@@ -96,7 +103,8 @@ def request(model, turns, key):
     body = {
         "model": model,
         "input": [{"type": "user_input", "content": content}],
-        "response_format": {"type": "audio", "mime_type": "audio/l16", "sample_rate": SR},
+        "response_format": ({"type": "audio"} if plain else
+                            {"type": "audio", "mime_type": "audio/l16", "sample_rate": SR}),
         "generation_config": {"speech_config": {"speakers": [
             {"speaker": s, "voice": v} for s, v in VOICES.items()]}},
     }
@@ -112,14 +120,24 @@ def synth(turns, key, state):
     order += [m for m in MODELS if m not in order]
     last = None
     for model in order:
+        if model in state.setdefault("dead", set()):
+            continue
+        plain = model in state.setdefault("plain", set())
         for attempt in range(6):
             try:
-                pcm = request(model, turns, key)
+                pcm = request(model, turns, key, plain)
                 state["model"] = model
                 return pcm
             except urllib.error.HTTPError as e:
                 msg = e.read().decode("utf-8", "replace")[:400]
                 last = f"{model}: HTTP {e.code} {msg}"
+                if e.code == 429 and "per day" in msg.lower():
+                    state["dead"].add(model)   # daily quota used up: retrying only wastes requests
+                    break
+                if e.code == 400 and "mime" in msg.lower() and not plain:
+                    plain = True               # this model wants its default audio format
+                    state["plain"].add(model)
+                    continue
                 if e.code in (429, 500, 502, 503, 504):
                     time.sleep(min(90, 15 * (attempt + 1)))
                     continue
@@ -131,6 +149,17 @@ def synth(turns, key, state):
                 time.sleep(15 * (attempt + 1))
         print("Giving up on", model, "->", last, file=sys.stderr)
     sys.exit("No Gemini speech model worked. Last error: " + str(last))
+
+
+def say(turns, key, state):
+    """synth(), but if the audio is far shorter than the text needs (a cut-off reply), split and redo."""
+    audio = synth(turns, key, state)
+    chars = sum(len(t["text"]) for t in turns)
+    if len(turns) > 1 and len(audio) / 2 / SR < 0.035 * chars:
+        print(f"audio looks cut off ({len(audio) / 2 / SR:.0f}s for {chars} chars); splitting", flush=True)
+        mid = len(turns) // 2
+        return say(turns[:mid], key, state) + silence(0.3) + say(turns[mid:], key, state)
+    return audio
 
 
 def silence(sec):
@@ -158,16 +187,26 @@ def main():
     if not chapters:
         sys.exit("The script has no dialogue.")
     state, pcm, marks = {}, bytearray(chime() + silence(0.4)), []
-    for ci, ch in enumerate(chapters):
-        if ci:
+    parts = pack(chapters)
+    print(f"{len(chapters)} chapters in {len(parts)} requests", flush=True)
+    for k, part in enumerate(parts):
+        if k:
             pcm += silence(0.6)
-        marks.append({"title": ch["title"], "start": round(len(pcm) / 2 / SR, 1)})
-        for k, part in enumerate(chunks(ch["turns"])):
-            if k:
-                pcm += silence(0.3)
-            pcm += synth(part, key, state)
-            print(f"chapter {ci + 1}/{len(chapters)} part {k + 1}: {len(pcm) / 2 / SR:.0f}s so far", flush=True)
-            time.sleep(4)
+        start = len(pcm)
+        audio = say([t for _, t in part], key, state)
+        # Chapter starts inside a request are placed by the share of text before them.
+        total = sum(len(t["text"]) for _, t in part) or 1
+        seen, done = 0, {m["title"] for m in marks}
+        for ci, t in part:
+            title = chapters[ci]["title"]
+            if title not in done and len(marks) == ci:
+                off = (len(audio) // 2) * seen / total
+                marks.append({"title": title, "start": round((start // 2 + off) / SR, 1)})
+                done.add(title)
+            seen += len(t["text"])
+        pcm += audio
+        print(f"request {k + 1}/{len(parts)}: {len(pcm) / 2 / SR:.0f}s so far", flush=True)
+        time.sleep(4)
     pcm += silence(0.5) + chime()
     with tempfile.NamedTemporaryFile(suffix=".pcm", delete=False) as f:
         f.write(pcm)
