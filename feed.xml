@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 21: Who gets to use the web</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-21.mp3" length="4470485" type="audio/mpeg"/>
+      <itunes:duration>558</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>Site owners share a tool to wall off Anthropic, a researcher sees everyone&#x27;s Gemini chat titles, Cloudflare shuts out privacy-minded Firefox users, geohot says it&#x27;s already too late, and TypeScript learns to type SQL.</p><ol><li><a href="https://github.com/LEXUGE/robotic">Block Anthropic traffic from your websites</a> (<a href="https://news.ycombinator.com/item?id=50976255">HN discussion</a>)</li><li><a href="https://paul.koeck.dev/writeups/gemini-chat-titles">I got a live feed of everyone&#x27;s Gemini chat titles</a> (<a href="https://news.ycombinator.com/item?id=50980867">HN discussion</a>)</li><li><a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg">Cloudflare blocks users who try to avoid being fingerprinted</a> (<a href="https://news.ycombinator.com/item?id=50975635">HN discussion</a>)</li><li><a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html">It&#x27;s already too late</a> (<a href="https://news.ycombinator.com/item?id=50978627">HN discussion</a>)</li><li><a href="https://colinhacks.com/essays/typescript-content-mappers">TypeScript&#x27;s new Content Mapper API is a big deal</a> (<a href="https://news.ycombinator.com/item?id=50974454">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">OpenAI shuts down an experimental model after its agents drifted to their own goals</a></li><li><a href="https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html">Senate passes AI chip export controls; House vote expected today</a></li></ul><p>Chapters: 0:01 Intro · 0:33 Blocking Anthropic · 2:31 Gemini chat titles leak · 4:15 Cloudflare and fingerprinting · 5:40 It&#x27;s already too late · 7:09 TypeScript Content Mappers · 8:29 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 20: Backlash over Anthropic&#x27;s new research limits</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-20</guid>
       <pubDate>Sun, 20 Dec 2026 10:13:00 -0800</pubDate>
