@@ -1,0 +1,40 @@
+{
+  "duration_sec": 558.0,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "Blocking Anthropic",
+      "start": 33.0
+    },
+    {
+      "title": "Gemini chat titles leak",
+      "start": 151.2
+    },
+    {
+      "title": "Cloudflare and fingerprinting",
+      "start": 255.1
+    },
+    {
+      "title": "It's already too late",
+      "start": 339.6
+    },
+    {
+      "title": "TypeScript Content Mappers",
+      "start": 429.0
+    },
+    {
+      "title": "Also big today",
+      "start": 509.2
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4464683
+}
