@@ -1,0 +1,40 @@
+{
+  "duration_sec": 540.0,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "I can't give you that tokenizer",
+      "start": 65.0
+    },
+    {
+      "title": "Mistral's CEO weighs in",
+      "start": 201.3
+    },
+    {
+      "title": "Canceling Claude Max",
+      "start": 286.5
+    },
+    {
+      "title": "DeepSeek prices and regulation",
+      "start": 351.8
+    },
+    {
+      "title": "Our lucky streak",
+      "start": 435.3
+    },
+    {
+      "title": "Also big today",
+      "start": 511.6
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4320696
+}
