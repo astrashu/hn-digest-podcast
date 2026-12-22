@@ -1,0 +1,97 @@
+# HN Digest podcast, Tuesday, Dec 22, 2026. Stories posted Monday, Dec 21.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm): Hey, welcome to the HN Digest. It's Tuesday, December twenty-second, and I'm Maya.
+SAM: And I'm Sam. Five biggest Hacker News stories from yesterday, and what people said about them.
+MAYA: So, fair warning. Today is basically one story told five ways. The headline on the digest is "Opus five point six arrives to a wall of refusals."
+SAM: Yeah. Anthropic launched new models with research and security safeguards, and Hacker News filled up with refusal stories, cancellations, a pointed note from Mistral's CEO, and essays about regulation and open models.
+MAYA: This is day four of this saga, so we'll try to focus on what's new.
+SAM: Quick recap for anyone just joining. On Friday's episode, someone said Claude's safeguards kicked in when they asked about Huawei GPUs. On Sunday's, it was the backlash to Anthropic's announcement about limiting help with AI research. And yesterday, site owners were sharing a tool to block Anthropic's traffic.
+MAYA: And now the new models are actually out, so people are testing the limits for themselves.
+SAM: Exactly. Theory became practice.
+@chapter I can't give you that tokenizer
+MAYA: Okay, number one. Twenty-six hundred ninety points. "I can't give you that tokenizer."
+SAM: So a user shared a chat where Opus five point six, which was released that same day, wouldn't write a tokenizer.
+MAYA: A tokenizer. That's like, a pretty basic piece of a language model.
+SAM: Right. And Anthropic's launch post explains it. A classifier sends requests that look like research on pretraining language models to the older Opus five point five instead.
+MAYA: Huh, so it hands you to a different model.
+SAM: Right, so you still get an answer from somewhere, it's just the older model. Though in this chat, the user got a refusal.
+SAM: Exactly. And the launch post says there are other "conservative" safeguards too, covering biology, cryptography and advanced math, and cybersecurity. And Anthropic says it will narrow those as false positives drop.
+MAYA: One caveat: the shared chat only loads in a browser, so this comes from the thread and Anthropic's launch post.
+SAM: Right. And this was one of several refusal threads that dominated the day. Claude stopping a security audit of the poster's own website, with fourteen hundred forty-one points. A blocked family tree project. Refusals on number theory. Plus the launch post itself, and Simon Willison's write-up.
+MAYA: A family tree project? Wow.
+SAM: <laugh> Yeah, that one got a lot of attention.
+MAYA: And the mood?
+SAM: "Exasperated and mocking." About eighty percent critical. One commenter said, tokenization, the gateway to advanced ML research, this is getting ridiculous.
+MAYA (amused): Okay, that's pretty good.
+SAM: And another just said, building the moat themselves, I see. A lot of people read the block as protecting Anthropic's lead rather than about safety.
+MAYA: Was the poster just unlucky?
+SAM: Actually, the poster said they were deliberately testing the new guardrails. And here's a useful tip: refusals look inconsistent. One person said, works for me, Opus five point six, effort medium. And another wondered whether using it through GitHub Copilot has different limits.
+MAYA: So your mileage may vary.
+SAM: Very much.
+MAYA: And the fact that Anthropic calls the safeguards "conservative" and says it'll narrow them, that's at least an admission there will be false positives.
+SAM: Right. The question in the thread was really how long "for now" lasts.
+@chapter Mistral's CEO weighs in
+MAYA: Number two. Twelve hundred ninety-eight points. The quote is from Mistral's CEO, Arthur Mensch, to Anthropic: "Not a great way for paying back what you learned from others."
+SAM: So Mensch criticized Anthropic's decision to stop Claude being used to pretrain new AI models, framing it as taking from open research and giving nothing back.
+MAYA: One caveat: the post on X couldn't be loaded, so this comes from its title and the discussion. And the counts are from yesterday evening.
+SAM: Right. And a CNBC report on the policy drew a separate thread too.
+MAYA: And the crowd sided with Mensch?
+SAM: About two thirds did. "Siding with Mensch." Most said the restriction is self-serving, and that they're moving to other models.
+MAYA: And the middle group?
+SAM: They called it anti-competitive, but plausible on safety grounds. One granted it might slow dangerous capabilities reaching open models. And another said, it's frustrating, but honestly, I'm surprised people are surprised. Labs won't help train their own rivals.
+MAYA: Any creative pushback ideas?
+SAM: <laugh> A couple. One suggested researchers should block Anthropic and Claude from using their research. And another said we should start selling our Claude transcripts as training data.
+MAYA: And the practical tip?
+SAM: People trying Mistral say they like it. One said, I've been trying Mistral for the last week, I quite like it.
+MAYA: And Mistral just shipped its new open models last week, right?
+SAM: Right, Mistral five Nano and Flash, which we covered on Friday. So some of these folks may be trying those.
+@chapter Canceling Claude Max
+MAYA: Number three. Eleven hundred seventy-four points. "I'm canceling my Anthropic Max subscription."
+SAM: So it's a short text post. The author is ending their top-tier Claude plan over Anthropic's recent restrictions on math, research, biology and security work.
+MAYA: And there was a companion thread.
+SAM: Yes, an Ask HN, "Where did you move to from Claude Code," with nine hundred twelve points and over four hundred comments, collecting people's replacements.
+MAYA: Mood?
+SAM: "Cheering the exit." Over half backed leaving, or shared their own frustration. The math refusals seemed to sting the most. One comment was just, combinatorics is not a crime.
+MAYA: <laugh> I love that.
+SAM: And some expect rival labs to catch up in a month or two, which makes leaving cheap. But one person argued a boycott only works if people cancel and never look back.
+MAYA: And the critics?
+SAM: One person mocked the whole idea of announcing that you're leaving. Their comment: this is not an airport.
+MAYA (laughing): Oh, that's harsh.
+SAM: <laugh> Very Hacker News.
+MAYA: And the Ask HN about where people moved, any patterns?
+SAM: The digest didn't break that one down, but the thread title says it all. Lots of people shopping for a new coding tool.
+@chapter DeepSeek prices and regulation
+MAYA: Number four. Ten hundred seventy-nine points. "DeepSeek prices may be causing Anthropic to influence government regulations."
+SAM: So the author estimates DeepSeek V four point one Flash, which they see as roughly on par with Sonnet five point five, is about three and a half times cheaper by subscription, and around fifty-six times cheaper per API request.
+MAYA: Fifty-six times.
+SAM: That's their estimate. And they argue Anthropic is answering with safety arguments, support for state AI laws, and political action committee money, to push rules that would burden open models. And they urge readers to defend open weights.
+MAYA: And the crowd?
+SAM: "Broadly agreeing." About seventy percent. Many called it regulatory capture. One said it's amazing how language models have eroded every intellectual moat. Another said the software moat is basically nonexistent, leaving hardware as the real edge.
+MAYA: And the doubters?
+SAM: Some questioned DeepSeek's code quality. And one counterpoint: misuse of modified DeepSeek models in cyberattacks may be pushing governments to act more than pricing is.
+MAYA: Any tips?
+SAM: Two. One person said a local Qwen model on a single mid-range graphics card, an RTX thirty sixty with twelve gigabytes, plus sixty-four gigs of RAM, is good enough for their apps. And another said DeepSeek's cached-read pricing makes it especially cheap for coding work.
+MAYA: Which matches what we heard last week, when the DeepSeek Flash update came out.
+SAM: Right, the cache tip came up then too.
+@chapter Our lucky streak
+MAYA: Last one, number five. Eight hundred fifty-seven points. "I hope Anthropic don't bring an end to our luck."
+SAM: So Joe Reeve argues that AI exists thanks to a chain of lucky choices. Openly shared research, public projects like CERN and ARPA, the dot-com boom, gaming paying for GPUs, open source, and permissive copyright.
+MAYA: Gaming paying for GPUs. That's a nice detail.
+SAM: Right? And the essay hopes Anthropic's push for tighter control won't end that streak. And worth noting, the essay's own title is stronger: "Anthropic Wants to End Humanity's Good Fortunes."
+MAYA: And the crowd?
+SAM: "Sympathetic, with pushback." About half shared the worry and saw open models as the answer.
+MAYA: And the pushback?
+SAM: One said it's a simple case of hindsight and narrative selection. Others defended Anthropic, saying not letting people create powerful AI unsupervised is rational.
+MAYA: So there were defenders today.
+SAM: A few, yes. And one person noted that copyright binds ordinary people far more than big AI firms. And one commenter suspected the whole anti-Anthropic wave isn't organic.
+MAYA: Hm. Well, it was definitely a wave.
+SAM: It sure was. Five for five.
+MAYA: So if you're a Claude user listening, what's the takeaway?
+SAM: From the threads: refusals seem to depend on the topic and on how you access the model, and they're not consistent. And a lot of people are keeping a second tool around, just in case.
+@chapter Also big today
+MAYA: One quick one, and a nice change of pace. SpaceX caught the Super Heavy booster on Starship flight sixteen. The tower arms grabbed it minutes after liftoff.
+SAM: And the ship deployed twenty-four Starlink V three satellites, with a ship catch planned after about a day in orbit, if conditions allowed. The digest couldn't confirm how that ship catch went.
+MAYA: So we'll have to find out. That's the show. Links to everything are on today's digest page.
+SAM: Thanks for listening. See you tomorrow.
