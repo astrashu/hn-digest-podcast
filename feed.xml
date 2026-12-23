@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 23: A double catch, and a plea for a break from AI</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-23.mp3" length="4399640" type="audio/mpeg"/>
+      <itunes:duration>549</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>SpaceX catches both Starship stages on one flight, Mistral pitches open models for scientists, readers ask for a front page without AI, Linux reaches every Apple Silicon Mac, and Clint Eastwood dies at 96.</p><ol><li><a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt">Starship Caught</a> (<a href="https://news.ycombinator.com/item?id=51012156">HN discussion</a>)</li><li><a href="https://mistral.ai/news/mistral-discovery/">Mistral Discovery: Frontier AI in the hands of scientists</a> (<a href="https://news.ycombinator.com/item?id=51008586">HN discussion</a>)</li><li><a href="https://news.ycombinator.com/item?id=51004044">Ask HN: Any way we could have an additional, non-AI frontpage?</a> (<a href="https://news.ycombinator.com/item?id=51004044">HN discussion</a>)</li><li><a href="https://aurorasilicon.org/">Linux on Apple Silicon M1-M6</a> (<a href="https://news.ycombinator.com/item?id=51006486">HN discussion</a>)</li><li><a href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html">Clint Eastwood has died</a> (<a href="https://news.ycombinator.com/item?id=51017091">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">About 10,000 malicious agent skills spread an infostealer</a></li><li><a href="https://openai.com/index/introducing-gpt-6-2-cyber/">OpenAI released GPT-6.2 Cyber for vetted security teams</a></li><li><a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">Meta&#x27;s Muse agents can now coordinate with each other</a></li></ul><p>Chapters: 0:01 Intro · 0:35 Starship caught · 2:12 Mistral Discovery · 4:06 A front page without AI · 5:26 Linux on every Apple Silicon Mac · 6:47 Clint Eastwood · 8:05 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 22: Opus 5.6 arrives to a wall of refusals</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-22</guid>
       <pubDate>Tue, 22 Dec 2026 10:13:00 -0800</pubDate>
