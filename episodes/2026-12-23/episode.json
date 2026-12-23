@@ -1,0 +1,40 @@
+{
+  "duration_sec": 549.2,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "Starship caught",
+      "start": 35.4
+    },
+    {
+      "title": "Mistral Discovery",
+      "start": 131.6
+    },
+    {
+      "title": "A front page without AI",
+      "start": 246.4
+    },
+    {
+      "title": "Linux on every Apple Silicon Mac",
+      "start": 326.3
+    },
+    {
+      "title": "Clint Eastwood",
+      "start": 407.0
+    },
+    {
+      "title": "Also big today",
+      "start": 485.2
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4393838
+}
