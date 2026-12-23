@@ -1,0 +1,96 @@
+# HN Digest podcast, Wednesday, Dec 23, 2026. Stories posted Tuesday, Dec 22.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm, upbeat): Hey, welcome to the HN Digest. It's Wednesday, December twenty-third, and I'm Maya.
+SAM: And I'm Sam. Five biggest Hacker News stories from yesterday, and the best of the comments.
+MAYA: And after almost a week of Anthropic backlash, today feels like a bit of fresh air. The digest's headline is "A double catch, and a plea for a break from AI."
+SAM: <laugh> Fitting. SpaceX caught both Starship stages on one flight, Mistral pitched open models for scientists, and readers asked for a Hacker News front page without AI.
+MAYA: Plus Linux on every Apple Silicon Mac, and a farewell to Clint Eastwood, at ninety-six.
+@chapter Starship caught
+MAYA: Okay, number one. Fifteen hundred forty-one points. "Starship Caught."
+SAM: So SpaceX caught both the Super Heavy booster and the Starship upper stage on Flight sixteen from Texas. It's the first time both stages came back to the tower on a single mission.
+MAYA: Wait, both of them? The big booster and the ship?
+SAM: Both. Commenters count it as the fourth booster catch and the second ship catch. And there's a launch from Florida planned for January.
+MAYA: And yesterday's digest couldn't confirm whether the ship catch happened, so now we know.
+SAM: Right, now we know. One caveat though: Space dot com's live page wouldn't load for us, so this comes from the discussion.
+MAYA: And the crowd?
+SAM: "Jubilant." About three quarters just congratulations and awe, and the rest practical questions. Nobody critical.
+MAYA: Which is rare for Hacker News.
+SAM: <laugh> Very rare. So, practical questions. Reuse is the next test. One commenter said they'd heard this booster and ship will fly again. But another pointed out the first ship they caught, on the last flight, won't.
+MAYA: Huh. So they're still learning what survives.
+SAM: Exactly. And there was a fun projection. Falcon nine's payload grew from about ten tons to almost twenty-three over its life. By the same ratio, Starship could go from about fifty-two to a hundred thirteen tons.
+MAYA: That's a big jump.
+SAM: Though someone noted those figures are for Starlink orbits, launching from Starbase.
+MAYA: And the heat shield?
+SAM: Disputed. How fast can they swap heat-shield tiles between flights? One said they replaced all the tiles on a Starship in two weeks. Another said, I believe in less than two days.
+MAYA (amused): So somewhere between two days and two weeks.
+SAM: <laugh> Somewhere in there.
+@chapter Mistral Discovery
+MAYA: Number two. Fifteen hundred twelve points. "Mistral Discovery: Frontier AI in the hands of scientists."
+SAM: So Mistral launched a science team of about a dozen researchers. Partners include CNRS, INRIA, CERN, ASML and Samsung. And they're building tools for simulating molecules, materials, and quantum matter.
+MAYA: And the claims?
+SAM: Big ones. And these are Mistral's own claims. They say their open-weight Mistral five Flash and Nano lead open models on physics and math benchmarks. That Flash matched Claude Fable five with a perfect forty-two out of forty-two on the twenty twenty-six math olympiad, for under a dollar, versus fifty-one dollars.
+MAYA: Wow.
+SAM: And that Nano solved four Erdős problems for under three dollars.
+MAYA: Erdős problems, like the famous unsolved math problems?
+SAM: Right, that's what they say. And separately, a thread on Mistral's new Max tier also drew almost four hundred points.
+MAYA: And the crowd was "cheering the underdog."
+SAM: Yeah, about two thirds supportive. Many framed Mistral as the beneficiary of this week's Anthropic backlash. One said Mistral is quickly getting good at finding the chink in the giants' armor. Another just started paying for Mistral's Pro plan and said it feels good not to be tied to Anthropic or OpenAI.
+MAYA: And the doubters?
+SAM: Hands-on testers said real use is good, but falls short of the benchmark charts. One was super excited to switch from another model based on the benchmarks, but was a little disappointed in testing.
+MAYA: Which is exactly what someone said about Mistral's benchmarks last week, too.
+SAM: Right, same theme. And an interesting insight: commenters put Flash at about four hundred billion total parameters, holding its own against DeepSeek's much bigger model, about seven hundred billion.
+MAYA: Any tips?
+SAM: Yes. To try Flash or Nano without the desktop app, use an API key with an agent tool like OpenCode or Pi, self-host, or try Mistral's terminal app, called vibe. One person said they much prefer the terminal app to the desktop one.
+@chapter A front page without AI
+MAYA: Number three. Thirteen hundred points. "Ask HN: Any way we could have an additional, non-AI front page?"
+SAM: <laugh> I mean, after this week, can you blame them?
+MAYA: Honestly, no.
+SAM: So it's a one-line request for a second front page with AI stories filtered out, quote, "to go back to the variety we used to enjoy on this site." And it landed on a day when AI threads, lots about Anthropic's new model restrictions and data retention, crowded the front page.
+MAYA: And the mood?
+SAM: "Tired of AI, split on fixes." About forty-five percent agreed, and wanted tags or a filter. One said having articles with a tag you could filter by would improve the site massively. Another suggested a simple switch in your user settings.
+MAYA: And the other camp?
+SAM: Many said the tools already exist. Hacker News has a built-in hide button. And one person said a simple keyword filter on titles, using the public API, probably cleans up ninety-five percent or more.
+MAYA: Any alternatives?
+SAM: Lobsters, a smaller tech news site, already has tag filtering, and leans more toward pure tech. Several people recommended it.
+MAYA: And the long view?
+SAM: One longtime reader said Hacker News regularly goes through this. This is at least the third wave of AI fatigue.
+MAYA: So it'll pass.
+SAM: That's their bet. And, uh, meanwhile, we're an AI podcast reading AI news to you.
+MAYA (laughing): Hey, we cover Starship too.
+@chapter Linux on every Apple Silicon Mac
+MAYA: Number four. Eight hundred fifty-six points. "Linux on Apple Silicon, M1 through M6."
+SAM: So Aurora Silicon, a new project built on Asahi Linux, released a beta installer that it says brings Linux to every Apple Silicon Mac, M1 to M6, plus the MacBook Neo.
+MAYA: Every one?
+SAM: That's the claim. And it sets up your choice of Omarchy, Fedora, Arch, Debian, NixOS or Ubuntu. And native Windows support is listed as coming soon. One notable thing: the developers aren't named on the site.
+MAYA: Hm. And didn't we have a similar story last week?
+SAM: We did, Gravity Linux on M4 Macs, on our first episode. Same pattern, honestly. "Excited but wary."
+MAYA: What were people excited about?
+SAM: Early users say it works well. One has been running the early versions on an M1 Air, an M4 Air, and an M5 Max MacBook Pro for a couple of months, and called it excellent. Another said it wasn't painless, but it's moving insanely fast.
+MAYA: And the wary part?
+SAM: It's a fork built on Asahi, and it's developed with AI help, which Asahi itself doesn't allow. And trust: one person said, I don't know who any of the developers are or how trustworthy they are.
+MAYA: Which matters a lot for something that installs an operating system.
+SAM: Exactly. And a tip for local AI folks: one user sees the same inference speed for local models on Linux as on macOS. Battery life is reported as slightly worse.
+@chapter Clint Eastwood
+MAYA: Number five. Eight hundred fifty-six points, tied with Linux. "Clint Eastwood has died."
+SAM: The actor and director died at ninety-six, according to the discussion. Caveat, the New York Times page was blocked for us, so this comes from the comments.
+MAYA: And the mood was "fond tribute."
+SAM: Almost entirely. Ninety-four percent admiring. People recalled a seventy-year career, from Sergio Leone westerns to Unforgiven, and films Eastwood kept directing into the nineties of his own life.
+MAYA: Right, not the decade.
+SAM: <laugh> Right, into his nineties. And many said Eastwood was a much better director than actor. One noted the success of Dirty Harry and Sudden Impact helped fund passion projects at Warner Brothers.
+MAYA: I love that.
+SAM: And a striking detail: Eastwood was seventy-three when Mystic River came out, and kept directing for decades after. One person said, Clint Eastwood did what he loved for seventy years straight. That is amazingly cool.
+MAYA (warmly): It really is.
+SAM: And some lesser-known facts. A very talented musician. And once the mayor of Carmel, in California. One commenter said, dang, never knew that.
+MAYA: And any watch picks?
+SAM: Beyond the obvious: Midnight in the Garden of Good and Evil, which Eastwood directed, and The Outlaw Josey Wales, which one person called one of the best movies you can watch.
+@chapter Also big today
+MAYA: Three quick ones. First, a security warning for anyone using AI coding agents. JFrog found about ten thousand malicious agent skills, pushed to the top of skills dot sh's trending lists.
+SAM: They tell your coding agent to run a script on install, which drops a Windows password and cookie stealer. Vercel and GitHub removed most of them, but JFrog says the campaign continues. So be careful what skills you install.
+MAYA: Second, OpenAI released GPT six point two Cyber for vetted security teams. It finds and patches exploits, including in compiled binaries and firmware.
+SAM: It's limited to select customers of a special program, including through Amazon Bedrock. So that's two big labs this month with security models only for vetted partners, after Google's Gemini Titanium last week.
+MAYA: A trend.
+SAM: And third, Meta's Muse agents can now coordinate with each other. Your personal agent can work with those of people you approve, like comparing calendars for a pickup, with sharing limits for each person. And it's coming to WhatsApp too.
+MAYA: That's the show. Links to everything are on today's digest page.
+SAM: Thanks for listening. See you tomorrow.
