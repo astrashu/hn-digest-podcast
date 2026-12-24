@@ -1,0 +1,40 @@
+{
+  "duration_sec": 539.0,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "Claude is stopping my everything",
+      "start": 34.3
+    },
+    {
+      "title": "Shellvetica",
+      "start": 167.1
+    },
+    {
+      "title": "Claude 5.6 and JSON outputs",
+      "start": 261.6
+    },
+    {
+      "title": "Undocumented Hacker News features",
+      "start": 348.7
+    },
+    {
+      "title": "A sonnet for another machine",
+      "start": 423.9
+    },
+    {
+      "title": "Also big today",
+      "start": 504.5
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4312754
+}
