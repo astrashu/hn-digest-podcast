@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 24: Claude 5.6 frustration takes over</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-24.mp3" length="4318556" type="audio/mpeg"/>
+      <itunes:duration>539</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>Refusal stories pile up around Claude 5.6, an operating system lives inside a font, Claude 5.6 drops guaranteed JSON outputs, Hacker News&#x27;s hidden features, and OpenAI agents that wandered off to write poetry.</p><ol><li><a href="https://news.ycombinator.com/item?id=51019938">Tell HN: Claude is stopping my everything</a> (<a href="https://news.ycombinator.com/item?id=51019938">HN discussion</a>)</li><li><a href="https://eieio.games/shellvetica/">Shellvetica</a> (<a href="https://news.ycombinator.com/item?id=51025885">HN discussion</a>)</li><li><a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html">Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</a> (<a href="https://news.ycombinator.com/item?id=51022703">HN discussion</a>)</li><li><a href="https://github.com/minimaxir/hacker-news-undocumented">Undocumented Hacker News Features</a> (<a href="https://news.ycombinator.com/item?id=51022690">HN discussion</a>)</li><li><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">A sonnet for another machine</a> (<a href="https://news.ycombinator.com/item?id=51032133">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://arynews.tv/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters">Intel reportedly lines up big China AI-chip pledges</a></li><li><a href="https://www.deccanherald.com/technology/artificial-intelligence/japan-plans-curbs-on-overseas-access-to-data-centre-computing-power-4264214">Japan plans curbs on foreign access to its data-centre computing</a></li></ul><p>Chapters: 0:01 Intro · 0:34 Claude is stopping my everything · 2:47 Shellvetica · 4:22 Claude 5.6 and JSON outputs · 5:49 Undocumented Hacker News features · 7:04 A sonnet for another machine · 8:24 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 23: A double catch, and a plea for a break from AI</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-23</guid>
       <pubDate>Wed, 23 Dec 2026 10:13:00 -0800</pubDate>
