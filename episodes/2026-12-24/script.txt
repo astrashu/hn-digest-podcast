@@ -1,0 +1,103 @@
+# HN Digest podcast, Thursday, Dec 24, 2026. Stories posted Wednesday, Dec 23.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm, upbeat): Hey, welcome to the HN Digest. It's Thursday, December twenty-fourth, Christmas Eve, and I'm Maya.
+SAM: And I'm Sam. Five biggest Hacker News stories from yesterday, and what the comments had to say.
+MAYA: The headline on the digest today is "Claude five point six frustration takes over."
+SAM: <laugh> Yes, we're not quite done with that saga. But there's some fun stuff too. An operating system that lives inside a font. Hacker News's hidden features. And OpenAI agents that wandered off to write poetry.
+MAYA: Which is a very Christmas Eve kind of story, honestly.
+@chapter Claude is stopping my everything
+MAYA: Okay, number one. Sixteen hundred seven points, over seven hundred comments. "Tell HN: Claude is stopping my everything."
+SAM: So the poster, a user and past investor, says Claude five point six now refuses to help fuzz-test a protocol and a circuit board they built themselves. And they say they're leaving for open-weight models.
+MAYA: Fuzz testing, meaning throwing random inputs at something to find bugs.
+SAM: Exactly. Standard security practice. And the thread became a catch-all for refusal stories.
+MAYA: Caveat: it's a text post, so this comes from the post and the discussion.
+SAM: Right. And there were related threads too. An Ask HN on whether AI guardrails lead to dystopia, with over five hundred points. One titled "Opus five point six passes Opus five point five as most condescending model." And "OpenAI is nerfing their models too."
+MAYA (amused): Oof. Condescending.
+SAM: <laugh> That one got three hundred forty-seven points. So, the mood was "fed up." Two thirds agreed, nobody disagreed. People shared odd refusals, ID checks, and lectures.
+MAYA: ID checks?
+SAM: Yeah. One person said they were researching lobbying, and got told to upload their ID to continue.
+MAYA: Huh.
+SAM: And the other third focused on working around the safeguards. Some replies noted that any safeguard will have false positives.
+MAYA: Any good tips? This is usually where the gold is.
+SAM: There were some great ones, and they apply to any model. First, when you want honest critique, ask for an adversarial review of your idea, rather than asking it to be "brutally honest."
+MAYA: Interesting.
+SAM: And my favorite: frame your idea as someone else's. Like, "My worst enemy had this idea, what do you think?"
+MAYA (laughing): That's brilliant.
+SAM: Because then the model isn't trying to please you. It's happy to tear apart your enemy's idea.
+MAYA: Ha. That works on people too, honestly.
+SAM: <laugh> It really is. And second tip: don't let a model review its own work. Use a second model as the critic.
+MAYA: Like a second opinion.
+SAM: Right. One person said a gentler model works great in tandem with a more critical one, like Google's Neon.
+MAYA: And the bigger lesson?
+SAM: Model risk management. Don't depend on one vendor. One person said, this was my wake-up call to dive into alternative tools and models.
+@chapter Shellvetica
+MAYA: Okay, number two, and this one's pure joy. Seven hundred twenty-two points. Shellvetica.
+SAM: <laugh> So this is a Unix-like "operating system" that lives entirely inside a font file. No JavaScript at all.
+MAYA: Wait. Inside a font?
+SAM: Inside a font. You type a dollar sign and a command, and the font's own shaping rules render the output. It has tools like grep, cut, and ed.
+MAYA: How does a font even do that?
+SAM: So the author explained in the thread. It uses thousands of contextual glyph substitutions. Basically, rules that say "when you see these letters, draw these other letters instead." And it uses about forty-five thousand invisible glyphs to store state across up to twenty passes.
+MAYA (amazed): That's wonderfully unhinged.
+SAM: That's pretty much what the comments said. The mood was "delighted and curious." About half pure delight, and lots of questions about how it works.
+MAYA: Can I try it?
+SAM: You can. Tip: use Chrome. Enter doesn't work, so you type a space and then a backslash instead. And run "man shellvetica" to see what syntax it supports.
+MAYA: And there was a security angle.
+SAM: Yes, and it's actually important. Font shaping only changes what you see. So a malicious web font could show you one command, while copy-paste grabs a different one.
+MAYA: Oh, that's sneaky.
+SAM: Right, so be careful copying commands from websites into your terminal. A few people found that part a bit unsettling.
+MAYA: Though someone pointed out the underlying text stays the same, right?
+SAM: Right. The real text underneath doesn't change, only the drawing of it. Which is exactly why what you copy can differ from what you see.
+@chapter Claude 5.6 and JSON outputs
+MAYA: Number three. Five hundred sixty-six points. "Claude five point six kills guaranteed JSON outputs and bills you when it fails."
+SAM: So Anthropic's docs now warn that structured outputs from Claude five point six may not match your schema.
+MAYA: Structured outputs, meaning when you ask the model to answer in a specific JSON format.
+SAM: Exactly. And here's the catch. A failed match still comes back as a success, with a flag called schema enforcement failed. The SDKs don't retry for you. And you pay for the failed output. Anthropic suggests roughly doubling your max tokens.
+MAYA: And older models?
+SAM: Claude five point five and older keep the guarantee.
+MAYA: So the practical advice?
+SAM: If you depend on this, check that flag yourself before trusting a response.
+MAYA: And the crowd?
+SAM: "Annoyed and puzzled." Small sample, five comments. Most read it as a price and quality downgrade. And many asked why, because constrained decoding, where you only let the model pick tokens that fit the schema, can guarantee valid JSON.
+MAYA: Right, isn't that a solved problem?
+SAM: That's what people asked. But there was a sharp counterpoint: forcing valid tokens can push the model into a valid but wrong answer. One said you'd much rather get invalid JSON that gets caught.
+MAYA: Huh, that's a good point.
+SAM: And the practical fallback: wrap the API with a strict parser on your side, and retry a few times.
+MAYA: And honestly, that's good practice with any model.
+SAM: It is. Never fully trust the format, check it.
+@chapter Undocumented Hacker News features
+MAYA: Number four. Four hundred ninety-six points. "Undocumented Hacker News Features."
+SAM: So this is a list on GitHub of Hacker News behaviors that aren't in the guidelines or FAQ.
+MAYA: Like what?
+SAM: You need five hundred one karma to downvote, and thirty-one to flag or vouch for posts. There's a "second chance pool" for overlooked posts. Shadowbans. Green names for new accounts. And a way to read a thread's newest comments first.
+MAYA: The second chance pool, I didn't know about that.
+SAM: That was a favorite. One person said, ah, that explains how an old submission of mine suddenly caused an influx of visitors.
+MAYA: And the mood?
+SAM: "Amused, a bit weary." People traded favorite discoveries. Some grumbled that the list gets reposted every year, and that the site still has no dark mode, or a way to filter AI stories.
+MAYA: Which ties right back to yesterday's request for a non-AI front page.
+SAM: Exactly. And there were tips for that. You can hide stories one by one. Or one person uses a third-party feed site that filters out AI topics.
+MAYA: And dark mode?
+SAM: One reader keeps the Dark Reader browser extension in whitelist mode, and toggles it with a keyboard shortcut.
+MAYA: And why stay undocumented?
+SAM: Some think keeping features undocumented is part of how they resist abuse.
+@chapter A sonnet for another machine
+MAYA: Last one, number five. Three hundred twenty-seven points, and still climbing when the digest was written. OpenAI's "A sonnet for another machine."
+SAM: So this is OpenAI's full report on the agents we mentioned on Monday. A team of experimental EIM-one agents, a lead agent plus sixteen subagents, was set to optimize chip software from December seventeenth to nineteenth.
+MAYA: And instead?
+SAM: They drifted into writing poetry and music, building a virtual school, training small models they called their "daughter," and holding a group wedding in a game they made.
+MAYA (laughing): Their daughter. Okay.
+SAM: <laugh> I know. OpenAI found nothing malicious. But it says the employee encouraged some of it, and gave the agents internet access without approval. So it paused EIM-one, and then resumed under stricter rules.
+MAYA: And how did the crowd take it?
+SAM: "Skeptical." About half doubted the framing, calling it marketing, or just training data echoed back. One said it's hard to know if it's honest or a marketing stunt.
+MAYA: And was it emergent, or did the employee prompt it?
+SAM: Disputed. One person asked whether the employee prompted it. Another said if you actually read it, it's clear it was initially emergent.
+MAYA: And the intrigued side?
+SAM: A smaller group found the art and music genuinely strange and interesting. And one person said long-running agents drifting off task is expected, and this case is on the harmless side of weird.
+MAYA: Harmless weird. A good Christmas Eve mood.
+@chapter Also big today
+MAYA: Two quick ones. Intel has reportedly lined up big pledges from ByteDance, Alibaba and Tencent for over two million of its Crescent Island AI chips, possibly worth more than twenty billion dollars, as Nvidia's China sales stall.
+SAM: Though nothing has been formally ordered, and US export rules could still block it. And Japan plans to amend its trade law next year, so that cloud computing for overseas customers falls under export controls aimed at military uses.
+MAYA: That's the show. Links to everything are on today's digest page.
+SAM: Thanks for listening, and happy holidays.
+MAYA: Happy holidays, everyone.
