@@ -1,0 +1,40 @@
+{
+  "duration_sec": 540.1,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "Nvidia, the model company",
+      "start": 50.0
+    },
+    {
+      "title": "Meta glasses banned in the Netherlands",
+      "start": 162.8
+    },
+    {
+      "title": "The anacron backdoor",
+      "start": 248.8
+    },
+    {
+      "title": "An Arm Hackintosh",
+      "start": 341.1
+    },
+    {
+      "title": "Codex won't write music",
+      "start": 420.5
+    },
+    {
+      "title": "Also big today",
+      "start": 494.5
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4321114
+}
