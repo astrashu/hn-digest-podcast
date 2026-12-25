@@ -1,0 +1,95 @@
+# HN Digest podcast, Friday, Dec 25, 2026. Stories posted Thursday, Dec 24.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm, festive): Hey, and merry Christmas! Welcome to the HN Digest. It's Friday, December twenty-fifth, and I'm Maya.
+SAM: And I'm Sam. Merry Christmas, everyone. Even on Christmas Eve, Hacker News kept going, so here are the five biggest stories from yesterday.
+MAYA: And the headline is "Nvidia wants to make the models too."
+SAM: Right. Jensen Huang's plan to turn Nvidia into a frontier AI model company. Plus a Dutch court banning Meta's camera glasses, and a backdoor found in a Linux tool after about a year.
+MAYA: And then two fun ones. Mac OS running on an Arm workstation with AMD graphics cards, and OpenAI's Codex refusing to write music.
+SAM: Oh, and a fun footnote. There was a "Merry Christmas" greetings thread with over thirteen hundred points, but the digest left it out, since it's not really a story.
+MAYA: <laugh> Aw. Well, merry Christmas to that thread too.
+@chapter Nvidia, the model company
+MAYA: Okay, number one. Twelve hundred forty-six points. "Jensen Huang says Nvidia will now be a frontier AI model company."
+SAM: So this was Huang's first interview since Nvidia's board reinstated the CEO, on the No Priors podcast. And the big line: Nvidia will be a frontier model company.
+MAYA: Like OpenAI or Anthropic?
+SAM: Sort of. Huang claims Nvidia already leads in physical AI, robotics, and biology, through open models with names like Nemotron, Cosmos, Groot, Alpamayo and BioNeMo. But Huang conceded language is the exception. There, partners like Mistral will build on Nemotron.
+MAYA: Interesting. And the chip side?
+SAM: Huang said Nvidia will rent rather than sell chips where the end use is in question, and will appoint a chief compliance officer. All this as Congress sent three chip export bills to the president.
+MAYA: And the crowd?
+SAM: "Wary of conflicts." Only twenty percent supportive. Some welcome more competition for OpenAI and Anthropic. But the biggest worry is that Nvidia now competes with almost every company that buys its chips.
+MAYA: Right, that's awkward.
+SAM: One commenter said it puts Nvidia in competition with pretty much all of its customers, except the gamers.
+MAYA: <laugh> The gamers are safe.
+SAM: Safe for now. And skeptics read the renting plan as a way to keep GPU rental rates from collapsing. Another asked, what stops someone renting a chip through a shell company in the US and shipping it to China anyway?
+MAYA: And was this as big a leap as it sounds?
+SAM: Less than it sounds, one person said. Nvidia already publishes those open models, and you can run them yourself today.
+MAYA: And a lot of the middle camp were arguing about Mistral, right?
+SAM: Right, whether Mistral's models actually count as frontier. Which, after Mistral's big week, is a fair debate.
+MAYA: Any tips?
+SAM: One for local AI fans. To run Mistral's Flash model on your own machine, plan on about ninety-six gigabytes of memory. Sixty-four only fits a heavily shrunk, one-bit version.
+@chapter Meta glasses banned in the Netherlands
+MAYA: Number two. Eight hundred forty-six points, and over a thousand comments. "Dutch court orders Meta to halt sales of smart glasses in the Netherlands."
+SAM: So the Amsterdam District Court ruled, in a case brought by two Dutch foundations, that Meta's camera glasses break the GDPR, Europe's privacy law.
+MAYA: Why?
+SAM: Because bystanders' data goes to Meta's servers, with no legal basis and no explained purpose. So Meta must stop selling them in the Netherlands. If it doesn't, it faces a hundred thousand euros a day from January eighteenth, capped at ten million.
+MAYA: And recordings already stored?
+SAM: Meta may not further process them, including for AI training. And commenters stressed that part matters more than the sales ban, and it applies right away.
+MAYA: One caveat: Reuters' page wouldn't load for us, so the details come from another write-up of the ruling and the discussion.
+SAM: Right. And there were two other big threads on the same ruling, with over twelve hundred and almost six hundred points.
+MAYA: And the mood?
+SAM: "Mostly cheering." Many commenters were Dutch, and they welcomed it. The core legal point, as one put it: permission to be recorded can't be assumed just because a passerby is wearing camera glasses.
+MAYA: That makes sense.
+SAM: Some expect the rule to spread across the whole EU. But critics asked why glasses cause so much outrage, when phones and doorbell cameras record all day. And some doubted a ten million euro cap would deter a company the size of Meta.
+@chapter The anacron backdoor
+MAYA: Number three. Five hundred forty-three points. "Backdoor in upstream anacron since December twenty twenty-five."
+SAM: So anacron is a small Linux tool that runs scheduled jobs. Google Security researchers report that a Debian commit, presented as a fix that added file-hash checks, actually hid a backdoor.
+MAYA: How did it work?
+SAM: If a small file in the temporary folder matches a hidden fingerprint, anacron runs it with full administrator rights, and hides the job from the logs.
+MAYA (alarmed): Yikes.
+SAM: They name anacron versions two point three dash forty-six through fifty-three as affected. And a follow-up post said the code sat in Debian Testing and Ubuntu twenty-six point ten for about a year. And AI language models helped flag it.
+MAYA: So who's actually exposed?
+SAM: Narrower than the headline. It never reached Debian Stable. And on Ubuntu, anacron ships on desktop images, not server images. And Red Hat-family systems mostly use a different scheduler called cronie.
+MAYA: So, tip: check which scheduler your machines run.
+SAM: Exactly. And the mood was "uneasy about review." Many were alarmed that a huge patch, which even carried its own base64 and SHA-256 code, passed review. One said nearly any modern review workflow would have caught it.
+MAYA: And the debate?
+SAM: Some think an AI reviewer would have flagged it. Others expect a lot of projects will just stop accepting outside patches.
+MAYA: Which would be sad for open source.
+SAM: It would.
+MAYA: Though it's a good sign that AI helped catch it, too.
+SAM: Right. AI on both sides of the fence now, finding bugs and, maybe, writing them.
+@chapter An Arm Hackintosh
+MAYA: Number four. Four hundred ninety-nine points. Jeff Geerling's "An Arm Hackintosh with a Metal driver for AMD RDNA three GPUs."
+SAM: So Geerling booted mac OS twenty-seven natively on a hundred twenty-eight core Ampere Arm workstation. Using custom Metal drivers for AMD graphics cards.
+MAYA: Not an Apple machine at all.
+SAM: Not at all. And an AMD RX sixty-seven hundred XT reportedly beat an M4 Pro in a Geekbench Metal compute test. And kernel patches lift mac OS's sixty-four core cap to a hundred twenty-six cores.
+MAYA (impressed): Wow.
+SAM: But the setup needs a key security protection turned off, and some Apple apps still won't run.
+MAYA: And the crowd?
+SAM: "Impressed but doubtful." People admire the engineering, but many question the point, when Apple's own chips are so strong. And a big middle swapped stories about old Hackintoshes.
+MAYA: Any updates from Geerling in the thread?
+SAM: Yes, Geerling said an even newer card, the RX ninety seventy XT, is already running too. But a warning: with those kernel patches and the security protection off, every mac OS point release becomes a chore.
+MAYA: Tips?
+SAM: A fun one. A quick graphics test: the Chess app still uses OpenGL, so if Chess runs smoothly, acceleration is working.
+MAYA: <laugh> Chess as a benchmark. I love it.
+SAM: And another: once the system boots, an AI coding agent in the terminal can help troubleshoot the rest.
+@chapter Codex won't write music
+MAYA: Last one, number five. Four hundred eighty-seven points. "OpenAI Codex now refuses to compose original music via MIDI, notation, and code."
+SAM: So a GitHub issue reports that ChatGPT and Codex models now decline to write original music, as MIDI, notation or code. Even for a four-bar bassline. And they point users to the new Sound plugin instead.
+MAYA: A four-bar bassline. Come on.
+SAM: <laugh> Right. Users link it to Sound's launch on December twenty-third. And the issue is open, with no OpenAI staff reply.
+MAYA: And the crowd?
+SAM: "Annoyed." Over half called it pointless or a copyright overreaction. A few said OpenAI has to do it to avoid lawsuits.
+MAYA: And did OpenAI confirm it?
+SAM: One commenter says an OpenAI employee confirmed it's deliberate. Though the issue itself has no staff reply. And someone posted a reported system prompt line: never compose music yourself, including notation, MIDI, or synthesis in code, even as a workaround.
+MAYA: Wow, very specific.
+SAM: Very. But the metered API reportedly still allows it. And turning off the Sound plugin helped some people, but not others.
+MAYA: And the irony?
+SAM: <laugh> Yes. One commenter noted this is a case where Opus five point six still works. After the week Claude's had, that's quite the twist.
+@chapter Also big today
+MAYA: Two quick ones before we go. President Trump plans to sign the AI chip export bill, which tightens controls on advanced chips and chipmaking tools bound for China. Beijing promised countermeasures, and Reuters reports China is weighing broad limits on rare earth exports.
+SAM: And KFC Japan reported a breach of up to seventeen and a half million app accounts. An intruder took member data, including names, phone numbers, birth dates, and prepaid card numbers and PINs, from a vendor's analytics cloud on December eighteenth.
+MAYA: So if you use that app, it's worth keeping an eye on your account.
+SAM: That's the show. Links to everything are on today's digest page.
+MAYA: Thanks for listening, and merry Christmas.
+SAM: Merry Christmas, everyone.
