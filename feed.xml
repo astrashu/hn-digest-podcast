@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 25: Nvidia wants to make the models too</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-25.mp3" length="4326916" type="audio/mpeg"/>
+      <itunes:duration>540</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>Jensen Huang says Nvidia will be a frontier model company, a Dutch court bans Meta&#x27;s camera glasses, a year-old backdoor is found in anacron, macOS runs on an Arm workstation with AMD GPUs, and Codex refuses to write music.</p><ol><li><a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">Jensen Huang says Nvidia will now be a frontier AI model company</a> (<a href="https://news.ycombinator.com/item?id=51036170">HN discussion</a>)</li><li><a href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/">Dutch court orders Meta to halt sales of smart glasses in the Netherlands</a> (<a href="https://news.ycombinator.com/item?id=51036098">HN discussion</a>)</li><li><a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">Backdoor in upstream anacron since Dec 2025</a> (<a href="https://news.ycombinator.com/item?id=51041924">HN discussion</a>)</li><li><a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</a> (<a href="https://news.ycombinator.com/item?id=51039008">HN discussion</a>)</li><li><a href="https://github.com/openai/codex/issues/70477">OpenAI Codex now refuses to compose original music via MIDI, notation, and code</a> (<a href="https://news.ycombinator.com/item?id=51042083">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://gvwire.com/2026/12/25/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation/">Trump says he will sign the AI chip export bill</a></li><li><a href="https://japan.kfc.co.jp/news_release/8208">KFC Japan reports a breach of up to 17.45 million app accounts</a></li></ul><p>Chapters: 0:01 Intro · 0:50 Nvidia, the model company · 2:43 Meta glasses banned in the Netherlands · 4:09 The anacron backdoor · 5:41 An Arm Hackintosh · 7:00 Codex won&#x27;t write music · 8:14 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 24: Claude 5.6 frustration takes over</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-24</guid>
       <pubDate>Thu, 24 Dec 2026 10:13:00 -0800</pubDate>
