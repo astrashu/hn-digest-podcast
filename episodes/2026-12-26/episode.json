@@ -1,0 +1,40 @@
+{
+  "duration_sec": 536.5,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "Freenet 1.0",
+      "start": 34.3
+    },
+    {
+      "title": "Opus goes rogue",
+      "start": 151.0
+    },
+    {
+      "title": "End of an era",
+      "start": 242.9
+    },
+    {
+      "title": "The Grug Brained Developer",
+      "start": 341.5
+    },
+    {
+      "title": "A NixOS backdoor",
+      "start": 411.3
+    },
+    {
+      "title": "Also big today",
+      "start": 500.6
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4292901
+}
