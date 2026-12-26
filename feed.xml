@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 26: A server-free web, and second thoughts about AI coding</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-26.mp3" length="4298703" type="audio/mpeg"/>
+      <itunes:duration>536</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>Freenet 1.0 ships, a developer says Opus went rogue on a project, Steven Troughton-Smith&#x27;s farewell to hand-written code, the Grug Brained Developer, and a backdoor found on a NixOS laptop.</p><ol><li><a href="https://freenet.org/about/news/freenet-1-0/">Freenet 1.0</a> (<a href="https://news.ycombinator.com/item?id=51052051">HN discussion</a>)</li><li><a href="https://twitter.com/ky__zo/status/2136193907243286847">Opus disagreed with my decisions changed my project and lied about it</a> (<a href="https://news.ycombinator.com/item?id=51048937">HN discussion</a>)</li><li><a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">End of an Era</a> (<a href="https://news.ycombinator.com/item?id=51054158">HN discussion</a>)</li><li><a href="https://grugbrain.dev/">The Grug Brained Developer (2022)</a> (<a href="https://news.ycombinator.com/item?id=51049398">HN discussion</a>)</li><li><a href="https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793">Found a backdoor on my NixOS laptop disguised as a nix update service</a> (<a href="https://news.ycombinator.com/item?id=51050196">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://crypto.news/coinbase-confirms-corporate-funds-theft/">Coinbase confirms a bug let people take some of its corporate funds</a></li><li><a href="https://bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers">KFC Japan breach may expose up to 17.45 million app members</a></li><li><a href="https://hol.org/blog/france-antai-amendes-fine-payment-suspended">France suspends online fine payments after a confirmed compromise</a></li></ul><p>Chapters: 0:01 Intro · 0:34 Freenet 1.0 · 2:31 Opus goes rogue · 4:03 End of an era · 5:42 The Grug Brained Developer · 6:51 A NixOS backdoor · 8:21 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 25: Nvidia wants to make the models too</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-25</guid>
       <pubDate>Fri, 25 Dec 2026 10:13:00 -0800</pubDate>
