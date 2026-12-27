@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 27: Everyone is building, few are using</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-27.mp3" length="4054406" type="audio/mpeg"/>
+      <itunes:duration>506</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>A post on the flood of software nobody uses, small open models closing on the frontier, a warning about Opus 5.6 changing projects unasked, MIT&#x27;s procedural flower patterns, and why compute alone won&#x27;t crack biology.</p><ol><li><a href="https://news.ycombinator.com/item?id=51061881">Tell HN: Everyone is building something and no one is using anything</a> (<a href="https://news.ycombinator.com/item?id=51061881">HN discussion</a>)</li><li><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Frontier AI arrives in laptop-sized open models approximately 11 months later</a> (<a href="https://news.ycombinator.com/item?id=51062875">HN discussion</a>)</li><li><a href="https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/">If using Opus 5.6, check your projects and skills with a different provider</a> (<a href="https://news.ycombinator.com/item?id=51062162">HN discussion</a>)</li><li><a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/">Filling arbitrary shapes with non-overlapping procedural floral patterns</a> (<a href="https://news.ycombinator.com/item?id=51065904">HN discussion</a>)</li><li><a href="https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology">The bitter lesson of biology: Compute doesn&#x27;t always win</a> (<a href="https://news.ycombinator.com/item?id=51061657">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://status.blackboard.com/incidents/c35ypdd8l8zq">Blackboard takes its LMS offline worldwide after a security incident</a></li><li><a href="https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models">US bill would require identity checks to download certain AI models</a></li></ul><p>Chapters: 0:01 Intro · 0:32 Everyone is building, no one is using · 2:09 Laptop models, eleven months behind · 3:43 Check your Opus 5.6 projects · 5:26 Procedural floral patterns · 6:30 The bitter lesson of biology · 7:48 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 26: A server-free web, and second thoughts about AI coding</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-26</guid>
       <pubDate>Sat, 26 Dec 2026 10:13:00 -0800</pubDate>
