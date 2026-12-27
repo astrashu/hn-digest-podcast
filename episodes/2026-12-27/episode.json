@@ -1,0 +1,40 @@
+{
+  "duration_sec": 506.0,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "Everyone is building, no one is using",
+      "start": 32.0
+    },
+    {
+      "title": "Laptop models, eleven months behind",
+      "start": 128.7
+    },
+    {
+      "title": "Check your Opus 5.6 projects",
+      "start": 223.3
+    },
+    {
+      "title": "Procedural floral patterns",
+      "start": 325.8
+    },
+    {
+      "title": "The bitter lesson of biology",
+      "start": 389.9
+    },
+    {
+      "title": "Also big today",
+      "start": 468.1
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4048604
+}
