@@ -1,0 +1,40 @@
+{
+  "duration_sec": 551.0,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "A hidden module in Claude Desktop",
+      "start": 33.3
+    },
+    {
+      "title": "I'm exhausted",
+      "start": 146.3
+    },
+    {
+      "title": "Pulling up the ladder",
+      "start": 249.4
+    },
+    {
+      "title": "Writing leads to thinking",
+      "start": 335.8
+    },
+    {
+      "title": "An M4 Max that sips power on Linux",
+      "start": 418.9
+    },
+    {
+      "title": "Also big today",
+      "start": 496.8
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4408258
+}
