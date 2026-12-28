@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 28: A rough day for trust in AI</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-28.mp3" length="4414060" type="audio/mpeg"/>
+      <itunes:duration>551</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>A hidden, remotely switched module in Claude Desktop, a developer&#x27;s post about AI exhaustion, an essay on frontier labs pulling up the ladder, why writing leads to thinking, and an M4 Max that sips power on Linux.</p><ol><li><a href="https://twitter.com/addyosmani/status/2137276318526148657">Anthropic engineer confirms putting a trojan in Claude Desktop</a> (<a href="https://news.ycombinator.com/item?id=51080837">HN discussion</a>)</li><li><a href="https://news.ycombinator.com/item?id=51083345">I&#x27;m Exhausted</a> (<a href="https://news.ycombinator.com/item?id=51083345">HN discussion</a>)</li><li><a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">Pulling Up the Ladder, Locking Down the Future</a> (<a href="https://news.ycombinator.com/item?id=51074546">HN discussion</a>)</li><li><a href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/">Writing Leads to Thinking</a> (<a href="https://news.ycombinator.com/item?id=51081074">HN discussion</a>)</li><li><a href="https://axxzywastaken.github.io/aurora-feed/">M4 Max on Linux: up to 2.8x the battery life</a> (<a href="https://news.ycombinator.com/item?id=51080048">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://www.cbsnews.com/news/cuba-us-military-strikes/">U.S. strikes targets in Havana</a></li><li><a href="https://businessday.co.za/world/international-companies/2026-12-28-standard-chartered-denies-cyberattack-behind-latest-outage-in-asia-africa">Standard Chartered online banking disrupted in Asia and Africa</a></li><li><a href="https://turnto10.com/news/local/rhode-island-judiciary-reports-widespread-technology-outage-from-cyber-incident-weekend-clerks-office-december-28-2026">Rhode Island courts hit by a cyber incident</a></li></ul><p>Chapters: 0:01 Intro · 0:33 A hidden module in Claude Desktop · 2:26 I&#x27;m exhausted · 4:09 Pulling up the ladder · 5:36 Writing leads to thinking · 6:59 An M4 Max that sips power on Linux · 8:17 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 27: Everyone is building, few are using</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-27</guid>
       <pubDate>Sun, 27 Dec 2026 10:13:00 -0800</pubDate>
