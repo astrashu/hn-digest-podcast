@@ -1,0 +1,99 @@
+# HN Digest podcast, Monday, Dec 28, 2026. Stories posted Sunday, Dec 27.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm, upbeat): Hey, welcome to the HN Digest. It's Monday, December twenty-eighth, and I'm Maya.
+SAM: And I'm Sam. The five biggest Hacker News stories from yesterday, and what the comments made of them.
+MAYA: Today's headline on the digest: "A rough day for trust in AI."
+SAM: Yeah, it was. A hidden, remotely switched module found inside Claude Desktop. A developer's post simply titled "I'm Exhausted." And an essay about frontier labs pulling up the ladder.
+MAYA: Then a palate cleanser, an old essay on why writing is thinking. And a MacBook that sips power on Linux.
+@chapter A hidden module in Claude Desktop
+MAYA: Okay, number one, and by a long way. Twenty-two hundred seventy-four points, six hundred forty-two comments. The title on Hacker News: "Anthropic engineer confirms putting a trojan in Claude Desktop."
+SAM: Strong word in that title. So let's be careful here. The linked post on X couldn't be loaded for the digest, so everything we know comes from the discussion.
+MAYA: Got it. So what did commenters find?
+SAM: They took apart an encrypted module that ships inside Claude Desktop. It only runs when Anthropic switches it on for a specific device. And when it runs, it sends back an encrypted report.
+MAYA: Hm. And what's it for?
+SAM: There's a translated reply, attributed to Addy Osmani, that reportedly says it targeted account farms and resellers, and did not read chats. One commenter listed about a hundred twenty-eight signals it collects, things about the device, the network and the environment.
+MAYA: So, fraud detection, in other words.
+SAM: That's one reading. The crowd mood was "Alarmed, with dissent." About fifty-eight percent outraged, a quarter defending it, the rest mixed.
+MAYA: What's the core complaint?
+SAM: That you can only audit the code once Anthropic turns it on. One commenter called it "a pretty godawful way to ship something to users, irrespective of intent." Another summed it up as, "Here, run this encrypted code. Trust us, we're the good guys."
+MAYA (wry): Ouch.
+SAM: And the defenders say it's ordinary device fingerprinting to stop abuse, not remote access. One wrote, "It's clearly device fingerprinting, not a trojan." Another simply said, "I don't see anything to be outraged about."
+MAYA: So where does that leave you?
+SAM: I liked the middle ground. Even sympathetic readers said a feature like this belongs front and center in the release notes, not buried somewhere in the settings.
+MAYA: That seems like the fair takeaway. Whatever the purpose, tell people.
+SAM: Right. Trust is mostly about not being surprised.
+@chapter I'm exhausted
+MAYA: Number two. Nineteen hundred three points, and seven hundred sixty-nine comments. A text post titled "I'm Exhausted."
+SAM: This one's personal. A developer writes that AI is reshaping software work fast, and without clear rules. They now ask AI about parenting and relationships too. Their workload has grown. And they can't stop generating app ideas, even in their free time.
+MAYA (softly): That last part hits.
+SAM: It does. And interestingly, they blame the human hunger for speed more than AI itself. The post ends, "All I can say is that I'm tired."
+MAYA: How did people respond?
+SAM: The crowd mood was "Weary solidarity." This is from the first thirty top-level comments, read early in the thread. Half said they feel the same. About a third pushed back.
+MAYA: Let's start with the tips, because there were good ones.
+SAM: There were. First, draw hard lines. One person said, "I have made sure that I don't have apps like Claude or Cursor on my phone." Another suggested going offline outside working hours.
+MAYA: Simple, but I bet it works.
+SAM: Second, do some things deliberately without AI. "Start small if it is hard for you." And one person's version: get on a bike and ride with no destination and no thoughts.
+MAYA: I love that.
+SAM: And a deeper insight, several people blamed the productivity mindset more than the tool. One said, pick the most important things and drop the rest.
+MAYA: So the advice is less about AI and more about saying no.
+SAM: Pretty much. And to be fair, not everyone's tired. One commenter wrote, "I'm loving it. Sorry, but I really enjoy working with AI."
+MAYA: <laugh> The apologetic "sorry" is doing a lot of work there.
+SAM: It is. But it's a good reminder that the same tool can feel like a treadmill to one person and a playground to another.
+@chapter Pulling up the ladder
+MAYA: Number three. Eleven hundred three points, about five hundred comments. "Pulling Up the Ladder, Locking Down the Future," by Josh Strange.
+SAM: So Strange argues that AI models have been a ladder. They let individuals compete with big companies. And now frontier labs like Anthropic and OpenAI are pulling it up.
+MAYA: How so?
+SAM: By citing safety to restrict certain uses. Things like training other models, building rival products, or security work.
+MAYA: And the worry is?
+SAM: That it widens the gap between the haves and the have-nots, could help censorship, and might end in limits on open-weight models. Which Strange sees as the only real path to freedom.
+MAYA: Big claims. Did people buy it?
+SAM: "Sympathetic but wary." About thirty-six percent agreed, forty-three percent mixed, twenty-one percent disagreed. That's from fourteen early top-level comments.
+MAYA: What did the skeptics say?
+SAM: That competition keeps the frontier reachable. One wrote, if company A ships a bad model, company B can ship a better one. And another said they can't think of a revolutionary technology where widespread, unlocked access was so close to the frontier.
+MAYA: That's a fair point, actually.
+SAM: It is. And there's a practical tip in there: set things up so that switching to another model is just a choice from a dropdown menu. Then no single vendor's rules can strand you.
+MAYA: Good advice regardless of who's right.
+SAM: And the fear, in one line, from a commenter: "I hope we don't look back at twenty twenty-six as some sort of high point in how useful AI is allowed to be."
+MAYA (thoughtful): Hm. That one sticks.
+@chapter Writing leads to thinking
+MAYA: Okay, number four, and a change of pace. Seven hundred points. "Writing Leads to Thinking."
+SAM: This is a twenty ten essay by the UCLA historian Lynn Hunt. The argument: writing is not transcribing thoughts you already have. It produces new ideas, and it sharpens half-formed ones.
+MAYA: I really believe that.
+SAM: Hunt's advice is practical. Stop rereading your notes as a stand-in for progress. Write a little every day. And treat revision, and editors' feedback, as essential.
+MAYA: Stop rereading your notes. I feel seen.
+SAM: <laugh> A lot of people did. Now, a caveat. The digest could only read the first part of this thread, so the crowd mood rests on just seven early comments. It came out as "Nodding along."
+MAYA: And what were people nodding at?
+SAM: The best insight: putting an idea into words, or explaining it to someone else, shows you what you don't actually understand. One person said explaining something forces you to realize how poorly you understand it.
+MAYA: Every teacher knows that one.
+SAM: And another found, mid-draft, that something fundamental about what they wanted to write was technically wrong.
+MAYA: Which is exactly the point. Better to find out on the page.
+SAM: There was some pushback. One commenter said "writing is thinking" is only true for a particular kind of brain. And a skeptic noted that most writing doesn't produce original thoughts at all.
+MAYA: Fair. But it's a nice counterweight to story two. Doing something slowly, by hand, on purpose.
+SAM: Good link. I didn't even see that.
+@chapter An M4 Max that sips power on Linux
+MAYA: Number five. Six hundred ninety-two points. "M4 Max on Linux: up to two point eight times the battery life."
+SAM: So someone made eighteen power fixes on a sixteen-inch M4 Max MacBook Pro running Linux. Across five workloads, it drew thirty-two to sixty-four percent less power than macOS.
+MAYA: Wow. Than macOS? On Apple's own hardware?
+SAM: That's what got people's attention. At idle, about two point four watts on Linux, versus about four point eight on macOS, at matched brightness. And GPU performance was unchanged.
+MAYA: Okay, what's the catch?
+SAM: A few. It's one laptop, at a very dim screen. And the battery-life hours are worked out from average power draw, not timed runs.
+MAYA: So the "two point eight times" is a calculation.
+SAM: Right. One commenter pointed out they measured power for twelve-second samples, not how long the battery actually lasted. The crowd mood was "Impressed but doubtful." Half impressed, about a quarter skeptical.
+MAYA: Anything good under the hood?
+SAM: My favorite detail: one missing check in the Hyprland compositor pushed scrolling to nine render passes a frame, and burned a whole watt.
+MAYA (amused): One missing line, one watt.
+SAM: Tiny bugs, real power. And a tip if you run local models with MLX: Linux has no Metal, which was a deal breaker for one person.
+MAYA: Good to know before you wipe your Mac.
+SAM: Very good to know.
+@chapter Also big today
+MAYA: Quickly, three more stories that were big today.
+SAM: First, U.S. forces struck four warehouse units in Havana early Monday, which officials said held Cuban military drones. Cuba's president called the strike limited but unjustified, and said one person was injured. That had two big threads on Hacker News.
+MAYA: Second, Standard Chartered's online and mobile banking went down Monday in Singapore, Hong Kong, Malaysia and Kenya. The bank says it wasn't a cyberattack. It's the second disruption this month.
+SAM: And third, a weekend cyber incident caused a widespread technology outage across the Rhode Island Judiciary's systems. People with court business are asked to phone the clerks' offices.
+MAYA: Rough day all around, then.
+SAM: Fits the headline.
+MAYA (warm): That's it for today. Maybe take story two's advice and do one thing without a screen.
+SAM: Or write something by hand. Thanks for listening.
+MAYA: See you tomorrow.
