@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 29: The backlash against Anthropic grows</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-29.mp3" length="4666089" type="audio/mpeg"/>
+      <itunes:duration>582</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>An accusation that Anthropic takes researchers&#x27; work and bans accounts, a site urging people to cancel Claude, clay animation from code, Linux man pages losing their maintainer, and OpenSSH 10.7.</p><ol><li><a href="https://twitter.com/centendwiz/status/2137249654743941211">Anthropic is stealing researchers&#x27; work and banning their accounts?</a> (<a href="https://news.ycombinator.com/item?id=51086611">HN discussion</a>)</li><li><a href="https://de-claude.net/">Time to DeClaude</a> (<a href="https://news.ycombinator.com/item?id=51093837">HN discussion</a>)</li><li><a href="https://github.com/fournarin/claymation">Claymation with Three.js</a> (<a href="https://news.ycombinator.com/item?id=51090336">HN discussion</a>)</li><li><a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/">Linux man-pages are no longer maintained due to lack of funding</a> (<a href="https://news.ycombinator.com/item?id=51093501">HN discussion</a>)</li><li><a href="https://www.openssh.org/releasenotes.html">OpenSSH 10.7</a> (<a href="https://news.ycombinator.com/item?id=51087429">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini">Google DeepMind blocks Gemini from cryptanalysis</a></li><li><a href="https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e">SK hynix starts mass production of HBM4E early</a></li><li><a href="https://mustsharenews.com/maybank-cyberattack/">Maybank Singapore web banking hit by cyberattack</a></li></ul><p>Chapters: 0:01 Intro · 0:32 An accusation against Anthropic · 2:23 Time to DeClaude · 3:56 Claymation with Three.js · 5:33 Linux man pages lose their maintainer · 7:18 OpenSSH ten point seven · 8:37 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 28: A rough day for trust in AI</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-28</guid>
       <pubDate>Mon, 28 Dec 2026 10:13:00 -0800</pubDate>
