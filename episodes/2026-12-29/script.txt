@@ -1,0 +1,113 @@
+# HN Digest podcast, Tuesday, Dec 29, 2026. Stories posted Monday, Dec 28.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm, upbeat): Hey, welcome to the HN Digest. It's Tuesday, December twenty-ninth, and I'm Maya.
+SAM: And I'm Sam. The five biggest Hacker News stories from yesterday, and what the comments made of them.
+MAYA: Today's headline on the digest: "The backlash against Anthropic grows."
+SAM: Yeah, two days running now. An accusation that Anthropic takes researchers' work and bans their accounts, and then a site urging people to cancel Claude.
+MAYA: And then, thankfully, other things. Clay animation made from code, the Linux man pages losing their maintainer, and a big new OpenSSH release.
+@chapter An accusation against Anthropic
+MAYA: Number one. Two thousand and four points, five hundred eighty-one comments. The title is a question: "Anthropic is stealing researchers' work and banning their accounts?"
+SAM: And let's be clear up front, it's an accusation. The post on X couldn't be loaded for the digest, and it's a very long thread, so only part of it could be read. So treat this as a snapshot.
+MAYA: Got it. So what's the context?
+SAM: It lands amid anger over an announcement Anthropic made on December eighteenth. It said its next Opus model will refuse help with language model pretraining research by default. While Anthropic's own internal models are exempt.
+MAYA: Ah. So that's the "pulling up the ladder" worry from yesterday's episode.
+SAM: Exactly the same theme. And commenters tied the timing to Anthropic's recent IPO.
+MAYA: What was the mood?
+SAM: "Angry, with defenders." But it's only seven comments read, replies included, so take the numbers lightly. About fifty-seven percent critical, twenty-nine percent defending.
+MAYA: What did the defenders say?
+SAM: That the IPO theory doesn't fit. One wrote, "People keep tying this to the IPO, but that's not how the incentive structure works." The argument being that Anthropic is acting on its stated safety beliefs.
+MAYA: Okay. And the practical advice?
+SAM: Two good tips. First, don't necessarily cancel, but start running the same codebases on open providers too. Mistral, OpenRouter, Ollama cloud were named.
+MAYA: Spread your bets.
+SAM: Right. Though someone pushed back, asking whether that just enables every other provider to take your work instead.
+MAYA (wry): Fair point.
+SAM: And second: keep your own copies of your coding session transcripts. One commenter said, store them in your own blob storage, it's super cheap.
+MAYA: That's just good hygiene, honestly.
+SAM: And one more caution. If you switch to DeepSeek through OpenRouter, check the provider's data policy first. A commenter said DeepSeek is a provider that keeps and trains on traces.
+MAYA: So moving away from one company means reading someone else's fine print.
+SAM: Every time.
+@chapter Time to DeClaude
+MAYA: Number two, same topic. Thirteen hundred fifty-six points. "Time to DeClaude."
+SAM: DeClaude is an independent community tracker urging people to cancel Claude, after those December eighteenth limits on pretraining research.
+MAYA: What's on it?
+SAM: It collects news, Reddit and Hacker News posts, reports of account bans, and guides for moving elsewhere. And it hosts an open letter asking for human review of account suspensions.
+MAYA: And its advice?
+SAM: Back up your data, check your renewal dates, and test alternatives like Codex, OpenCode or Ollama on the same, non-sensitive task.
+MAYA: That's actually reasonable advice.
+SAM: It is. There was also a sister thread called "Fraude, Anthropic Wall of Shame," with four hundred thirty-nine points, collecting complaints in the same vein.
+MAYA: So what did Hacker News think of the site?
+SAM: Here's the twist. The mood was "Skeptical of the messenger." About sixty-five percent skeptical, but mostly of the site, not the cause.
+MAYA: How so?
+SAM: The most common joke: the anti-Claude site looks like it was made with Claude.
+MAYA: <laugh> Oh no.
+SAM: One wrote, "Ironically, probably one-shot with Claude." Another pointed to the website's color palette and overall design.
+MAYA: That's very Hacker News.
+SAM: It is. But there was a sharp insight too. One commenter said the explosive backlash suggests far too many people had come to rely on a single vendor.
+MAYA: Which connects right back to the tip from story one.
+SAM: Exactly. And to be fair, some reported no change at all in day-to-day model quality. One person in systems programming said they hadn't noticed any difference between Opus five point five and five point six.
+MAYA: So the anger is about policy, not performance.
+SAM: For now, yeah.
+@chapter Claymation with Three.js
+MAYA: Okay, let's lighten up. Number three. Six hundred seventy-seven points. "Claymation with Three.js."
+SAM: This is lovely. An MIT-licensed kit for three dot js that makes stop-motion clay animation from code. And no video AI involved.
+MAYA: How does it work?
+SAM: Scenes build shapes from blended primitives, with clay surface detail on top. They animate at twelve frames per second, like real stop motion. And you can render to MP4, WebP, GIF or a 3D file. Or run it live in the browser from about two hundred forty kilobytes.
+MAYA: Twelve frames a second. That's the charm, right? The little stutter.
+SAM: Exactly. And there's a bundled skill so coding agents can write scenes, and fix them by checking still frames.
+MAYA: Cute. How did people react?
+SAM: "Charmed, with doubts." About a third supportive, sixty percent mixed. The clay drawing interface got the most praise. One person called it "nothing short of delightful."
+MAYA: And the doubts?
+SAM: That it looks good but feels like a one-time novelty. And someone said, "it's somehow missing a soul."
+MAYA (softly): Hm. That's the claymation question, isn't it. Part of the magic is knowing someone's fingers moved it.
+SAM: Right. And a nice craft note from someone who knows real claymation: even hobbyists commonly use wire skeletons with anchors.
+MAYA: So the real thing has its tricks too.
+SAM: It always did. And one more tip from the thread: since Codex supports WebMCP, this could just be a web page that the agent loads directly.
+MAYA: So no install at all. You'd point the agent at a page and start sculpting.
+SAM: That's the idea. Honestly, I'd try it just for the drawing interface.
+@chapter Linux man pages lose their maintainer
+MAYA: Number four. Six hundred sixty-four points. "Linux man-pages are no longer maintained due to lack of funding."
+SAM: So the Linux man pages project documents kernel and glibc interfaces. Those reference pages you get when you type "man" in a terminal. And it's no longer actively maintained, because its maintainer has no funding.
+MAYA: Oof. One caveat, I think?
+SAM: Yes, the mailing list page wouldn't load for the digest, so this comes from the discussion. Commenters pointed out that one person, Alejandro, wrote about two thirds of this year's commits. And that the Linux Foundation hasn't paid for the work.
+MAYA: Two thirds. By one person.
+SAM: Classic open source story. The mood was "Worried, with AI shrugs." About forty percent sympathetic, forty mixed.
+MAYA: What's the main reaction?
+SAM: Many said this is exactly what the Linux Foundation's money should cover. One wrote that an essential project that's been around for decades can't be financially supported.
+MAYA: And the surprise?
+SAM: A lot of people had assumed man pages came straight from each package's maintainers. They don't, not these ones.
+MAYA: Huh, I assumed that too.
+SAM: And the AI question split the thread. Some said agents could fill the gap. Others dreaded it. One person said, imagine burning all the libraries and replacing them with an LLM.
+MAYA: That's a striking image.
+SAM: And someone fondly remembered GNU info pages, which were meant to fix man pages, but, quote, "nobody cared."
+MAYA: <laugh> Poor info pages.
+SAM: But the bigger point stands. These are pages people lean on every single day, often without thinking about who writes them.
+MAYA: Right. Infrastructure is invisible until it stops.
+SAM: Exactly. And that's usually when the funding conversation finally starts.
+@chapter OpenSSH ten point seven
+MAYA: Number five. Five hundred sixty-two points. OpenSSH ten point seven.
+SAM: Released December twenty-eighth, with an unusually long list of fixes. Including a client memory bug in a non-default proxy mode, and a Kerberos fix.
+MAYA: And the big changes?
+SAM: Two. ssh-keygen now defaults to ECDSA P three eighty-four keys. And post-quantum hybrid signatures are now preferred.
+MAYA: Post-quantum, so ready for future quantum computers.
+SAM: That's the idea. But heads up, several changes may break old setups. Older control socket paths, and wildcard characters in hostnames, for example.
+MAYA: Here's the tip I actually need, right?
+SAM: Yes. If your scripts run bare ssh-keygen and expect an Ed twenty-five five nineteen key, pass "dash t ed25519" now. Otherwise you'll get a P three eighty-four key instead.
+MAYA: Good catch. That would break a lot of quiet little scripts.
+SAM: It would. The mood was "Approving, with gripes." Almost half positive. People welcome the push to post-quantum crypto.
+MAYA: And the gripes?
+SAM: Compression is going away. One person said it's "extremely rad" to leave it behind. Another said removing it "is going to suck."
+MAYA: <laugh> The perfect split.
+SAM: And a thoughtful question: does moving back to ECDSA bring back old nonce-reuse risks? Nobody had a firm answer in the thread.
+MAYA: Worth watching.
+@chapter Also big today
+MAYA: Quickly, three more stories that were big today.
+SAM: First, Google DeepMind says its newest Gemini models, Carbon and Neon, now refuse help breaking widely used cryptography. Defensive work like post-quantum migration stays allowed, and Google admits some needless refusals may happen.
+MAYA: So Anthropic isn't the only lab drawing lines.
+SAM: Second, SK hynix started mass production of HBM4E memory ahead of its planned early twenty twenty-seven schedule. It's thirty-two gigabytes per stack, with over twenty percent better power efficiency than HBM4.
+MAYA: And third, Maybank Singapore's web banking was hit by a cyberattack. About eleven hundred sixty customers saw unauthorized activity, and a hundred thirty-eight lost two hundred twenty-seven thousand Singapore dollars in total. Maybank suspended web banking and says it will reimburse those affected.
+SAM: That's the second bank outage story in two days.
+MAYA (warm): That's it for today. Maybe back up those transcripts.
+SAM: And check your ssh-keygen scripts. Thanks for listening.
+MAYA: See you tomorrow.
