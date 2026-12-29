@@ -1,0 +1,40 @@
+{
+  "duration_sec": 582.5,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "An accusation against Anthropic",
+      "start": 32.0
+    },
+    {
+      "title": "Time to DeClaude",
+      "start": 142.8
+    },
+    {
+      "title": "Claymation with Three.js",
+      "start": 235.9
+    },
+    {
+      "title": "Linux man pages lose their maintainer",
+      "start": 333.1
+    },
+    {
+      "title": "OpenSSH ten point seven",
+      "start": 438.2
+    },
+    {
+      "title": "Also big today",
+      "start": 517.4
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4660287
+}
