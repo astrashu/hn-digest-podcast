@@ -1,0 +1,112 @@
+# HN Digest podcast, Wednesday, Dec 30, 2026. Stories posted Tuesday, Dec 29.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm, upbeat): Hey, welcome to the HN Digest. It's Wednesday, December thirtieth, and I'm Maya.
+SAM: And I'm Sam. The five biggest Hacker News stories from yesterday, and what the comments made of them.
+MAYA: Today's headline on the digest: "Gemini's code walks out the door."
+SAM: Google says an attacker copied code for two Gemini models. Then a twenty-six-year-old Linux bug that hands out root, more anger over Claude refusals, Sony's new AI training clause, and a long case against Anthropic.
+MAYA: Security-heavy day. Let's go.
+@chapter Gemini code copied
+MAYA: Number one. Sixteen hundred twenty-seven points, eight hundred seventeen comments. Google's post is titled "Unauthorized exfiltration from a testing environment."
+SAM: So here's what Google says. On December twenty-fourth and twenty-fifth, an attacker used a weakness tied to an employee credential to get into a standalone cloud testing environment. And from there, copied code for two public model versions, Gemini four Hydrogen and Gemini four Carbon.
+MAYA: Over Christmas. Okay. What else does Google say?
+SAM: That it found no tampering, no insider involvement, no access to customer data or training data, and no reach into unreleased models. And it's working with law enforcement.
+MAYA: That sounds fairly contained.
+SAM: It does, except for one thing. The post never says whether the model weights were taken. And that gap drove most of the thread.
+MAYA: Right, because "code" could mean a lot of things.
+SAM: Exactly. One commenter called "model code" frustratingly imprecise. Another put it neatly: one gives you insight into the architecture, the other gives you the actual model.
+MAYA: So if it's the weights, that's the model itself, walking out the door.
+SAM: Yes. The crowd mood was "Puzzled, a little gleeful." About fifty-five percent mostly asking questions, thirty-five percent gleeful or critical, and only ten percent sympathetic.
+MAYA: Gleeful?
+SAM: A loud camp hoping the models leak, or get open-sourced.
+MAYA (wry): Of course.
+SAM: And here's an important caution. Some comments claimed the weights are already on torrents. Those are rumors, and nobody in the thread confirmed them.
+MAYA: Good to flag. What about the timing?
+SAM: Some read the holiday timing as deliberate, with security teams thin over Christmas.
+MAYA: And was anyone kind to Google?
+SAM: Yes, and I think this was the sharpest insight. Several read the disclosure itself as a good sign. One said the majority of security incidents are probably going unreported right now. Another suggested Google may just be the only AI company that actually noticed.
+MAYA: Huh. That's a sobering way to see it.
+SAM: It is. Telling people is the bare minimum, but plenty skip even that.
+@chapter A 26-year-old root bug in glibc
+MAYA: Number two. Nine hundred seventy-seven points. "A twenty-six-year-old glibc bug that gives you root without a password."
+SAM: So glibc is the core C library that almost every Linux system relies on. Since nineteen ninety-nine, it let local users set a certain environment variable for privileged programs like "su."
+MAYA: And that's bad because?
+SAM: With a translation package installed, it turns into a classic format-string bug. And according to the researchers, that means root, on Debian, Ubuntu, Red Hat, Fedora, SUSE, Arch and others.
+MAYA: Wow. Twenty-six years.
+SAM: Yeah. Now the good news. glibc fixed it on December eighth. So the fix is simply to update glibc. One commenter said Debian, Red Hat and Ubuntu already list the fix in their changelogs, so a normal update should cover it.
+MAYA: Okay, that's the main thing. What about containers?
+SAM: Here's the tip that's easy to miss. Systems using musl, and most minimal container images, aren't affected. But the official postgres images do install translations.
+MAYA: Oh, so your database container might be exposed even if your hosts are clean.
+SAM: Exactly. Worth checking.
+MAYA: And how risky is it in practice?
+SAM: It needs local access, so an attacker has to be on the machine already. And one reader estimated the odds per try on current Ubuntu LTS at roughly one in a hundred seventy to two hundred sixty.
+MAYA: So not instant, but you can just keep trying.
+SAM: Right. The mood was "Weary and critical." Lots of frustration with C strings and privileged binaries.
+MAYA: Any design lessons?
+SAM: Two good ones. For privileged programs, use a list of environment variables to allow, rather than a list to remove. And one longtime language designer said the "percent n" format code should simply be banned.
+MAYA: Allowlists over denylists. That's a lesson that keeps coming back.
+SAM: Every single year.
+@chapter A lawyer for talking to Claude
+MAYA: Number three. Nine hundred thirty-three points. The title: "I'm starting to feel like I need a lawyer present when talking to Claude."
+SAM: A caveat first. The tweet itself couldn't be loaded, so this comes from the discussion.
+MAYA: Got it.
+SAM: From the thread, the poster says Claude refused to keep working with a YouTube video transcript once it learned where the video came from. Apparently the poster's own channel. And it treated the request with legal caution.
+MAYA: Their own video. Okay, I can see why that's frustrating.
+SAM: Right. The thread turned into a pile of similar refusal stories, plus a debate over copyright and model behavior. The mood was "Angry, with pushback." About fifty-five percent critical of Anthropic.
+MAYA: What were the critics saying?
+SAM: Mostly sharing their own refusals, or calling the copyright caution hypocritical, given how models are trained.
+MAYA: And the pushback?
+SAM: Two kinds. Some said this is legal risk, not ideology. One wrote, "You can thank U.S. copyright law for this. It's really not Anthropic's fault."
+MAYA: And the other?
+SAM: Fatigue. One commenter said it feels weird that the front page is blanketed with single-tweet-sourced doomerism about Claude and Anthropic every day.
+MAYA: <laugh> Well, we've had three days of it.
+SAM: We have. But there's a really practical tip in here. Once a model refuses, the conversation tends to stay stuck. One person said performance simply takes a nose-dive.
+MAYA: So what do you do?
+SAM: Don't argue. One commenter's advice: "Never complain, never explain." Rewind, and try again with a fresh start.
+MAYA: That's genuinely useful.
+@chapter Sony's AI training clause
+MAYA: Number four. Seven hundred four points. Sony updated its PlayStation privacy policy with AI rules users can't opt out of.
+SAM: So Sony's merged global privacy policy now says personal data may be used to develop and train AI models. With no specific opt-out.
+MAYA: What counts as personal data?
+SAM: Quite a lot. Voice and text chats, support calls, gameplay recordings, and in-game actions.
+MAYA: Voice chats. Wow.
+SAM: And here's the odd part. The policy took effect September twenty-ninth, but players were only emailed in late December. And continuing to use the service counts as acceptance.
+MAYA: Three months later.
+SAM: Yeah. One commenter asked whether you can really apply terms retroactively, three months before telling customers. And another said they got that email and thought it was phishing.
+MAYA: <laugh> That's a bad sign for a company email.
+SAM: The mood was "Angry, ready to quit." Seventy-five percent critical. People talking about selling consoles, going offline, or moving to PC.
+MAYA: Any legal angle?
+SAM: Several doubt a no-opt-out AI clause holds up under Europe's GDPR. One reader filed a complaint with Sony's privacy officer.
+MAYA: And if someone wants to leave?
+SAM: A tip from the thread: expect to go through customer support to delete your account. You can't just do it yourself.
+MAYA: Of course you can't.
+@chapter A case against Anthropic
+MAYA: Number five. Six hundred eighty-one points. An essay titled "Why Anthropic is a bad company."
+SAM: It's by Arlo Gilbert, who runs the privacy firm Osano. It lays out a case for leaving Claude.
+MAYA: What's on the list?
+SAM: Abrupt account bans, undisclosed changes to outputs, overbroad refusals, the hidden check in Claude Desktop we covered on Monday, thirty-day data retention on some models even through cloud resellers, and lobbying that Gilbert says would hurt smaller rivals.
+MAYA: That's a lot.
+SAM: It is. But it's an opinion piece, leaning on social posts and filings, and Anthropic disputes parts of it. Also worth knowing: a separate thread about Anthropic removing that hidden Claude Desktop feature drew six hundred forty-two points.
+MAYA: So the feature's gone. And the crowd on the essay?
+SAM: "Split, wary of a pile-on." Forty percent agree, thirty mixed, thirty disagree.
+MAYA: What landed?
+SAM: An insight on retention. Some companies buy access through cloud platforms like AWS Bedrock specifically so the vendor won't keep their data. So retention there matters a lot for compliance.
+MAYA: That's a real business concern.
+SAM: So are bans. One team said they lost access right after buying tokens to trial Claude.
+MAYA: Oof.
+SAM: And a thoughtful point about switching. One person said what's hard to replicate with self-hosted models is all the accumulated history with a model.
+MAYA: Right, the context you've built up.
+SAM: And the skeptics? They noted the author sells privacy tooling. And one said, with some bite, you were all praising Anthropic a year ago.
+MAYA (thoughtful): Moods swing fast on Hacker News.
+SAM: They really do.
+@chapter Also big today
+MAYA: Quickly, two more stories that were big today.
+SAM: First, Wyoming activated the National Guard after four attacks on state systems between December eighth and twenty-fifth stole personal data. The state's chief information officer says AI helped the attackers. It's the fourth U.S. state to declare a cyber emergency this month, after Maryland, Missouri and Kansas.
+MAYA: Four states in one month.
+SAM: And second, Citrix says an attacker got into its hosted device management service on December twenty-fourth, through an unpatched old Apache flaw. Contact details, device location history and stored credentials were taken. Citrix is asking all cloud customers to rotate keys, tokens and certificates.
+MAYA: Another Christmas Eve attack.
+SAM: Apparently a popular night for it.
+MAYA (warm): That's it for today. Maybe update glibc before New Year's.
+SAM: Good idea. Thanks for listening.
+MAYA: See you tomorrow.
