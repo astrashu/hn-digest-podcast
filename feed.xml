@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 30: Gemini&#x27;s code walks out the door</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-30.mp3" length="5336706" type="audio/mpeg"/>
+      <itunes:duration>666</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>Google says an attacker copied code for two Gemini models, a 26-year-old glibc root bug, more anger over Claude refusals, Sony&#x27;s PlayStation AI training clause, and a long case against Anthropic.</p><ol><li><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Unauthorized exfiltration from a testing environment</a> (<a href="https://news.ycombinator.com/item?id=51104011">HN discussion</a>)</li><li><a href="https://wakefield.co/research/glibc-local-privilege-escalation">A 26-year-old glibc bug that gives you root without a password</a> (<a href="https://news.ycombinator.com/item?id=51109070">HN discussion</a>)</li><li><a href="https://twitter.com/dennisivy11/status/2137618379943084101">I&#x27;m starting to feel like I need a lawyer present when talking to Claude</a> (<a href="https://news.ycombinator.com/item?id=51104148">HN discussion</a>)</li><li><a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html">Sony updates PlayStation privacy policy with AI rules users can&#x27;t opt out of</a> (<a href="https://news.ycombinator.com/item?id=51102198">HN discussion</a>)</li><li><a href="https://osano.ai/words/anthropic-is-evil">Why Anthropic is a bad company</a> (<a href="https://news.ycombinator.com/item?id=51107845">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard">Wyoming declares a cyber emergency after AI-assisted attacks</a></li><li><a href="https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html">Citrix says an attacker stole customer data from Endpoint Management cloud</a></li></ul><p>Chapters: 0:01 Intro · 0:37 Gemini code copied · 2:57 A 26-year-old root bug in glibc · 5:01 A lawyer for talking to Claude · 6:45 Sony&#x27;s AI training clause · 8:15 A case against Anthropic · 10:05 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 29: The backlash against Anthropic grows</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-29</guid>
       <pubDate>Tue, 29 Dec 2026 10:13:00 -0800</pubDate>
