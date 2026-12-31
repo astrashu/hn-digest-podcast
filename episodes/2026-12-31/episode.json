@@ -1,0 +1,40 @@
+{
+  "duration_sec": 532.7,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "Ladybird comes to Windows",
+      "start": 36.3
+    },
+    {
+      "title": "How LLMs work, visually",
+      "start": 136.9
+    },
+    {
+      "title": "Shrooms for your agent",
+      "start": 228.6
+    },
+    {
+      "title": "NIST speeds up the crypto deadlines",
+      "start": 311.3
+    },
+    {
+      "title": "A right to reach a human",
+      "start": 417.7
+    },
+    {
+      "title": "Also big today",
+      "start": 487.8
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4262390
+}
