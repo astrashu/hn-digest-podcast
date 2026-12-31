@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 31: An independent browser reaches Windows</title>
+      <guid isPermaLink="false">hn-digest-podcast-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2026-12-31.mp3" length="4268192" type="audio/mpeg"/>
+      <itunes:duration>533</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>Ladybird&#x27;s first Windows alpha, a visual guide to how LLMs work, a joke &#x27;drugs&#x27; skill for AI agents, NIST moving up deadlines for retiring small elliptic curves, and California&#x27;s new right to reach a human.</p><ol><li><a href="https://ladybird.org/posts/windows-alpha/">Ladybird is now available for Windows</a> (<a href="https://news.ycombinator.com/item?id=51120999">HN discussion</a>)</li><li><a href="https://www.jonathanlhuang.com/llms/">How LLMs work, an intuitive and visual guide</a> (<a href="https://news.ycombinator.com/item?id=51120884">HN discussion</a>)</li><li><a href="https://github.com/xraymemory/shrooms.md">Shrooms.md – recreational drugs for your agent</a> (<a href="https://news.ycombinator.com/item?id=51120843">HN discussion</a>)</li><li><a href="https://csrc.nist.gov/projects/crypto-transitions">NIST: Cryptographic Algorithm Transitions</a> (<a href="https://news.ycombinator.com/item?id=51125724">HN discussion</a>)</li><li><a href="https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/">&#x27;I&#x27;d like to speak to a human.&#x27; In California, that will soon be a right</a> (<a href="https://news.ycombinator.com/item?id=51119124">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/">Report: SpaceX staff used Claude to train Grok</a></li><li><a href="https://247wallst.com/investing/2026/12/29/openai-may-soon-compete-with-nvidia-as-it-wants-to-sell-its-jalapeno-chip/">OpenAI may sell its Jalapeno chip to other companies</a></li></ul><p>Chapters: 0:01 Intro · 0:36 Ladybird comes to Windows · 2:17 How LLMs work, visually · 3:49 Shrooms for your agent · 5:11 NIST speeds up the crypto deadlines · 6:58 A right to reach a human · 8:08 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 30: Gemini&#x27;s code walks out the door</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-30</guid>
       <pubDate>Wed, 30 Dec 2026 10:13:00 -0800</pubDate>
