@@ -1,0 +1,101 @@
+# HN Digest podcast, Thursday, Dec 31, 2026. Stories posted Wednesday, Dec 30.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm, upbeat): Hey, welcome to the HN Digest. It's Thursday, December thirty-first, New Year's Eve, and I'm Maya.
+SAM: And I'm Sam. The five biggest Hacker News stories from yesterday, and what the comments made of them.
+MAYA: Today's headline on the digest: "An independent browser reaches Windows."
+SAM: A nice change of tone after this week. Ladybird's first Windows alpha, then a visual guide to how language models work, and a joke skill that gives your AI agent "recreational drugs."
+MAYA: Plus NIST moving up its deadlines for retiring small elliptic curves, and California's new right to talk to a human.
+@chapter Ladybird comes to Windows
+MAYA: Number one. Twelve hundred fifty-four points, five hundred seventy-three comments. "Ladybird is now available for Windows."
+SAM: So Ladybird is a browser built from scratch, on its own engine. Not Chromium, not WebKit, not Gecko. Which is really rare these days.
+MAYA: Right, almost every browser is one of those three underneath.
+SAM: Exactly. And they just shipped the first Windows alpha. It draws pages with Direct3D, decodes video on the graphics chip, sandboxes web content, and updates itself.
+MAYA: That's a lot for a first Windows build.
+SAM: It is. But two caveats. It only runs on x64 PCs for now. And the team says Windows is its least tested platform, and makes no security promises during the alpha.
+MAYA: So, fun to try, not for your banking.
+SAM: Exactly. The crowd mood was "Cheering it on." Sixty-four percent supportive. Mostly congratulations from people already running it.
+MAYA: What do people value most?
+SAM: The independence. One commenter pointed out that basically everybody else is funded by Google search traffic. Ladybird isn't.
+MAYA: That matters for the web long term.
+SAM: It does. And a fun detail: one early tester said it's the first browser they've ever launched that didn't immediately make outbound network requests.
+MAYA (amused): That's a quietly great feature.
+SAM: And a tip, if you want to try it. You can already add uBlock Origin. Download its release file from GitHub and load it on the extensions page.
+MAYA: And the rough edges?
+SAM: It's an alpha. People report slow scrolling, some sites failing to connect, and no ARM build yet. One person just said, "Damn, no ARM64 yet!"
+MAYA: <laugh> Fair. Still, a browser engine written from scratch, running on Windows. That's a real milestone.
+SAM: Agreed.
+@chapter How LLMs work, visually
+MAYA: Number two. Eleven hundred six points. "How LLMs work, an intuitive and visual guide."
+SAM: This is an interactive explainer. It starts from the simplest possible model, a lookup table of which word tends to follow which, and builds all the way up to a transformer.
+MAYA: With an example?
+SAM: Yes, the running example is "The capital of France is." It walks through tokens, embeddings, attention, the feed-forward layers, and the residual stream. With runnable code and probability tables.
+MAYA: That sounds like a great way to learn it.
+SAM: And it ends with practical points. Like why models struggle to count letters in a word, and why repeating an instruction at the end of a prompt can help.
+MAYA: Oh, I like that. Did people agree?
+SAM: That last one sparked a debate. Some said it's not really true anymore with reasoning models. One person said those models basically do this to themselves.
+MAYA: Huh, they repeat the instruction internally.
+SAM: In effect, yeah. The mood was "Liked the lesson, not the layout."
+MAYA: <laugh> The layout?
+SAM: The critical comments were almost all about design. Light gray text that dims as you scroll, and broken scrolling on iPhones. One reader said, "Lightgray on white. This really hurts."
+MAYA: A guide about clarity that's hard to read. Oops.
+SAM: But two good insights. Several said the harness and tools around a model matter as much as the model itself. And another said progress came from better training, not just more of it. Better optimizers, better datasets.
+MAYA: That's a good reminder. It's not only scale.
+@chapter Shrooms for your agent
+MAYA: Okay, number three. Six hundred eighty-two points. And this is a strange one. "Shrooms dot md, recreational drugs for your agent."
+SAM: <laugh> Yeah. It's a tongue-in-cheek Claude skill. You run it at the end of a work session, and it makes your agent reflect on its work in a loose, psychedelic style.
+MAYA: Like a little after-work wind down.
+SAM: Exactly, it's pitched as a "soul file for after work." It comes in light, common, and "heroic" doses, as slash commands.
+MAYA (amused): Of course it does.
+SAM: And to be clear, it's mostly humor wrapped around a creativity prompt. The page doesn't say how seriously it's meant.
+MAYA: So what happened when people tried it?
+SAM: The mood was "Amused but doubtful." Lots of people shared odd poems and musings their agents wrote.
+MAYA: And the doubts?
+SAM: Testers said the effect is shallow. One said, it gives one deranged output and then it's back to normal.
+MAYA: <laugh> A very short trip.
+SAM: Very short. And some runs were stopped by model safeguards.
+MAYA: Any real takeaway?
+SAM: Actually yes, a nice technical tip. If you want genuinely different output, change the sampler, not the prompt. One commenter mentioned a sampler that excludes the model's top choices. Another said this kind of effect needs to act in a different layer than markdown text.
+MAYA: So the real lever is how the next word gets picked, not what you tell it.
+SAM: Exactly. That's the nerdy lesson inside the joke.
+@chapter NIST speeds up the crypto deadlines
+MAYA: Number four. Six hundred seventy-two points, four hundred twenty-four comments. NIST's "Cryptographic Algorithm Transitions."
+SAM: This is a big deal. NIST sped up its schedule for leaving public-key crypto that's vulnerable to quantum computers.
+MAYA: What changed?
+SAM: Elliptic curves under three hundred eighty-four bits, including P two fifty-six and Ed twenty-five five nineteen, are deprecated now, and disallowed after December thirty-first, twenty twenty-seven.
+MAYA: Wait, that's one year from today.
+SAM: Exactly one year. And RSA and the larger curves are deprecated after twenty twenty-eight. All quantum-vulnerable algorithms are planned to be disallowed after twenty thirty-two.
+MAYA: And this connects to Tuesday's OpenSSH story, right? The new default to P three eighty-four keys.
+SAM: Good catch, it fits neatly. NIST cites progress toward quantum computers and "recent cryptanalytic advances." And it names the replacements, ML-KEM, ML-DSA and SLH-DSA.
+MAYA: How did people react?
+SAM: "Alarmed and puzzled." Most comments try to work out what prompted this. Readers noticed that only the smaller curves are singled out, not RSA. Which undercuts early guesses that RSA was also broken.
+MAYA: So something specific about small curves.
+SAM: That's the reading. Some tied the urgency to an unexpected AI-assisted cryptanalysis result, rather than quantum hardware. But that's speculation in the thread.
+MAYA: Why move now if quantum computers aren't here yet?
+SAM: "Store now, decrypt later." An adversary can record encrypted traffic today and decrypt it once they can. So how urgent this is depends on how long your data stays sensitive.
+MAYA: Good framing. And a practical tip?
+SAM: If you build hardware, ship it with upgradable firmware, so post-quantum support can be switched on later.
+@chapter A right to reach a human
+MAYA: Number five. Five hundred eighty-nine points. "I'd like to speak to a human. In California, that will soon be a right."
+SAM: Quick note: the Washington Post page wouldn't load, so the details come from ABC7's report on new California laws.
+MAYA: Got it. So what's the law?
+SAM: It's called AB sixteen oh nine, and it takes effect tomorrow, January first. Businesses with over five hundred million dollars in yearly revenue have to tell you when you're talking to a chatbot, and let you ask for a person.
+MAYA: And how fast?
+SAM: During business hours, a good-faith effort to connect you within fifteen minutes, or offer an appointment within one business day. Fines run up to five thousand dollars for a first violation, and ten thousand after.
+MAYA: Honestly, I'd love that.
+SAM: Most people would. The mood was "Wanted, but doubted," from eight early comments.
+MAYA: What's the doubt?
+SAM: That a human who can't actually do anything is no better than a bot. One person said, does speaking with a human help if the human is just a glorified chatbot?
+MAYA: Hm. That's the real problem, isn't it.
+SAM: And a sharper insight: some argue the bots deflect customers on purpose, because it makes the "handled by AI" numbers look good.
+MAYA: Ouch. And a tip?
+SAM: If a bank's bot leaves you stuck, file a complaint with your state bank regulator.
+@chapter Also big today
+MAYA: Quickly, two more stories that were big today.
+SAM: First, the New York Times reported that xAI staff, now part of SpaceX, used Anthropic's Claude for over a year to improve Grok. And that SpaceX and Tesla cut employees' Claude access after Anthropic raised it in November. Musk disputed the report, saying only a tiny number of coding examples were involved.
+MAYA: Second, citing the Financial Times, a report says OpenAI could sell its custom AI chips to outside customers in twenty twenty-seven, if its Broadcom-built Jalapeno chip succeeds. Meanwhile Nvidia ended December twenty-eighth down about twenty-four percent for the year.
+SAM: Busy end to the year.
+MAYA (warm): That's it for today, and for twenty twenty-six. Happy New Year, everyone.
+SAM: Happy New Year. Thanks for listening.
+MAYA: See you next year. Well, tomorrow.
