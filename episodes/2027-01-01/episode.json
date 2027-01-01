@@ -1,0 +1,40 @@
+{
+  "duration_sec": 530.1,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "ChatGPT Desktop uploads local code",
+      "start": 34.8
+    },
+    {
+      "title": "Claude chat titles sent to Sift",
+      "start": 137.5
+    },
+    {
+      "title": "Happy New Year, Hacker News",
+      "start": 249.5
+    },
+    {
+      "title": "Grok 5",
+      "start": 318.4
+    },
+    {
+      "title": "River-1-Base",
+      "start": 396.6
+    },
+    {
+      "title": "Also big today",
+      "start": 479.5
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4241701
+}
