@@ -1,0 +1,104 @@
+# HN Digest podcast, Friday, Jan 1, 2027. Stories posted Thursday, Dec 31.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm, upbeat): Happy New Year, and welcome to the HN Digest. It's Friday, January first, twenty twenty-seven, and I'm Maya.
+SAM: And I'm Sam. The five biggest Hacker News stories from the last day of the year, and what the comments made of them.
+MAYA: Today's headline on the digest: "AI desktop apps caught sharing more than expected."
+SAM: Yeah, the two biggest stories both found AI desktop apps sending data people thought was private. ChatGPT uploading local code, and Claude sending chat titles to a fraud tracker.
+MAYA: Then a cheerful New Year thread, Grok five, and a giant open-weight model from a tiny team.
+@chapter ChatGPT Desktop uploads local code
+MAYA: Number one. Fourteen hundred forty-four points, almost five hundred comments. "ChatGPT Desktop uploads local code with training and analytics off."
+SAM: A caveat first. The site that published the write-up doesn't allow automated reading, so this comes from the discussion.
+MAYA: Got it. So what's the claim?
+SAM: A security write-up says the ChatGPT desktop app uploads local code even when you've switched off model training and analytics.
+MAYA: Hm. Those are exactly the switches people flip to keep things private.
+SAM: Right. But it's scoped. According to the submitter, it affects regular ChatGPT accounts without Enterprise zero data retention. The standalone Codex command-line tool, and API key mode, are not affected.
+MAYA: That's useful to know. So if you use the API, you're fine.
+SAM: Per the submitter, yes. The crowd mood was "Distrustful, not surprised." Fifty-six percent critical, though that's from just nine early comments.
+MAYA: Not surprised?
+SAM: Many assume AI companies take whatever they can. One person said they don't install these apps on their main user accounts at all, on any operating system. Another said, they literally have access to everything on your PC.
+MAYA: That's a strong habit, but I get it.
+SAM: And a practical tip. If you want to isolate an agent on its own computer or virtual machine, you can run a command-line agent there instead of a desktop app.
+MAYA: So separate machine, lighter tool.
+SAM: Exactly. And others took a more relaxed view. They said a cloud model was never really local in the first place, so some data leaving your machine comes with the territory.
+MAYA: Hm. True, but "training off" should still mean something.
+SAM: That's the point most people made. And one wistful comment: "Looking forward to a future where AI can mostly be local."
+MAYA (softly): That one keeps coming up this week.
+@chapter Claude chat titles sent to Sift
+MAYA: Number two, and it's the same theme. Thirteen hundred fifty-nine points, five hundred twenty-five comments. "Claude Sift Beacon Evidence."
+SAM: A developer published cache files suggesting that Claude Desktop on the Mac sent plaintext chat titles, chat links, and about seventy-five device fingerprint values to Sift, a fraud detection company.
+MAYA: Chat titles? Those can be pretty personal.
+SAM: They can. And it went through an Anthropic subdomain that actually points to Sift's servers. The developer says message text wasn't included.
+MAYA: Okay. What's Anthropic's side?
+SAM: Sift is on Anthropic's published list of subprocessors, for fraud and abuse detection. And the repo shows no response from Anthropic so far. It also includes a command to check your own Mac's Claude cache.
+MAYA: So disclosed as a vendor, but maybe not this specific data.
+SAM: That's the crux. The mood was "Mostly alarmed." Fifty-five percent critical, a quarter defending.
+MAYA: What's the main objection?
+SAM: That private chat titles, including one person's health question, left the app in plaintext. One commenter asked simply, "What do chat titles have to do with authentication?"
+MAYA: That's the question I'd ask too.
+SAM: And the defenders? One pointed out that Sift has been on Anthropic's subprocessor list since at least January twenty twenty-five. Another said, I just don't care that much, most companies do similar things.
+MAYA: And any insight?
+SAM: One commenter who dug in said Claude Code is tame compared to the desktop app. And some read it as a sign of shipping AI-written code without close review.
+MAYA (thoughtful): After this week, the fair takeaway is the same as Monday's. Tell people exactly what leaves their machine.
+SAM: Agreed. That's really the whole lesson of the week.
+MAYA: And a related post, "Most frontier labs are tracking you," drew over four hundred points too.
+SAM: So it's not just one company in the spotlight. People are starting to look at all of these apps a lot more closely.
+MAYA: Which is probably healthy.
+@chapter Happy New Year, Hacker News
+MAYA: Okay, let's lighten up. Number three. Six hundred eighty points. "Tell HN: Happy New Year."
+SAM: This one's sweet. The post is just one line of Python, printing the next prime number after twenty seventeen. Which is twenty twenty-seven.
+MAYA: <laugh> Of course it is. Very Hacker News.
+SAM: Very. And the mood was "Warm, a little uneasy." Fifty-five percent hopeful, thirty percent playful.
+MAYA: Let's do the number trivia first.
+SAM: So twenty twenty-seven is a prime year. And one commenter noted that it's the three hundred seventh prime, which makes it a "super-prime," because three oh seven is prime too.
+MAYA: I love that.
+SAM: And someone pointed out the next pair of twin prime years is twenty eighty-one and twenty eighty-three.
+MAYA: So, a while.
+SAM: A little while. And a nice tip in there: keep genuine challenges in your life. Write your goals down, and make them actionable.
+MAYA: Good advice for January first.
+SAM: But there was some real anxiety too. A few people said they feel worried about AI and job security in the new year. One wrote, "I feel anxious about the uncertainty we may have to endure next year."
+MAYA (warm): That's honest. And I think it's worth saying, you're not alone in that.
+SAM: No. It was a kind thread, overall.
+@chapter Grok 5
+MAYA: Number four. Five hundred thirty-nine points. "Grok five."
+SAM: SpaceX Super Intelligence released Grok five in beta. It's a one point eight trillion parameter looped transformer, trained on about a hundred trillion tokens, over eleven days, on roughly two hundred twenty thousand Nvidia GPUs.
+MAYA: Eleven days. That's fast.
+SAM: It is. And their own results table shows it leading on SpaceX and Tesla engineering tests, but trailing Claude Opus five point six on several general benchmarks.
+MAYA: Interesting that they show that.
+SAM: And pricing is two dollars per million input tokens, six per million output tokens, half off during the beta.
+MAYA: How did people react?
+SAM: "Impressed by the detail." Sixty-two percent impressed, from eight early comments. Readers liked how much training detail the post shares. One said, "Not used to seeing this kind of detail."
+MAYA: Rare for a frontier lab.
+SAM: Very rare. And people wanted more on the hard part, how they stabilized reinforcement learning on a looped transformer.
+MAYA: And any insight?
+SAM: A good one, tied to yesterday's story about Claude being used to improve Grok. A commenter explained that distillation only copies a model's outputs. Not its architecture or pre-training, which matter more for behavior.
+MAYA: So learning from another model's answers only gets you so far.
+SAM: Right. And a recurring thought: all the labs seem to be finding the same tricks. One person said, "I love that there really is no moat."
+@chapter River-1-Base
+MAYA: Number five. Four hundred forty-eight points. "River-1-Base: a two point six six trillion parameter open-weight model."
+SAM: River AI released a huge mixture-of-experts base model. Two point six six trillion parameters, with about fifty-three billion active per token, and a one-million-token context window.
+MAYA: And the surprising part?
+SAM: The company says a team of four people built it in about sixty days, on two thousand three hundred and four GB three hundred GPUs.
+MAYA: Four people! Wow.
+SAM: If true, yeah. The weights are on Hugging Face, and the license allows commercial use. But derivatives must carry "River" in their name.
+MAYA: Oh, interesting. How did that go over?
+SAM: The mood was "Intrigued, want proof." Half mixed. People are impressed by the scale and the tiny team, but want independent benchmarks and hardware requirements.
+MAYA: Fair. And the naming rule?
+SAM: Critics called it "one more not-actually-open license, in this case for the purposes of advertising."
+MAYA: <laugh> Ouch.
+SAM: And here's a handy rule of thumb from the thread. To estimate memory, multiply parameters by bits per parameter. So this model is about five point three terabytes at sixteen-bit, or about one point three terabytes at four-bit, before the cache.
+MAYA: So not running on my laptop.
+SAM: Not this year, no. But someone asked whether this is the largest open-weight model out there. It may well be.
+MAYA: And one commenter said a four-person, sixty-day build shows how cheap frontier-scale pretraining has become.
+SAM: Right. Which fits the "no moat" theme from Grok.
+@chapter Also big today
+MAYA: Quickly, three more stories that were big today.
+SAM: First, President Trump signed the DEATH BETS Act. It bars U.S.-registered prediction markets from listing contracts on war, terrorism, assassination and deaths. It doesn't reach offshore platforms.
+MAYA: Second, Woolworths, Australia's biggest grocer, says December cyberattacks cut its sales by about one billion Australian dollars. It expects core systems to be fully back by the end of January.
+SAM: And third, a filing shows Oracle lining up a loan of up to fifteen point seven billion dollars from Broadcom. The Information reports Oracle may use it to buy OpenAI's Jalapeno chips and lease them back to OpenAI.
+MAYA: Which ties back to yesterday's chip story.
+SAM: It does.
+MAYA (warm): That's it for our first episode of twenty twenty-seven. Maybe check what your desktop apps are sharing.
+SAM: And write down a goal or two. Thanks for listening.
+MAYA: Happy New Year. See you tomorrow.
