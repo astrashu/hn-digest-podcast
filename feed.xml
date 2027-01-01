@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Jan 1: AI desktop apps caught sharing more than expected</title>
+      <guid isPermaLink="false">hn-digest-podcast-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2027-01-01.mp3" length="4247503" type="audio/mpeg"/>
+      <itunes:duration>530</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>ChatGPT Desktop uploading local code with training off, Claude Desktop sending chat titles to a fraud tracker, a New Year thread on Hacker News, Grok 5, and a 2.66-trillion-parameter open-weight model.</p><ol><li><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">ChatGPT Desktop uploads local code with training and analytics off</a> (<a href="https://news.ycombinator.com/item?id=51133672">HN discussion</a>)</li><li><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Claude Sift Beacon Evidence</a> (<a href="https://news.ycombinator.com/item?id=51134890">HN discussion</a>)</li><li><a href="https://news.ycombinator.com/item?id=51130763">Tell HN: Happy New Year</a> (<a href="https://news.ycombinator.com/item?id=51130763">HN discussion</a>)</li><li><a href="https://spacexsi.com/news/grok-5">Grok 5</a> (<a href="https://news.ycombinator.com/item?id=51138528">HN discussion</a>)</li><li><a href="https://river.ai/river-1-base">River-1-Base: 2.66T-parameter open-weight model</a> (<a href="https://news.ycombinator.com/item?id=51136885">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://www.casino.org/news/trump-signs-death-bets-act-putting-new-limits-on-cftc/">Trump signs the DEATH BETS Act</a></li><li><a href="https://www.sharecafe.com.au/2026/12/31/woolworths-group-provides-cyber-incident-and-sales-impact-update/">Woolworths puts its cyberattack losses near AU$1 billion</a></li><li><a href="https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/">Oracle lines up up to $15.7 billion from Broadcom</a></li></ul><p>Chapters: 0:01 Intro · 0:35 ChatGPT Desktop uploads local code · 2:18 Claude chat titles sent to Sift · 4:10 Happy New Year, Hacker News · 5:18 Grok 5 · 6:37 River-1-Base · 7:60 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Dec 31: An independent browser reaches Windows</title>
       <guid isPermaLink="false">hn-digest-podcast-2026-12-31</guid>
       <pubDate>Thu, 31 Dec 2026 10:13:00 -0800</pubDate>
