@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Jan 2: Old tricks, new doubts</title>
+      <guid isPermaLink="false">hn-digest-podcast-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 10:13:00 -0800</pubDate>
+      <enclosure url="https://astrashu.github.io/hn-digest-podcast/audio/2027-01-02.mp3" length="4069244" type="audio/mpeg"/>
+      <itunes:duration>508</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>The localhost subdomain shortcut, Microsoft&#x27;s TRELLIS.3 3D model, a thousand-comment thread on careers after AI, tributes to Stewart Brand, and whether software&#x27;s real limit is demand.</p><ol><li><a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/">localhost has automatic subdomains</a> (<a href="https://news.ycombinator.com/item?id=51146184">HN discussion</a>)</li><li><a href="https://microsoft.github.io/TRELLIS.3/">TRELLIS.3</a> (<a href="https://news.ycombinator.com/item?id=51148915">HN discussion</a>)</li><li><a href="https://news.ycombinator.com/item?id=51146328">Ask HN: What career will you switch to when AI replaces developers?</a> (<a href="https://news.ycombinator.com/item?id=51146328">HN discussion</a>)</li><li><a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html">Stewart Brand has died</a> (<a href="https://news.ycombinator.com/item?id=51155532">HN discussion</a>)</li><li><a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/">What if the bottleneck is software demand, not supply?</a> (<a href="https://news.ycombinator.com/item?id=51147917">HN discussion</a>)</li></ol><p>Also big today:</p><ul><li><a href="https://letsdatascience.com/news/new-yorks-raise-act-takes-effect-with-72-hour-incident-repor-aea8ec7f">New York&#x27;s RAISE Act for frontier AI takes effect</a></li><li><a href="https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/">US and Israel launch large-scale strikes on Iran</a></li></ul><p>Chapters: 0:01 Intro · 0:29 localhost has automatic subdomains · 2:12 TRELLIS.3 · 3:45 Life after coding · 5:01 Stewart Brand · 6:12 Is demand the bottleneck? · 7:33 Also big today</p>]]></description>
+    </item>
+    <item>
       <title>Jan 1: AI desktop apps caught sharing more than expected</title>
       <guid isPermaLink="false">hn-digest-podcast-2027-01-01</guid>
       <pubDate>Fri, 01 Jan 2027 10:13:00 -0800</pubDate>
