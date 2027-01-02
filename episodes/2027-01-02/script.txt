@@ -1,0 +1,106 @@
+# HN Digest podcast, Saturday, Jan 2, 2027. Stories posted Friday, Jan 1.
+# Format: "@chapter Title" starts a chapter. "MAYA:" or "SAM:" starts a turn; an optional "(style)" after the name sets delivery.
+# Inline tags like <laugh> or <short pause> are vocal sounds. Lines starting with # are ignored.
+@chapter Intro
+MAYA (warm, upbeat): Hey, welcome to the HN Digest. It's Saturday, January second, and I'm Maya.
+SAM: And I'm Sam. The five biggest Hacker News stories from New Year's Day, and what the comments made of them.
+MAYA: Today's headline on the digest: "Old tricks, new doubts."
+SAM: A little-known localhost shortcut topped the site. Then Microsoft's new 3D model, a thousand-comment thread on life after coding, and tributes to Stewart Brand.
+MAYA: And a debate on whether software's real limit is demand, not supply.
+@chapter localhost has automatic subdomains
+MAYA: Number one. Nine hundred ninety-six points. "localhost has automatic subdomains."
+SAM: This is one of those tips that makes you go, wait, really? Any name ending in dot localhost, even nested ones, points back to your own machine.
+MAYA: So like, "shop dot localhost" just works?
+SAM: Right. Or "api dot shop dot localhost." So you can run several local sites without editing your hosts file.
+MAYA: Oh, that's handy. I've edited that file so many times.
+SAM: And there's a bonus. Browsers also treat these names as secure, so setups with several domains behave much as they would over HTTPS.
+MAYA: Nice. How did people react?
+SAM: "Delighted, with caveats." Many hadn't known it, and were pleased. But most replies added limits.
+MAYA: Such as?
+SAM: First, it usually works because the browser handles dot localhost, not your operating system. One commenter said exactly that. And public DNS servers still don't follow the standard, even though it was published back in twenty thirteen.
+MAYA: So if you're using it from a script or another tool, it might not resolve.
+SAM: Exactly. Someone named the Java runtime as one place it doesn't work. And another said, too bad a subdomain can't map to a port.
+MAYA: Right, you still need the port number.
+SAM: And one person said Google sign-in setups can get in the way of using it for development.
+MAYA: Any extra tip?
+SAM: A good one. The whole one twenty-seven range is loopback. So any address starting with one twenty-seven also reaches your own machine, not just one twenty-seven dot zero dot zero dot one.
+MAYA: <laugh> Years of typing the same address, and there was a whole range the whole time.
+SAM: A whole range. Handy if you want each local service on its own address.
+MAYA: I'm definitely trying the subdomain trick this weekend.
+SAM: Just test it in the tools you actually use, not only the browser.
+@chapter TRELLIS.3
+MAYA: Number two. Six hundred twenty-nine points. TRELLIS dot three, from Microsoft Research.
+SAM: It's a 3D generation model. And the twist is that it works directly on explicit geometry, with no separate compression model in the middle.
+MAYA: What does that get you?
+SAM: It means creators, and agents, can chain generation, editing and part creation together while the model runs. So you can make an object, then change one piece of it, then add another part.
+MAYA: Oh, that sounds genuinely useful.
+SAM: One commenter put it nicely: it transforms these models from slot machines into tools.
+MAYA: I like that. So you're not just rolling the dice again and again.
+SAM: Exactly. And that matters for real work, because you rarely get a perfect object on the first try. You want to fix the handle, not regenerate the whole mug.
+MAYA: <laugh> Right, the handle is always the problem.
+SAM: But one caveat from the digest: the page links a code repository, but doesn't say whether the model weights are out.
+MAYA: Ah. And the crowd?
+SAM: "Impressed but skeptical." Half critical. Artists want to see the topology and wireframes before trusting the meshes for real work. One said, I assume it's not good since they don't show it.
+MAYA: Fair. You can hide a lot behind a nice render.
+SAM: And people doubted the weights will come. One said, so they've released the network design but no pre-trained weights.
+MAYA: But people are using earlier versions?
+SAM: Yes. One person built a complete game asset pipeline on top of TRELLIS two. And another, for Christmas, used AI to make twenty napkin holders with name tags, and 3D-printed them.
+MAYA (amused): That's adorable. Very practical magic.
+@chapter Life after coding
+MAYA: Number three. Five hundred ninety-five points, but look at this, eleven hundred fifty-three comments. "Ask HN: What career will you switch to when AI replaces developers?"
+SAM: A one-line question, and over eleven hundred comments in a single day.
+MAYA: It clearly touched a nerve. What did people say?
+SAM: The mood was "Defiant, half joking." The biggest camp, about forty-three percent, plans to stay in software.
+MAYA: Why?
+SAM: They doubt AI will replace the whole job. One wrote, "My bet is that it won't actually replace the whole job." Another said, we'll have to keep moving up the value chain.
+MAYA: Learn the domain, own the judgment.
+SAM: Exactly. And that's the sharpest insight in the thread. One commenter said, software development isn't knowledge work, it's judgment work. Which some see as harder to automate.
+MAYA: I like that distinction.
+SAM: About a third named a new path. Mostly physical, local work. One person is considering paramedic training.
+MAYA: Wow, that's a real change.
+SAM: And my favorite answer: "Cabinet maker, butcher, local barbecue legend."
+MAYA: <laugh> Honestly? Not a bad plan.
+SAM: And a sobering point. If AI does replace all developers, it'll replace many other professions too. So there's nowhere to hide.
+MAYA (thoughtful): Which connects to yesterday's New Year thread, where people were anxious about jobs. It's clearly on a lot of minds.
+SAM: It is. But the general feeling was still more grounded than panicked.
+@chapter Stewart Brand
+MAYA: Number four. Five hundred forty-four points. "Stewart Brand has died."
+SAM: Stewart Brand started the Whole Earth Catalog in nineteen sixty-eight, and co-founded the WELL online community and the Long Now Foundation. Brand was eighty-eight.
+MAYA (softly): A real giant of that era.
+SAM: A note from the digest: the New York Times page wouldn't load, so the summary comes from the discussion and Brand's public record.
+MAYA: How did the thread feel?
+SAM: "Warm tributes." Three quarters admiring, the rest reflective. Nearly every comment is a tribute, with memories of the Whole Earth Catalog and personal kindness.
+MAYA: What did people remember?
+SAM: How much Brand shaped computing culture. One commenter noted that in late nineteen sixty-eight, Brand assisted Douglas Engelbart with the famous "Mother of All Demos." And another pointed to an early Rolling Stone report on hacker culture, perhaps the first in the popular press.
+MAYA: That's remarkable. And reading suggestions?
+SAM: Two picks from the thread. "How Buildings Learn," and Brand's recent book, "Maintenance: Of Everything."
+MAYA: I love that a book about maintenance came so late in such a long life.
+SAM: And a reflection that several people shared: it's humans who shape technology. Technology doesn't exist for its own sake.
+MAYA: A good thought to start a year with.
+@chapter Is demand the bottleneck?
+MAYA: Number five. Four hundred thirty-two points. "What if the bottleneck is software demand, not supply?"
+SAM: The author notes that new apps are arriving faster than ever, while downloads and usage have barely moved.
+MAYA: Oh, this is last Sunday's story again. "Everyone is building, no one is using."
+SAM: Very much the same idea. The argument is that AI coding can't create demand by itself. So effort should shift from building solutions to finding problems worth solving.
+MAYA: And people agreed?
+SAM: "Mostly agree." Forty-five percent. One commenter said the bottleneck was never the tech, it was the business deciding what needed to be done.
+MAYA: That rings true.
+SAM: Another pointed out that most people use a few dozen apps, if that, and rarely install anything new. And they pay more for the few they keep.
+MAYA: And the critics?
+SAM: That flat app store downloads are the wrong measure. One called it a complete non sequitur. And another said high-quality software was always scarce.
+MAYA: Fair. Lots of software, not much great software.
+SAM: Right. And that's a different problem from demand. If the software people actually need is still hard to make well, then supply isn't solved at all.
+MAYA: So both sides might be right, depending on what you count.
+SAM: That's how I read the thread. Lots of quick apps, still not enough great ones.
+SAM: And a lovely framing: AI is the 3D printer of software. Great for one-offs, not for mass markets.
+MAYA: Oh, I like that. Which ties back to the napkin holders.
+SAM: <laugh> Full circle.
+@chapter Also big today
+MAYA: Quickly, two more stories that were big today.
+SAM: First, New York's RAISE Act for frontier AI took effect on January first. Frontier AI developers must publish transparency reports, and report critical safety incidents to the state within seventy-two hours. Fines go up to a million dollars for a first violation.
+MAYA: Second, the U.S. and Israel launched large-scale strikes on Iran on January first, hitting military commanders, missile sites and the nuclear program, and ending a pause since April. On Hacker News, one analysis of prediction market data found an unusual share of brand-new accounts betting on the strike beforehand.
+SAM: A heavy start to the year.
+MAYA: It is. And a reminder that the new AI rules keep arriving, state by state. California's right to reach a human took effect the same day.
+MAYA (warm): That's it for today. Maybe try a dot localhost name this weekend.
+SAM: Or pick up a Stewart Brand book. Thanks for listening.
+MAYA: See you tomorrow.
