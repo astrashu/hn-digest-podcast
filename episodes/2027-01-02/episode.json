@@ -1,0 +1,40 @@
+{
+  "duration_sec": 507.9,
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 1.0
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "start": 28.7
+    },
+    {
+      "title": "TRELLIS.3",
+      "start": 131.5
+    },
+    {
+      "title": "Life after coding",
+      "start": 225.1
+    },
+    {
+      "title": "Stewart Brand",
+      "start": 301.2
+    },
+    {
+      "title": "Is demand the bottleneck?",
+      "start": 371.6
+    },
+    {
+      "title": "Also big today",
+      "start": 453.1
+    }
+  ],
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "MAYA": "Aoede",
+    "SAM": "Puck"
+  },
+  "mp3_bytes": 4063442
+}
